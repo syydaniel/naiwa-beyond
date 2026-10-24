@@ -10,6 +10,8 @@
 
 **观看成片**：[哔哩哔哩 BV15cn664EJQ](https://www.bilibili.com/video/BV15cn664EJQ/)
 
+**可视化网页**：[《奶蛙·彼岸》制作图解](https://syydaniel.github.io/naiwa-beyond/)。可交互的全片时间线（点任意镜头看画面、时间码、台词、光照和渲染参数）、12 章制作流程图、第三幕每个镜头的渲染耗时、声音分轨与响度。下载仓库后直接用浏览器打开 `index.html` 也能看。
+
 ---
 
 ## 故事
@@ -114,6 +116,7 @@ flowchart TD
 ```
 naiwa-beyond/
 ├── README.md
+├── index.html         可视化网页：制作图解（数据来自各章表格）
 ├── ASSETS.md          第三方软件、模型、素材、数据：链接、许可、在片中的用途
 ├── docs/              按制作顺序的 12 章文档
 ├── scripts/           最终流程实际用到的脚本，按章节分文件夹
@@ -129,7 +132,7 @@ naiwa-beyond/
 │   ├── 09_sound_mix/      音效设计、空间化引擎、混音
 │   ├── 10_resolve/        达芬奇片源、字幕、时间线与导出
 │   └── 11_credits/        片尾场景、抓帧、拼图、合成与声音
-├── images/            成片截图与联系表
+├── images/            成片截图、联系表，以及网页用的每个片段缩略图（images/shots/）
 ├── LICENSE            代码：MIT
 └── LICENSE-docs.md    文档：CC BY 4.0；截图：保留所有权利
 ```
