@@ -1,0 +1,182 @@
+[
+ {
+  "id": "bts60_this_is_fine",
+  "refs": [
+   "codex/refs/naiwa_front.png",
+   "codex/refs/naiwa_34.png",
+   "codex/refs/film_B1.png"
+  ],
+  "labels": [
+   "character reference (front view)",
+   "character reference (three-quarter view)",
+   "a frame of the finished film (look of the character and the spaceship set)"
+  ],
+  "prompt": "The character is Naiwa from the reference images (Images 1-3): an 18 cm tall soft, rubbery, slightly glossy yellow-orange frog-like creature with a pear-shaped body, a cream belly patch, a small head with two round green eyes and a tiny thin smiling mouth, small olive-brown four-fingered hands and three-toed feet. Keep its shape, proportions, colours and face exactly as in the references, as if this little character were a real living actor. Candid behind-the-scenes production photograph on a real miniature film set built at the character's tiny scale, 35 mm camera, shallow depth of field, slight film grain; it re-creates a famous internet meme picture with Naiwa as the star, funny and instantly recognisable, but with no text at all. The 'this is fine' meme: Naiwa sits at a tiny table with a cup of tea and a calm, content little smile while thick smoke and orange prop flames from a launch test fill the set all around it; a crew hand with a fire extinguisher at the edge of frame.",
+  "aspect": "3:2"
+ },
+ {
+  "id": "bts61_chill_guy",
+  "refs": [
+   "codex/refs/naiwa_front.png",
+   "codex/refs/naiwa_34.png",
+   "codex/refs/film_B1.png"
+  ],
+  "labels": [
+   "character reference (front view)",
+   "character reference (three-quarter view)",
+   "a frame of the finished film (look of the character and the spaceship set)"
+  ],
+  "prompt": "The character is Naiwa from the reference images (Images 1-3): an 18 cm tall soft, rubbery, slightly glossy yellow-orange frog-like creature with a pear-shaped body, a cream belly patch, a small head with two round green eyes and a tiny thin smiling mouth, small olive-brown four-fingered hands and three-toed feet. Keep its shape, proportions, colours and face exactly as in the references, as if this little character were a real living actor. Candid behind-the-scenes production photograph on a real miniature film set built at the character's tiny scale, 35 mm camera, shallow depth of field, slight film grain; it re-creates a famous internet meme picture with Naiwa as the star, funny and instantly recognisable, but with no text at all. The 'chill guy' meme: Naiwa wears a tiny grey knit sweater and rolled-up jeans, both hands in its pockets, a relaxed smug half-smile and half-closed eyes, standing casually while the crew rush around blurred behind it.",
+  "aspect": "3:2"
+ },
+ {
+  "id": "bts62_subway_phone",
+  "refs": [
+   "codex/refs/naiwa_front.png",
+   "codex/refs/naiwa_34.png",
+   "codex/refs/film_B1.png"
+  ],
+  "labels": [
+   "character reference (front view)",
+   "character reference (three-quarter view)",
+   "a frame of the finished film (look of the character and the spaceship set)"
+  ],
+  "prompt": "The character is Naiwa from the reference images (Images 1-3): an 18 cm tall soft, rubbery, slightly glossy yellow-orange frog-like creature with a pear-shaped body, a cream belly patch, a small head with two round green eyes and a tiny thin smiling mouth, small olive-brown four-fingered hands and three-toed feet. Keep its shape, proportions, colours and face exactly as in the references, as if this little character were a real living actor. Candid behind-the-scenes production photograph on a real miniature film set built at the character's tiny scale, 35 mm camera, shallow depth of field, slight film grain; it re-creates a famous internet meme picture with Naiwa as the star, funny and instantly recognisable, but with no text at all. The 'old man on the subway looking at his phone' meme: Naiwa sits on a prop subway bench holding a phone far away from its face, squinting at it with a puzzled, disgusted frown.",
+  "aspect": "3:2"
+ },
+ {
+  "id": "bts63_wooden_fish",
+  "refs": [
+   "codex/refs/naiwa_front.png",
+   "codex/refs/naiwa_34.png",
+   "codex/refs/film_B1.png"
+  ],
+  "labels": [
+   "character reference (front view)",
+   "character reference (three-quarter view)",
+   "a frame of the finished film (look of the character and the spaceship set)"
+  ],
+  "prompt": "The character is Naiwa from the reference images (Images 1-3): an 18 cm tall soft, rubbery, slightly glossy yellow-orange frog-like creature with a pear-shaped body, a cream belly patch, a small head with two round green eyes and a tiny thin smiling mouth, small olive-brown four-fingered hands and three-toed feet. Keep its shape, proportions, colours and face exactly as in the references, as if this little character were a real living actor. Candid behind-the-scenes production photograph on a real miniature film set built at the character's tiny scale, 35 mm camera, shallow depth of field, slight film grain; it re-creates a famous internet meme picture with Naiwa as the star, funny and instantly recognisable, but with no text at all. Between takes Naiwa sits cross-legged on a cushion tapping a tiny wooden fish (muyu) with a little mallet, eyes calmly closed, perfectly serene, a cup of tea beside it.",
+  "aspect": "3:2"
+ },
+ {
+  "id": "bts64_worker",
+  "refs": [
+   "codex/refs/naiwa_front.png",
+   "codex/refs/naiwa_34.png",
+   "codex/refs/film_B1.png"
+  ],
+  "labels": [
+   "character reference (front view)",
+   "character reference (three-quarter view)",
+   "a frame of the finished film (look of the character and the spaceship set)"
+  ],
+  "prompt": "The character is Naiwa from the reference images (Images 1-3): an 18 cm tall soft, rubbery, slightly glossy yellow-orange frog-like creature with a pear-shaped body, a cream belly patch, a small head with two round green eyes and a tiny thin smiling mouth, small olive-brown four-fingered hands and three-toed feet. Keep its shape, proportions, colours and face exactly as in the references, as if this little character were a real living actor. Candid behind-the-scenes production photograph on a real miniature film set built at the character's tiny scale, 35 mm camera, shallow depth of field, slight film grain; it re-creates a famous internet meme picture with Naiwa as the star, funny and instantly recognisable, but with no text at all. A tired office worker morning: Naiwa arrives at the studio gate at dawn holding a tiny lunchbox and a coffee, swiping a blank staff badge at a turnstile, eyes half asleep.",
+  "aspect": "3:2"
+ },
+ {
+  "id": "bts65_tapdance",
+  "refs": [
+   "codex/refs/naiwa_front.png",
+   "codex/refs/naiwa_34.png",
+   "codex/refs/film_B1.png"
+  ],
+  "labels": [
+   "character reference (front view)",
+   "character reference (three-quarter view)",
+   "a frame of the finished film (look of the character and the spaceship set)"
+  ],
+  "prompt": "The character is Naiwa from the reference images (Images 1-3): an 18 cm tall soft, rubbery, slightly glossy yellow-orange frog-like creature with a pear-shaped body, a cream belly patch, a small head with two round green eyes and a tiny thin smiling mouth, small olive-brown four-fingered hands and three-toed feet. Keep its shape, proportions, colours and face exactly as in the references, as if this little character were a real living actor. Candid behind-the-scenes production photograph on a real miniature film set built at the character's tiny scale, 35 mm camera, shallow depth of field, slight film grain; it re-creates a famous internet meme picture with Naiwa as the star, funny and instantly recognisable, but with no text at all. Naiwa tap-dances in tiny shiny tap shoes on a wooden board, arms swinging, very proud, while a crew hand films it vertically on a phone.",
+  "aspect": "3:2"
+ },
+ {
+  "id": "bts66_distracted",
+  "refs": [
+   "codex/refs/naiwa_front.png",
+   "codex/refs/naiwa_34.png",
+   "codex/refs/film_B1.png"
+  ],
+  "labels": [
+   "character reference (front view)",
+   "character reference (three-quarter view)",
+   "a frame of the finished film (look of the character and the spaceship set)"
+  ],
+  "prompt": "The character is Naiwa from the reference images (Images 1-3): an 18 cm tall soft, rubbery, slightly glossy yellow-orange frog-like creature with a pear-shaped body, a cream belly patch, a small head with two round green eyes and a tiny thin smiling mouth, small olive-brown four-fingered hands and three-toed feet. Keep its shape, proportions, colours and face exactly as in the references, as if this little character were a real living actor. Candid behind-the-scenes production photograph on a real miniature film set built at the character's tiny scale, 35 mm camera, shallow depth of field, slight film grain; it re-creates a famous internet meme picture with Naiwa as the star, funny and instantly recognisable, but with no text at all. The 'distracted boyfriend' meme, alone: Naiwa walks along holding the small glowing seed vial but turns its whole head to stare longingly at a giant pink frosted donut on a prop table it is passing.",
+  "aspect": "3:2"
+ },
+ {
+  "id": "bts67_cry_laugh",
+  "refs": [
+   "codex/refs/naiwa_front.png",
+   "codex/refs/naiwa_34.png",
+   "codex/refs/film_B1.png"
+  ],
+  "labels": [
+   "character reference (front view)",
+   "character reference (three-quarter view)",
+   "a frame of the finished film (look of the character and the spaceship set)"
+  ],
+  "prompt": "The character is Naiwa from the reference images (Images 1-3): an 18 cm tall soft, rubbery, slightly glossy yellow-orange frog-like creature with a pear-shaped body, a cream belly patch, a small head with two round green eyes and a tiny thin smiling mouth, small olive-brown four-fingered hands and three-toed feet. Keep its shape, proportions, colours and face exactly as in the references, as if this little character were a real living actor. Candid behind-the-scenes production photograph on a real miniature film set built at the character's tiny scale, 35 mm camera, shallow depth of field, slight film grain; it re-creates a famous internet meme picture with Naiwa as the star, funny and instantly recognisable, but with no text at all. Naiwa laughing so hard that it cries: both hands on its belly, eyes squeezed shut, big tears of laughter flying off its cheeks, mouth wide open, bent over on the set.",
+  "aspect": "3:2"
+ },
+ {
+  "id": "bts68_push_block",
+  "refs": [
+   "codex/refs/naiwa_front.png",
+   "codex/refs/naiwa_34.png",
+   "codex/refs/film_B1.png"
+  ],
+  "labels": [
+   "character reference (front view)",
+   "character reference (three-quarter view)",
+   "a frame of the finished film (look of the character and the spaceship set)"
+  ],
+  "prompt": "The character is Naiwa from the reference images (Images 1-3): an 18 cm tall soft, rubbery, slightly glossy yellow-orange frog-like creature with a pear-shaped body, a cream belly patch, a small head with two round green eyes and a tiny thin smiling mouth, small olive-brown four-fingered hands and three-toed feet. Keep its shape, proportions, colours and face exactly as in the references, as if this little character were a real living actor. Candid behind-the-scenes production photograph on a real miniature film set built at the character's tiny scale, 35 mm camera, shallow depth of field, slight film grain; it re-creates a famous internet meme picture with Naiwa as the star, funny and instantly recognisable, but with no text at all. Naiwa pushes a big smooth milk-white cube (as big as itself) across the set floor with all its strength, cheeks puffed, feet slipping, very determined.",
+  "aspect": "3:2"
+ },
+ {
+  "id": "bts69_side_eye",
+  "refs": [
+   "codex/refs/naiwa_front.png",
+   "codex/refs/naiwa_34.png",
+   "codex/refs/film_B1.png"
+  ],
+  "labels": [
+   "character reference (front view)",
+   "character reference (three-quarter view)",
+   "a frame of the finished film (look of the character and the spaceship set)"
+  ],
+  "prompt": "The character is Naiwa from the reference images (Images 1-3): an 18 cm tall soft, rubbery, slightly glossy yellow-orange frog-like creature with a pear-shaped body, a cream belly patch, a small head with two round green eyes and a tiny thin smiling mouth, small olive-brown four-fingered hands and three-toed feet. Keep its shape, proportions, colours and face exactly as in the references, as if this little character were a real living actor. Candid behind-the-scenes production photograph on a real miniature film set built at the character's tiny scale, 35 mm camera, shallow depth of field, slight film grain; it re-creates a famous internet meme picture with Naiwa as the star, funny and instantly recognisable, but with no text at all. The side-eye meme: crew hands are fussing over the lemon with googly eyes (the lighting double) under a spotlight, while Naiwa, at the edge of frame, gives it a long suspicious side-eye.",
+  "aspect": "3:2"
+ },
+ {
+  "id": "bts70_lying_flat",
+  "refs": [
+   "codex/refs/naiwa_front.png",
+   "codex/refs/naiwa_34.png",
+   "codex/refs/film_B1.png"
+  ],
+  "labels": [
+   "character reference (front view)",
+   "character reference (three-quarter view)",
+   "a frame of the finished film (look of the character and the spaceship set)"
+  ],
+  "prompt": "The character is Naiwa from the reference images (Images 1-3): an 18 cm tall soft, rubbery, slightly glossy yellow-orange frog-like creature with a pear-shaped body, a cream belly patch, a small head with two round green eyes and a tiny thin smiling mouth, small olive-brown four-fingered hands and three-toed feet. Keep its shape, proportions, colours and face exactly as in the references, as if this little character were a real living actor. Candid behind-the-scenes production photograph on a real miniature film set built at the character's tiny scale, 35 mm camera, shallow depth of field, slight film grain; it re-creates a famous internet meme picture with Naiwa as the star, funny and instantly recognisable, but with no text at all. Lying flat: Naiwa lies face-down flat on the floor of the set, arms and legs spread like a starfish, completely given up, a coffee cup knocked over beside it.",
+  "aspect": "3:2"
+ },
+ {
+  "id": "bts71_shocked",
+  "refs": [
+   "codex/refs/naiwa_front.png",
+   "codex/refs/naiwa_34.png",
+   "codex/refs/film_B1.png"
+  ],
+  "labels": [
+   "character reference (front view)",
+   "character reference (three-quarter view)",
+   "a frame of the finished film (look of the character and the spaceship set)"
+  ],
+  "prompt": "The character is Naiwa from the reference images (Images 1-3): an 18 cm tall soft, rubbery, slightly glossy yellow-orange frog-like creature with a pear-shaped body, a cream belly patch, a small head with two round green eyes and a tiny thin smiling mouth, small olive-brown four-fingered hands and three-toed feet. Keep its shape, proportions, colours and face exactly as in the references, as if this little character were a real living actor. Candid behind-the-scenes production photograph on a real miniature film set built at the character's tiny scale, 35 mm camera, shallow depth of field, slight film grain; it re-creates a famous internet meme picture with Naiwa as the star, funny and instantly recognisable, but with no text at all. Naiwa stares at a computer monitor (the screen shows only a glowing progress bar, no text), eyes huge and mouth dropped open in total shock, hands on its cheeks.",
+  "aspect": "3:2"
+ }
+]

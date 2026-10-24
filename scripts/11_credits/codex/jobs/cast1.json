@@ -1,0 +1,79 @@
+[
+ {
+  "id": "cast_naiwa",
+  "refs": [
+   "codex/refs/naiwa_front.png",
+   "codex/refs/naiwa_34.png",
+   "codex/refs/film_B1.png"
+  ],
+  "labels": [
+   "character reference (front view)",
+   "character reference (three-quarter view)",
+   "a frame of the finished film (look of the character and the spaceship set)"
+  ],
+  "prompt": "The character is Naiwa from the reference images (Images 1-3): an 18 cm tall soft, rubbery, slightly glossy yellow-orange frog-like creature with a pear-shaped body, a cream belly patch, a small head with two round green eyes and a tiny thin smiling mouth, small olive-brown four-fingered hands and three-toed feet. Keep its shape, proportions, colours and face exactly as in the references, as if this little character were a real living actor. A professional actor's headshot / casting portrait taken in a photo studio: soft key light, a gentle rim light, a plain warm grey-brown seamless backdrop, shallow depth of field, 85 mm lens, the subject centred and filling most of the frame, dignified and serious like a real casting photo, which makes it funny. No text. Naiwa, chest-up, a calm, confident little smile, looking straight into the lens.",
+  "aspect": "3:2"
+ },
+ {
+  "id": "cast_grandpa",
+  "refs": [
+   "codex/refs/grandpa_close.jpg",
+   "codex/refs/grandpa_two.jpg",
+   "codex/refs/naiwa_front.png"
+  ],
+  "labels": [
+   "Grandpa, the character to portray (close-up from the film)",
+   "Grandpa (left, with the cane) next to Naiwa, from the film",
+   "Naiwa, the same species (for skin and style)"
+  ],
+  "prompt": "A professional actor's headshot / casting portrait taken in a photo studio: soft key light, a gentle rim light, a plain warm grey-brown seamless backdrop, shallow depth of field, 85 mm lens, the subject centred and filling most of the frame, dignified and serious like a real casting photo, which makes it funny. No text. Grandpa from Images 1-2: an old frog-like creature of the same species as Naiwa, soft rubbery ochre-yellow skin a little darker and more worn, heavy droopy wise eyelids over green eyes, a long thin white moustache curving down both sides of its mouth, a small wooden walking cane in one hand; chest-up, a kind, slightly stern grandfatherly look into the lens.",
+  "aspect": "3:2"
+ },
+ {
+  "id": "cast_lian",
+  "refs": [
+   "codex/refs/film_B1.png"
+  ],
+  "labels": [
+   "the spaceship 'Lian' from the film: white hull, a hatch, a red-orange lotus emblem"
+  ],
+  "prompt": "A professional studio product photograph of the white spaceship model 'Lian' from Image 1 (white panelled hull, round windows, the open hatch, the red-orange lotus emblem on its side) standing on a turntable in a photo studio, three-quarter view, soft key light and a rim light, plain warm grey seamless backdrop, like a hero shot of a star. No text.",
+  "aspect": "3:2"
+ },
+ {
+  "id": "cast_lemon",
+  "refs": [],
+  "labels": [],
+  "prompt": "A professional actor's headshot / casting portrait taken in a photo studio: soft key light, a gentle rim light, a plain warm grey-brown seamless backdrop, shallow depth of field, 85 mm lens, the subject centred and filling most of the frame, dignified and serious like a real casting photo, which makes it funny. No text. A single lemon with two googly eyes, sitting on a tiny velvet stool as if it were a famous actor, a single strand of light catching its glossy skin, its googly eyes looking at the camera.",
+  "aspect": "3:2"
+ },
+ {
+  "id": "cast_toy",
+  "refs": [
+   "codex/refs/naiwa_front.png",
+   "codex/refs/naiwa_34.png",
+   "codex/refs/film_B1.png"
+  ],
+  "labels": [
+   "character reference (front view)",
+   "character reference (three-quarter view)",
+   "a frame of the finished film (look of the character and the spaceship set)"
+  ],
+  "prompt": "The character is Naiwa from the reference images (Images 1-3): an 18 cm tall soft, rubbery, slightly glossy yellow-orange frog-like creature with a pear-shaped body, a cream belly patch, a small head with two round green eyes and a tiny thin smiling mouth, small olive-brown four-fingered hands and three-toed feet. Keep its shape, proportions, colours and face exactly as in the references, as if this little character were a real living actor. A professional actor's headshot / casting portrait taken in a photo studio: soft key light, a gentle rim light, a plain warm grey-brown seamless backdrop, shallow depth of field, 85 mm lens, the subject centred and filling most of the frame, dignified and serious like a real casting photo, which makes it funny. No text. Not Naiwa itself but its cheap stunt double: a yellow rubber squeaky toy copy of Naiwa, slightly cross-eyed, a little lopsided, a moulding seam down its side, posed proudly on a small pedestal.",
+  "aspect": "3:2"
+ },
+ {
+  "id": "cast_weed",
+  "refs": [],
+  "labels": [],
+  "prompt": "A professional actor's headshot / casting portrait taken in a photo studio: soft key light, a gentle rim light, a plain warm grey-brown seamless backdrop, shallow depth of field, 85 mm lens, the subject centred and filling most of the frame, dignified and serious like a real casting photo, which makes it funny. No text. A single small shepherd's-purse weed (heart-shaped seed pods on a thin stem, a little rosette of leaves) in a tiny terracotta pot, lit like a movie star on a pedestal.",
+  "aspect": "3:2"
+ },
+ {
+  "id": "cast_director_chair",
+  "refs": [],
+  "labels": [],
+  "prompt": "A behind-the-scenes photograph on a miniature film set: an empty director's chair (blank canvas back, no text) with a small megaphone on the seat and a laptop and a cup of coffee on an apple box beside it, a set light glowing, shallow depth of field, warm and nostalgic. No text.",
+  "aspect": "3:2"
+ }
+]

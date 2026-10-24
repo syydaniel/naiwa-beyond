@@ -1,0 +1,92 @@
+[
+ {
+  "id": "bts07_poster_shoot",
+  "refs": [
+   "codex/refs/naiwa_front.png",
+   "codex/refs/naiwa_34.png",
+   "codex/refs/film_B1.png"
+  ],
+  "labels": [
+   "character reference (front view)",
+   "character reference (three-quarter view)",
+   "a frame of the finished film (look of the character and the spaceship set)"
+  ],
+  "prompt": "The character is Naiwa from the reference images (Images 1-3): an 18 cm tall soft, rubbery, slightly glossy yellow-orange frog-like creature with a pear-shaped body, a cream belly patch, a small head with two round green eyes and a tiny thin smiling mouth, small olive-brown four-fingered hands and three-toed feet. Keep its shape, proportions, colours and face exactly as in the references, as if this little character were a real living actor. Candid behind-the-scenes production photograph inside a real film studio, built at the character's tiny scale, 35 mm camera, natural studio light, shallow depth of field, slight film grain; believable, detailed, warm and funny. The movie-poster photo shoot in a professional photo studio: a seamless warm-grey paper backdrop, a huge octabox and two strip softboxes on stands, a small wind machine blowing at Naiwa, who strikes a heroic pose with one arm raised, eyes wide; a big camera on a tripod sits out of focus in the foreground, a human hand at the edge of frame holds a round gold reflector.",
+  "aspect": "3:2"
+ },
+ {
+  "id": "bts08_soundbooth",
+  "refs": [
+   "codex/refs/naiwa_front.png",
+   "codex/refs/naiwa_34.png",
+   "codex/refs/film_B1.png"
+  ],
+  "labels": [
+   "character reference (front view)",
+   "character reference (three-quarter view)",
+   "a frame of the finished film (look of the character and the spaceship set)"
+  ],
+  "prompt": "The character is Naiwa from the reference images (Images 1-3): an 18 cm tall soft, rubbery, slightly glossy yellow-orange frog-like creature with a pear-shaped body, a cream belly patch, a small head with two round green eyes and a tiny thin smiling mouth, small olive-brown four-fingered hands and three-toed feet. Keep its shape, proportions, colours and face exactly as in the references, as if this little character were a real living actor. Candid behind-the-scenes production photograph inside a real film studio, built at the character's tiny scale, 35 mm camera, natural studio light, shallow depth of field, slight film grain; believable, detailed, warm and funny. Recording the end-credits song in a sound booth: Naiwa, wearing oversized studio headphones, eyes closed and singing with feeling into a large condenser microphone with a round pop filter (both taller than Naiwa), acoustic foam on the walls, a warm desk lamp; through the window behind, a mixing console glows softly in the dark.",
+  "aspect": "3:2"
+ },
+ {
+  "id": "bts09_soundstage_wide",
+  "refs": [
+   "codex/refs/naiwa_front.png",
+   "codex/refs/naiwa_34.png",
+   "codex/refs/film_B1.png"
+  ],
+  "labels": [
+   "character reference (front view)",
+   "character reference (three-quarter view)",
+   "a frame of the finished film (look of the character and the spaceship set)"
+  ],
+  "prompt": "The character is Naiwa from the reference images (Images 1-3): an 18 cm tall soft, rubbery, slightly glossy yellow-orange frog-like creature with a pear-shaped body, a cream belly patch, a small head with two round green eyes and a tiny thin smiling mouth, small olive-brown four-fingered hands and three-toed feet. Keep its shape, proportions, colours and face exactly as in the references, as if this little character were a real living actor. Candid behind-the-scenes production photograph inside a real film studio, built at the character's tiny scale, 35 mm camera, natural studio light, shallow depth of field, slight film grain; believable, detailed, warm and funny. A wide shot of the whole soundstage: under black rigging and hanging lights, the miniature spaceship set (from Image 3) and a pond set with dark rocks stand side by side on wooden platforms, cables everywhere, tiny folding chairs; Naiwa walks across the floor carrying a tiny paper coffee cup; a crew member's giant sneakers and jeans are in the out-of-focus foreground for scale.",
+  "aspect": "3:2"
+ },
+ {
+  "id": "bts10_director",
+  "refs": [
+   "codex/refs/naiwa_front.png",
+   "codex/refs/naiwa_34.png",
+   "codex/refs/film_B1.png"
+  ],
+  "labels": [
+   "character reference (front view)",
+   "character reference (three-quarter view)",
+   "a frame of the finished film (look of the character and the spaceship set)"
+  ],
+  "prompt": "The character is Naiwa from the reference images (Images 1-3): an 18 cm tall soft, rubbery, slightly glossy yellow-orange frog-like creature with a pear-shaped body, a cream belly patch, a small head with two round green eyes and a tiny thin smiling mouth, small olive-brown four-fingered hands and three-toed feet. Keep its shape, proportions, colours and face exactly as in the references, as if this little character were a real living actor. Candid behind-the-scenes production photograph inside a real film studio, built at the character's tiny scale, 35 mm camera, natural studio light, shallow depth of field, slight film grain; believable, detailed, warm and funny. Naiwa playing director: perched on a stack of wooden apple boxes in front of a small field monitor that shows a blurry, glowing waterfall scene, wearing a tiny baseball cap backwards, shouting into a little megaphone; headphones around its neck, a cold cup of tea beside it.",
+  "aspect": "3:2"
+ },
+ {
+  "id": "bts11_lighting_double",
+  "refs": [
+   "codex/refs/naiwa_front.png",
+   "codex/refs/naiwa_34.png",
+   "codex/refs/film_B1.png"
+  ],
+  "labels": [
+   "character reference (front view)",
+   "character reference (three-quarter view)",
+   "a frame of the finished film (look of the character and the spaceship set)"
+  ],
+  "prompt": "The character is Naiwa from the reference images (Images 1-3): an 18 cm tall soft, rubbery, slightly glossy yellow-orange frog-like creature with a pear-shaped body, a cream belly patch, a small head with two round green eyes and a tiny thin smiling mouth, small olive-brown four-fingered hands and three-toed feet. Keep its shape, proportions, colours and face exactly as in the references, as if this little character were a real living actor. Candid behind-the-scenes production photograph inside a real film studio, built at the character's tiny scale, 35 mm camera, natural studio light, shallow depth of field, slight film grain; believable, detailed, warm and funny. The lighting double: on the spaceship set, the lighting crew has put a lemon with two googly eyes on Naiwa's mark to set the lights, a light meter held next to it by a human hand; Naiwa stands just outside the light, arms crossed, glaring at the lemon, clearly offended.",
+  "aspect": "3:2"
+ },
+ {
+  "id": "bts12_prop_workshop",
+  "refs": [
+   "codex/refs/naiwa_front.png",
+   "codex/refs/naiwa_34.png",
+   "codex/refs/film_B1.png"
+  ],
+  "labels": [
+   "character reference (front view)",
+   "character reference (three-quarter view)",
+   "a frame of the finished film (look of the character and the spaceship set)"
+  ],
+  "prompt": "The character is Naiwa from the reference images (Images 1-3): an 18 cm tall soft, rubbery, slightly glossy yellow-orange frog-like creature with a pear-shaped body, a cream belly patch, a small head with two round green eyes and a tiny thin smiling mouth, small olive-brown four-fingered hands and three-toed feet. Keep its shape, proportions, colours and face exactly as in the references, as if this little character were a real living actor. Candid behind-the-scenes production photograph inside a real film studio, built at the character's tiny scale, 35 mm camera, natural studio light, shallow depth of field, slight film grain; believable, detailed, warm and funny. In the props workshop: Naiwa leans over a cluttered workbench examining the small glowing glass seed vial from the film under a big magnifying lamp; paint pots, brushes, tweezers, 3D-printed spaceship parts, a sculpted grey clay maquette of Naiwa and an early bald white test model of Naiwa stand on a shelf behind it.",
+  "aspect": "3:2"
+ }
+]

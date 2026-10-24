@@ -1,0 +1,22 @@
+dry desert wind blowing steadily over an open plain | mindur=15
+soft wind with fine sand hissing | mindur=10
+wind whistling around a wooden house | mindur=10
+approaching storm, deep low rumbling wind | mindur=10
+spaceship interior hum, quiet room tone | mindur=10
+deep space low drone, calm and dark | mindur=10
+gentle ocean waves lapping on a calm shore | mindur=15
+quiet forest in daytime, light breeze in the leaves | mindur=15
+wind rustling through tree leaves | mindur=8
+small stream, babbling brook | mindur=10
+large waterfall roaring | mindur=10
+calm lake water gently lapping | mindur=10
+night ambience, crickets and frogs by a pond | mindur=15
+underwater ambience, muffled bubbles | mindur=6
+steady rain falling in a forest | mindur=15
+rain drops falling on leaves | mindur=6
+distant thunder rolling
+morning meadow, gentle breeze, a few insects | mindur=15
+sandstorm, howling wind | mindur=10
+radio static noise | mindur=3
+deep rumble of a huge engine | mindur=8
+tropical jungle birds and insects | mindur=15

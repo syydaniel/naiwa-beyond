@@ -1,0 +1,70 @@
+[
+ {
+  "id": "bts13_laugh_ng",
+  "refs": [
+   "codex/refs/naiwa_front.png",
+   "codex/refs/naiwa_34.png",
+   "codex/refs/film_B1.png",
+   "codex/refs/meme_laugh_pose.png"
+  ],
+  "labels": [
+   "character reference (front view)",
+   "character reference (three-quarter view)",
+   "a frame of the finished film (look of the character and the spaceship set)",
+   "pose and expression reference only (laughing, holding the belly)"
+  ],
+  "prompt": "The character is Naiwa from the reference images (Images 1-3): an 18 cm tall soft, rubbery, slightly glossy yellow-orange frog-like creature with a pear-shaped body, a cream belly patch, a small head with two round green eyes and a tiny thin smiling mouth, small olive-brown four-fingered hands and three-toed feet. Keep its shape, proportions, colours and face exactly as in the references, as if this little character were a real living actor. Its expression and pose follow Image 4 (only for the pose and the expression, not the design): laughing uncontrollably, both hands clutching its big belly, eyes squeezed shut into two happy upward arcs, mouth stretched wide open in a huge laugh showing a row of small teeth and a dark mouth, body bent with laughter. Candid behind-the-scenes production photograph on a real miniature film set, 35 mm camera, natural set light, a little motion blur from the shaking, shallow depth of field, slight film grain; warm and hilarious. In the middle of a take on the spaceship set (Image 3), Naiwa bursts into a fit of laughter and cannot stop: it leans back holding its belly, tears of laughter at the corners of its eyes; a blank clapperboard is falling out of a human hand at the edge of frame, the set light glares, the take is ruined.",
+  "aspect": "3:2"
+ },
+ {
+  "id": "bts14_laugh_roll",
+  "refs": [
+   "codex/refs/naiwa_front.png",
+   "codex/refs/naiwa_34.png",
+   "codex/refs/film_B1.png",
+   "codex/refs/meme_laugh_pose.png"
+  ],
+  "labels": [
+   "character reference (front view)",
+   "character reference (three-quarter view)",
+   "a frame of the finished film (look of the character and the spaceship set)",
+   "pose and expression reference only (laughing, holding the belly)"
+  ],
+  "prompt": "The character is Naiwa from the reference images (Images 1-3): an 18 cm tall soft, rubbery, slightly glossy yellow-orange frog-like creature with a pear-shaped body, a cream belly patch, a small head with two round green eyes and a tiny thin smiling mouth, small olive-brown four-fingered hands and three-toed feet. Keep its shape, proportions, colours and face exactly as in the references, as if this little character were a real living actor. Its expression and pose follow Image 4 (only for the pose and the expression, not the design): laughing uncontrollably, both hands clutching its big belly, eyes squeezed shut into two happy upward arcs, mouth stretched wide open in a huge laugh showing a row of small teeth and a dark mouth, body bent with laughter. Candid behind-the-scenes production photograph on a real miniature film set, 35 mm camera, natural set light, a little motion blur from the shaking, shallow depth of field, slight film grain; warm and hilarious. On the pond set with dark rocks and still water, Naiwa has collapsed with laughter and rolls on its back on a flat rock, belly up, little legs kicking in the air, still clutching its belly and laughing with its mouth wide open; splashes of water around, a microphone boom dips into frame.",
+  "aspect": "3:2"
+ },
+ {
+  "id": "bts15_laugh_contagious",
+  "refs": [
+   "codex/refs/naiwa_front.png",
+   "codex/refs/naiwa_34.png",
+   "codex/refs/film_B1.png",
+   "codex/refs/meme_laugh_pose.png"
+  ],
+  "labels": [
+   "character reference (front view)",
+   "character reference (three-quarter view)",
+   "a frame of the finished film (look of the character and the spaceship set)",
+   "pose and expression reference only (laughing, holding the belly)"
+  ],
+  "prompt": "The character is Naiwa from the reference images (Images 1-3): an 18 cm tall soft, rubbery, slightly glossy yellow-orange frog-like creature with a pear-shaped body, a cream belly patch, a small head with two round green eyes and a tiny thin smiling mouth, small olive-brown four-fingered hands and three-toed feet. Keep its shape, proportions, colours and face exactly as in the references, as if this little character were a real living actor. Its expression and pose follow Image 4 (only for the pose and the expression, not the design): laughing uncontrollably, both hands clutching its big belly, eyes squeezed shut into two happy upward arcs, mouth stretched wide open in a huge laugh showing a row of small teeth and a dark mouth, body bent with laughter. Candid behind-the-scenes production photograph on a real miniature film set, 35 mm camera, natural set light, a little motion blur from the shaking, shallow depth of field, slight film grain; warm and hilarious. Laughter is contagious: Naiwa stands on its mark laughing with both hands on its belly, and the giant human crew around it (only their hands, arms and shoulders are in frame, no faces) are shaking with laughter too: the camera operator's hands blurred on the camera, someone wiping tears, the boom pole wobbling.",
+  "aspect": "3:2"
+ },
+ {
+  "id": "bts16_laugh_playback",
+  "refs": [
+   "codex/refs/naiwa_front.png",
+   "codex/refs/naiwa_34.png",
+   "codex/refs/film_B1.png",
+   "codex/refs/meme_laugh_pose.png"
+  ],
+  "labels": [
+   "character reference (front view)",
+   "character reference (three-quarter view)",
+   "a frame of the finished film (look of the character and the spaceship set)",
+   "pose and expression reference only (laughing, holding the belly)"
+  ],
+  "prompt": "The character is Naiwa from the reference images (Images 1-3): an 18 cm tall soft, rubbery, slightly glossy yellow-orange frog-like creature with a pear-shaped body, a cream belly patch, a small head with two round green eyes and a tiny thin smiling mouth, small olive-brown four-fingered hands and three-toed feet. Keep its shape, proportions, colours and face exactly as in the references, as if this little character were a real living actor. Its expression and pose follow Image 4 (only for the pose and the expression, not the design): laughing uncontrollably, both hands clutching its big belly, eyes squeezed shut into two happy upward arcs, mouth stretched wide open in a huge laugh showing a row of small teeth and a dark mouth, body bent with laughter. Candid behind-the-scenes production photograph on a real miniature film set, 35 mm camera, natural set light, a little motion blur from the shaking, shallow depth of field, slight film grain; warm and hilarious. Watching the blooper playback: Naiwa sits on a stack of wooden apple boxes in front of a small glowing field monitor (the picture on it is a blurry yellow shape falling into water) and laughs so hard that it is sliding off the boxes backwards, holding its belly, feet in the air; a paper cup of tea tips over.",
+  "aspect": "3:2"
+ }
+]

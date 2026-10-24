@@ -1,0 +1,163 @@
+[
+ {
+  "kind": "pro",
+  "file": "~/Movies/NAIWA_BEYOND/resolve/titles_v3t/pro_v1.mov",
+  "start_frame": 0,
+  "frames": 288,
+  "text": "莲子能睡一千年。找到水，它就会醒。"
+ },
+ {
+  "kind": "sub",
+  "file": "~/Movies/NAIWA_BEYOND/resolve/titles_v3t/sub01_L01_v1.mov",
+  "start_frame": 369,
+  "frames": 99,
+  "text": "我们的池塘，一个接一个，干了。",
+  "en": "Our ponds dried up, one after another."
+ },
+ {
+  "kind": "sub",
+  "file": "~/Movies/NAIWA_BEYOND/resolve/titles_v3t/sub02_L02_v1.mov",
+  "start_frame": 1079,
+  "frames": 128,
+  "text": "莲子能睡一千年。找到水，它就会醒。",
+  "en": "A lotus seed can sleep a thousand years. Find water, and it will wake."
+ },
+ {
+  "kind": "sub",
+  "file": "~/Movies/NAIWA_BEYOND/resolve/titles_v3t/sub03_L03_v1.mov",
+  "start_frame": 1384,
+  "frames": 99,
+  "text": "莲花亮了，我们就来找你。",
+  "en": "When the lotus glows, we will come and find you."
+ },
+ {
+  "kind": "sub",
+  "file": "~/Movies/NAIWA_BEYOND/resolve/titles_v3t/sub04_L04_v1.mov",
+  "start_frame": 1560,
+  "frames": 45,
+  "text": "莲号，发射。",
+  "en": "Lotus, liftoff."
+ },
+ {
+  "kind": "open",
+  "file": "~/Movies/NAIWA_BEYOND/resolve/titles_v3t/open_title_v1.mov",
+  "start_frame": 1814,
+  "frames": 108,
+  "text": "奶蛙 · 彼岸"
+ },
+ {
+  "kind": "sub",
+  "file": "~/Movies/NAIWA_BEYOND/resolve/titles_v3t/sub05_L05_v1.mov",
+  "start_frame": 2052,
+  "frames": 90,
+  "text": "前方虫洞。另一边，有水。",
+  "en": "Wormhole ahead. On the other side, there is water."
+ },
+ {
+  "kind": "sub",
+  "file": "~/Movies/NAIWA_BEYOND/resolve/titles_v3t/sub06_L13_v1.mov",
+  "start_frame": 3926,
+  "frames": 95,
+  "text": "着陆完成。外面的空气，可以呼吸。",
+  "en": "Touchdown. The air outside is breathable."
+ },
+ {
+  "kind": "sub",
+  "file": "~/Movies/NAIWA_BEYOND/resolve/titles_v3t/sub07_L11_v1.mov",
+  "start_frame": 4377,
+  "frames": 31,
+  "text": "咸的。",
+  "en": "Salty."
+ },
+ {
+  "kind": "sub",
+  "file": "~/Movies/NAIWA_BEYOND/resolve/titles_v3t/sub08_L06_v1.mov",
+  "start_frame": 4638,
+  "frames": 42,
+  "text": "检测到液态水。",
+  "en": "Liquid water detected."
+ },
+ {
+  "kind": "sub",
+  "file": "~/Movies/NAIWA_BEYOND/resolve/titles_v3t/sub09_L12_v1.mov",
+  "start_frame": 4916,
+  "frames": 35,
+  "text": "醒过来吧。",
+  "en": "Wake up."
+ },
+ {
+  "kind": "sub",
+  "file": "~/Movies/NAIWA_BEYOND/resolve/titles_v3t/sub10_L02_v1.mov",
+  "start_frame": 4969,
+  "frames": 128,
+  "text": "莲子能睡一千年。找到水，它就会醒。",
+  "en": "A lotus seed can sleep a thousand years. Find water, and it will wake."
+ },
+ {
+  "kind": "cap",
+  "file": "~/Movies/NAIWA_BEYOND/resolve/titles_v3t/cap_D1_v1.mov",
+  "start_frame": 5113,
+  "frames": 58,
+  "text": "第 5 天"
+ },
+ {
+  "kind": "card",
+  "file": "~/Movies/NAIWA_BEYOND/resolve/titles_v3t/card_BLK2_v1.mov",
+  "start_frame": 5462,
+  "frames": 72,
+  "text": "第 315 天"
+ },
+ {
+  "kind": "cap",
+  "file": "~/Movies/NAIWA_BEYOND/resolve/titles_v3t/cap_E2_v1.mov",
+  "start_frame": 5689,
+  "frames": 82,
+  "text": "第 318 天"
+ },
+ {
+  "kind": "sub",
+  "file": "~/Movies/NAIWA_BEYOND/resolve/titles_v3t/sub11_L14_v1.mov",
+  "start_frame": 6263,
+  "frames": 96,
+  "text": "爷爷，莲花开了。它在发光。",
+  "en": "Grandpa, the lotus has bloomed. It is glowing."
+ },
+ {
+  "kind": "sub",
+  "file": "~/Movies/NAIWA_BEYOND/resolve/titles_v3t/sub12_L10_v1.mov",
+  "start_frame": 6390,
+  "frames": 80,
+  "text": "坐标已确认。正在回传。",
+  "en": "Coordinates confirmed. Transmitting home."
+ },
+ {
+  "kind": "sub",
+  "file": "~/Movies/NAIWA_BEYOND/resolve/titles_v3t/sub13_L03_v1.mov",
+  "start_frame": 6519,
+  "frames": 99,
+  "text": "莲花亮了，我们就来找你。",
+  "en": "When the lotus glows, we will come and find you."
+ },
+ {
+  "kind": "card",
+  "file": "~/Movies/NAIWA_BEYOND/resolve/titles_v3t/card_BLK4_v1.mov",
+  "start_frame": 6890,
+  "frames": 72,
+  "text": "第 1311 天"
+ },
+ {
+  "kind": "sub",
+  "file": "~/Movies/NAIWA_BEYOND/resolve/titles_v3t/sub14_L07_v1.mov",
+  "start_frame": 7490,
+  "frames": 77,
+  "text": "爷爷，我找到新的池塘了。",
+  "en": "Grandpa, I found us a new pond."
+ },
+ {
+  "kind": "title",
+  "file": "~/Movies/NAIWA_BEYOND/resolve/titles_v3t/title_v1.mov",
+  "start_frame": 7933,
+  "frames": 175,
+  "text": "奶蛙 · 彼岸"
+ }
+]

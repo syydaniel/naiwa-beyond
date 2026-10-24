@@ -1,0 +1,57 @@
+{
+ "dit": "acestep-v15-turbo",
+ "lm": "acestep-5Hz-lm-1.7B",
+ "out": "takes12",
+ "jobs": [
+  {
+   "task_type": "text2music",
+   "caption": "Mandarin Chinese indie folk ballad. One deep, warm male baritone vocal with solo piano only. Rich, mellow low voice, soft and restrained, natural singing close to the microphone, plain and sincere like telling a story, light vibrato, never belting, no vocal runs. Warm felt grand piano with simple flowing arpeggios and a short piano interlude. Calm, tender, hopeful. Slow tempo, D major. Clean high-fidelity studio recording, intimate room, gentle reverb. No drums, no strings, no synth, no choir.",
+   "lyrics": "[Intro - piano]\n\n[Verse 1]\n泥土裂成一张旧网\n池塘里只剩月光\n风把干草吹得很响\n夜里听不见蛙唱\n\n[Pre-Chorus]\n爷爷把种子放我掌上\n说等它开花就会亮\n\n[Chorus]\n所谓彼岸不是远方\n是有人替你守着光\n走得再远也别心慌\n留一盏灯 照你回乡\n\n[Verse 2]\n我把脸贴着舷窗\n看星星一颗颗退场\n最黑的地方没声响\n只有心跳在胸膛\n\n[Pre-Chorus]\n直到一滴雨落在脸上\n我把种子放进池塘\n\n[Chorus]\n所谓彼岸不是远方\n是有人替你守着光\n看水底慢慢发亮\n那是我给你的方向\n\n[Piano Interlude]\n\n[Bridge - soft]\n一千年像一次呼吸\n种子从没怀疑过雨\n等待原来不是距离\n是我们在同一个梦里\n\n[Verse 3 - soft]\n我跑过湿湿的草场\n你就在灯下张望\n\n[Final Chorus]\n所谓彼岸不是远方\n是我们替彼此守着光\n以后换我为你点亮\n留一盏灯 照你回乡\n\n[Outro - soft]\n灯还亮着 在池塘旁\n\n[Fade Out]\n[End]",
+   "instrumental": false,
+   "vocal_language": "zh",
+   "bpm": 72,
+   "keyscale": "D major",
+   "timesignature": "4",
+   "duration": 150.0,
+   "thinking": true,
+   "use_cot_caption": false,
+   "use_cot_metas": false,
+   "use_cot_language": false,
+   "lm_temperature": 0.85,
+   "shift": 3.0,
+   "inference_steps": 8,
+   "_config": {
+    "batch_size": 2,
+    "seeds": [
+     3101,
+     3202
+    ]
+   }
+  },
+  {
+   "task_type": "text2music",
+   "caption": "Mandarin Chinese indie folk ballad. One deep, warm male baritone vocal with solo piano only. Rich, mellow low voice, soft and restrained, natural singing close to the microphone, plain and sincere like telling a story, light vibrato, never belting, no vocal runs. Warm felt grand piano with simple flowing arpeggios and a short piano interlude. Calm, tender, hopeful. Slow tempo, D major. Clean high-fidelity studio recording, intimate room, gentle reverb. No drums, no strings, no synth, no choir.",
+   "lyrics": "[Intro - piano]\n\n[Verse 1]\n泥土裂成一张旧网\n池塘里只剩月光\n风把干草吹得很响\n夜里听不见蛙唱\n\n[Pre-Chorus]\n爷爷把种子放我掌上\n说等它开花就会亮\n\n[Chorus]\n所谓彼岸不是远方\n是有人替你守着光\n走得再远也别心慌\n留一盏灯 照你回乡\n\n[Verse 2]\n我把脸贴着舷窗\n看星星一颗颗退场\n最黑的地方没声响\n只有心跳在胸膛\n\n[Pre-Chorus]\n直到一滴雨落在脸上\n我把种子放进池塘\n\n[Chorus]\n所谓彼岸不是远方\n是有人替你守着光\n看水底慢慢发亮\n那是我给你的方向\n\n[Piano Interlude]\n\n[Bridge - soft]\n一千年像一次呼吸\n种子从没怀疑过雨\n等待原来不是距离\n是我们在同一个梦里\n\n[Verse 3 - soft]\n我跑过湿湿的草场\n你就在灯下张望\n\n[Final Chorus]\n所谓彼岸不是远方\n是我们替彼此守着光\n以后换我为你点亮\n留一盏灯 照你回乡\n\n[Outro - soft]\n灯还亮着 在池塘旁\n\n[Fade Out]\n[End]",
+   "instrumental": false,
+   "vocal_language": "zh",
+   "bpm": 72,
+   "keyscale": "D major",
+   "timesignature": "4",
+   "duration": 150.0,
+   "thinking": true,
+   "use_cot_caption": false,
+   "use_cot_metas": false,
+   "use_cot_language": false,
+   "lm_temperature": 0.85,
+   "shift": 3.0,
+   "inference_steps": 8,
+   "_config": {
+    "batch_size": 2,
+    "seeds": [
+     3303,
+     3404
+    ]
+   }
+  }
+ ]
+}

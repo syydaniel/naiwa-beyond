@@ -1,0 +1,17 @@
+{
+ "trim": {
+  "15": [
+   701,
+   746
+  ]
+ },
+ "replace": {
+  "16": {
+   "dir": "~/Movies/NAIWA_BEYOND/frames/v7/A1/16b_CAM_S05a_depart",
+   "f0": 665,
+   "f1": 760
+  }
+ },
+ "mix": "audio/act1_v5_mix.wav",
+ "L04": 790
+}

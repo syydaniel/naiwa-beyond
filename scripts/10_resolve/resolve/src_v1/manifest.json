@@ -1,0 +1,522 @@
+{
+ "ACT1": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/ACT1_v5.mov",
+  "frames": 1464,
+  "handle": 30
+ },
+ "ACT2": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/ACT2_v2.mov",
+  "frames": 1754,
+  "handle": 30
+ },
+ "A1": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/A1_v2.mov",
+  "frames": 192,
+  "handle": 30
+ },
+ "A2": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/A2_v2.mov",
+  "frames": 120,
+  "handle": 30
+ },
+ "A3": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/A3_v2.mov",
+  "frames": 168,
+  "handle": 30
+ },
+ "A4": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/A4_v2.mov",
+  "frames": 192,
+  "handle": 30
+ },
+ "A5": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/A5_v2.mov",
+  "frames": 168,
+  "handle": 30
+ },
+ "B1": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/B1_v2.mov",
+  "frames": 144,
+  "handle": 30
+ },
+ "B2": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/B2_v2.mov",
+  "frames": 144,
+  "handle": 30
+ },
+ "B3": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/B3_v2.mov",
+  "frames": 144,
+  "handle": 30
+ },
+ "B4": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/B4_v4.mov",
+  "frames": 168,
+  "handle": 30
+ },
+ "B7": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/B7_v4.mov",
+  "frames": 192,
+  "handle": 30
+ },
+ "B10": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/B10_v2.mov",
+  "frames": 168,
+  "handle": 30
+ },
+ "C1": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/C1_v2.mov",
+  "frames": 168,
+  "handle": 30
+ },
+ "C1b": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/C1b_v2.mov",
+  "frames": 96,
+  "handle": 30
+ },
+ "C2": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/C2_v2.mov",
+  "frames": 144,
+  "handle": 30
+ },
+ "C3": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/C3_v2.mov",
+  "frames": 240,
+  "handle": 30
+ },
+ "D1": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/D1_v2.mov",
+  "frames": 144,
+  "handle": 30
+ },
+ "D2": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/D2_v2.mov",
+  "frames": 168,
+  "handle": 30
+ },
+ "D3": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/D3_v2.mov",
+  "frames": 144,
+  "handle": 30
+ },
+ "D4": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/D4_v2.mov",
+  "frames": 120,
+  "handle": 30
+ },
+ "D5": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/D5_v2.mov",
+  "frames": 120,
+  "handle": 30
+ },
+ "D6": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/D6_v2.mov",
+  "frames": 144,
+  "handle": 30
+ },
+ "D7": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/D7_v2.mov",
+  "frames": 144,
+  "handle": 30
+ },
+ "D8": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/D8_v2.mov",
+  "frames": 168,
+  "handle": 30
+ },
+ "E1": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/E1_v2.mov",
+  "frames": 288,
+  "handle": 30
+ },
+ "E2": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/E2_v4.mov",
+  "frames": 192,
+  "handle": 30
+ },
+ "E3": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/E3_v4.mov",
+  "frames": 144,
+  "handle": 30
+ },
+ "E4": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/E4_v4.mov",
+  "frames": 192,
+  "handle": 30
+ },
+ "E4b": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/E4b_v2.mov",
+  "frames": 144,
+  "handle": 30
+ },
+ "E4c": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/E4c_v2.mov",
+  "frames": 144,
+  "handle": 30
+ },
+ "E4d": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/E4d_v2.mov",
+  "frames": 120,
+  "handle": 30
+ },
+ "E5": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/E5_v2.mov",
+  "frames": 120,
+  "handle": 30
+ },
+ "E6": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/E6_v2.mov",
+  "frames": 168,
+  "handle": 30
+ },
+ "F1": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/F1_v2.mov",
+  "frames": 120,
+  "handle": 30
+ },
+ "F2": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/F2_v2.mov",
+  "frames": 144,
+  "handle": 30
+ },
+ "F3": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/F3_v2.mov",
+  "frames": 120,
+  "handle": 30
+ },
+ "F4": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/F4_v2.mov",
+  "frames": 168,
+  "handle": 30
+ },
+ "G1": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/G1_v2.mov",
+  "frames": 288,
+  "handle": 30
+ },
+ "G2": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/G2_v2.mov",
+  "frames": 192,
+  "handle": 30
+ },
+ "G3": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/G3_v2.mov",
+  "frames": 168,
+  "handle": 30
+ },
+ "G4": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/G4_v2.mov",
+  "frames": 144,
+  "handle": 30
+ },
+ "G5": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/G5_v2.mov",
+  "frames": 168,
+  "handle": 30
+ },
+ "G7": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/G7_v2.mov",
+  "frames": 144,
+  "handle": 30
+ },
+ "G8": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/G8_v4.mov",
+  "frames": 168,
+  "handle": 30
+ },
+ "G9": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/G9_v4.mov",
+  "frames": 144,
+  "handle": 30
+ },
+ "G10": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/G10_v2.mov",
+  "frames": 336,
+  "handle": 30
+ },
+ "B5": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/B5_v2.mov",
+  "frames": 144,
+  "handle": 30
+ },
+ "B7b": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/B7b_v3.mov",
+  "frames": 120,
+  "handle": 30
+ },
+ "B8": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/B8_v4.mov",
+  "frames": 144,
+  "handle": 30
+ },
+ "B7_v5": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/B7_v5.mov",
+  "frames": 192,
+  "rendered": [
+   19,
+   174
+  ],
+  "handle": 30
+ },
+ "G1_v5": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/G1_v5.mov",
+  "frames": 288,
+  "rendered": [
+   1,
+   288
+  ],
+  "handle": 30
+ },
+ "B8_v5": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/B8_v5.mov",
+  "frames": 144,
+  "rendered": [
+   7,
+   138
+  ],
+  "handle": 30
+ },
+ "B10_v5": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/B10_v5.mov",
+  "frames": 168,
+  "rendered": [
+   19,
+   150
+  ],
+  "handle": 30
+ },
+ "A4_v5": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/A4_v5.mov",
+  "frames": 192,
+  "rendered": [
+   19,
+   174
+  ],
+  "handle": 30
+ },
+ "B1_v5": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/B1_v5.mov",
+  "frames": 144,
+  "rendered": [
+   1,
+   131
+  ],
+  "handle": 30
+ },
+ "B2_v5": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/B2_v5.mov",
+  "frames": 144,
+  "rendered": [
+   7,
+   138
+  ],
+  "handle": 30
+ },
+ "B3_v5": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/B3_v5.mov",
+  "frames": 144,
+  "rendered": [
+   7,
+   138
+  ],
+  "handle": 30
+ },
+ "B4_v5": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/B4_v5.mov",
+  "frames": 168,
+  "rendered": [
+   13,
+   168
+  ],
+  "handle": 30
+ },
+ "D1_v5": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/D1_v5.mov",
+  "frames": 144,
+  "rendered": [
+   7,
+   138
+  ],
+  "handle": 30
+ },
+ "D4_v5": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/D4_v5.mov",
+  "frames": 120,
+  "rendered": [
+   7,
+   114
+  ],
+  "handle": 30
+ },
+ "D1_v6": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/D1_v6.mov",
+  "frames": 144,
+  "rendered": [
+   10,
+   87
+  ],
+  "handle": 30
+ },
+ "D5_v5": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/D5_v5.mov",
+  "frames": 120,
+  "rendered": [
+   7,
+   114
+  ],
+  "handle": 30
+ },
+ "C3_v5": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/C3_v5.mov",
+  "frames": 240,
+  "rendered": [
+   19,
+   174
+  ],
+  "handle": 30
+ },
+ "E1_v5": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/E1_v5.mov",
+  "frames": 288,
+  "rendered": [
+   139,
+   288
+  ],
+  "handle": 30
+ },
+ "E2_v5": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/E2_v5.mov",
+  "frames": 192,
+  "rendered": [
+   19,
+   174
+  ],
+  "handle": 30
+ },
+ "E4_v5": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/E4_v5.mov",
+  "frames": 192,
+  "rendered": [
+   19,
+   126
+  ],
+  "handle": 30
+ },
+ "E4c_v5": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/E4c_v5.mov",
+  "frames": 144,
+  "rendered": [
+   7,
+   138
+  ],
+  "handle": 30
+ },
+ "E5_v5": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/E5_v5.mov",
+  "frames": 120,
+  "rendered": [
+   7,
+   114
+  ],
+  "handle": 30
+ },
+ "E6_v5": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/E6_v5.mov",
+  "frames": 168,
+  "rendered": [
+   19,
+   150
+  ],
+  "handle": 30
+ },
+ "F2_v5": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/F2_v5.mov",
+  "frames": 144,
+  "rendered": [
+   7,
+   138
+  ],
+  "handle": 30
+ },
+ "G4_v5": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/G4_v5.mov",
+  "frames": 144,
+  "rendered": [
+   19,
+   144
+  ],
+  "handle": 30
+ },
+ "G2_v5": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/G2_v5.mov",
+  "frames": 192,
+  "rendered": [
+   7,
+   186
+  ],
+  "handle": 30
+ },
+ "G5_v5": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/G5_v5.mov",
+  "frames": 168,
+  "rendered": [
+   7,
+   138
+  ],
+  "handle": 30
+ },
+ "G7_v5": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/G7_v5.mov",
+  "frames": 144,
+  "rendered": [
+   56,
+   144
+  ],
+  "handle": 30
+ },
+ "G8_v5": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/G8_v5.mov",
+  "frames": 168,
+  "rendered": [
+   1,
+   168
+  ],
+  "handle": 30
+ },
+ "G9_v5": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/G9_v5.mov",
+  "frames": 144,
+  "rendered": [
+   1,
+   144
+  ],
+  "handle": 30
+ },
+ "D8_v5": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/D8_v5.mov",
+  "frames": 168,
+  "rendered": [
+   7,
+   114
+  ],
+  "handle": 30
+ },
+ "G10_v5": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/G10_v5.mov",
+  "frames": 336,
+  "rendered": [
+   1,
+   336
+  ],
+  "handle": 30
+ },
+ "G9_v6": {
+  "file": "~/Movies/NAIWA_BEYOND/resolve/src_v1/G9_v6.mov",
+  "frames": 144,
+  "rendered": [
+   1,
+   144
+  ],
+  "handle": 30
+ }
+}

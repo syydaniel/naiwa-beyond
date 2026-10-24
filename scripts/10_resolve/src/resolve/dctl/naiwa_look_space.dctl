@@ -1,0 +1,72 @@
+// NAIWA BEYOND - scene colour, variant "space": the crossing: cold blacks, clean whites, the warm skin kept
+#define GAIN_R 0.985f
+#define GAIN_G 1.000f
+#define GAIN_B 1.030f
+#define CON 1.090f
+#define PIV 0.360f
+#define SH_R -0.012f
+#define SH_G 0.002f
+#define SH_B 0.018f
+#define HI_R 0.004f
+#define HI_G 0.000f
+#define HI_B -0.004f
+#define SAT 1.020f
+#define GREEN 0.000f
+#define WARM 0.060f
+#define VIG 0.240f
+
+// NAIWA BEYOND - scene colour. The same code in every naiwa_look_*.dctl variant; only the amounts differ.
+// Lives in the POST-CLIP node of a colour group, after the clip's own node (CDL + halation + print curve):
+//   white balance    GAIN_R / G / B
+//   contrast         CON around PIV on the luminance (hue kept), black and white stay put
+//   split tone       SH_* tints the low mid-tones, HI_* the upper ones (nothing at pure black / white)
+//   saturation       SAT overall; GREEN adds to foliage greens, WARM to skin / sand yellows and oranges
+//   vignette         VIG darkens toward the corners (an ellipse that follows the 2.39 frame)
+
+__DEVICE__ float3 transform(int p_Width, int p_Height, int p_X, int p_Y, float p_R, float p_G, float p_B)
+{
+    float r = p_R * GAIN_R;
+    float g = p_G * GAIN_G;
+    float b = p_B * GAIN_B;
+
+    const float Y = 0.2126f * r + 0.7152f * g + 0.0722f * b;
+    float Yc = Y;
+    if (Y > 0.0f && Y < 1.0f) {
+        Yc = (Y < PIV) ? PIV * _powf(Y / PIV, CON) : 1.0f - (1.0f - PIV) * _powf((1.0f - Y) / (1.0f - PIV), CON);
+    }
+    const float k = (Y > 0.000001f) ? (Yc / Y) : 1.0f;
+    r = r * k;
+    g = g * k;
+    b = b * k;
+
+    const float Y1 = _saturatef(0.2126f * r + 0.7152f * g + 0.0722f * b);
+    const float sh = 6.75f * Y1 * (1.0f - Y1) * (1.0f - Y1);
+    const float hi = Y1 * Y1 * (3.0f - 2.0f * Y1) * (1.0f - Y1) * 2.0f;
+    r += SH_R * sh + HI_R * hi;
+    g += SH_G * sh + HI_G * hi;
+    b += SH_B * sh + HI_B * hi;
+
+    const float Y2 = 0.2126f * r + 0.7152f * g + 0.0722f * b;
+    const float mx = _fmaxf(r, _fmaxf(g, b));
+    const float mn = _fminf(r, _fminf(g, b));
+    const float ch = mx - mn;
+    float green = 0.0f;
+    float warm = 0.0f;
+    if (ch > 0.0001f) {
+        green = _saturatef((g - _fmaxf(r, b)) / ch);
+        warm = _saturatef((_fminf(r, g) - b) / ch) * _saturatef((r - b) / ch);
+    }
+    const float s = SAT + GREEN * green + WARM * warm;
+    r = Y2 + (r - Y2) * s;
+    g = Y2 + (g - Y2) * s;
+    b = Y2 + (b - Y2) * s;
+
+    const float cx = ((float)p_Width - 1.0f) * 0.5f;
+    const float cy = ((float)p_Height - 1.0f) * 0.5f;
+    const float ex = ((float)p_X - cx) / cx;
+    const float ey = ((float)p_Y - cy) / cy;
+    float v = _saturatef((_sqrtf(ex * ex + ey * ey) * 0.70711f - 0.42f) / 0.62f);
+    v = v * v * (3.0f - 2.0f * v);
+    const float vg = 1.0f - VIG * v;
+    return make_float3(_saturatef(r * vg), _saturatef(g * vg), _saturatef(b * vg));
+}

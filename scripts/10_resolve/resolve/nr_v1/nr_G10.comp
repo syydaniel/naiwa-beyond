@@ -1,0 +1,280 @@
+Composition {
+	CurrentTime = 0,
+	RenderRange = { 0, 311 },
+	GlobalRange = { -30, 365 },
+	CurrentID = 10,
+	HiQ = true,
+	PlaybackUpdateMode = 0,
+	StereoMode = false,
+	Version = "DaVinci Resolve Studio 21.1.0.0014",
+	SavedOutputs = 0,
+	HeldTools = 0,
+	DisabledTools = 0,
+	LockedTools = 0,
+	AudioOffset = 0,
+	Resumable = true,
+	OutputClips = {
+	},
+	Tools = {
+		Deflicker1 = ofx.com.blackmagicdesign.resolvefx.Deflicker {
+			Inputs = {
+				Source = Input {
+					SourceOp = "MediaIn1",
+					Source = "Output",
+				},
+				deflickerSettings = Input { Value = FuID { "PARAMETER_SETTINGS_TIMELAPSE" }, },
+				advancedControlsGroup = Input { Value = 1, },
+				neighbourhoodWidth = Input { Value = FuID { "NEIGHBOURHOOD_WIDTH_3" }, },
+				moEstType = Input { Value = FuID { "OF_MODE_CLGTV" }, },
+				motionRange = Input {
+					Value = FuID { "MOTION_RANGE_SMALL" },
+					Disabled = true,
+				},
+				splitThreshs = Input { Value = 0, },
+				lumaThresh = Input { Value = 100, },
+				chromaThresh = Input { Value = 100, },
+				motionThresh = Input {
+					Value = 100,
+					Disabled = true,
+				},
+				optimizeGroup = Input { Value = 0, },
+				lowDetailMotion = Input {
+					Value = 1,
+					Disabled = true,
+				},
+				limitArea = Input { Value = 0, },
+				targetXPosition = Input { Value = 0.5, },
+				targetYPosition = Input { Value = 0.5, },
+				targetWidth = Input { Value = 0.200000002980232, },
+				targetHeight = Input { Value = 0.25, },
+				restoreDetailGroup = Input { Value = 0, },
+				detailRestored = Input { Value = 0.349999994039536, },
+				isShowRestoredDetail = Input { Value = 0, },
+				pluginOutput = Input { Value = FuID { "PLUGIN_OUTPUT_DEFLICKERED" }, },
+				isSkipColorInfo = Input { Value = 0, },
+				gangThreshs = Input { Value = 0, },
+				isLegacyBlur = Input { Value = 0, },
+				blendGroup = Input { Value = 0, },
+				blendIn = Input { Value = 1, },
+				blend = Input { Value = 0, },
+				ignoreContentShape = Input { Value = 0, },
+				legacyIsProcessRGBOnly = Input { Value = 0, },
+				IsNoTemporalFramesReqd = Input { Value = 0, },
+				srcProcessingAlphaMode = Input { Value = -1, },
+				dstProcessingAlphaMode = Input { Value = -1, },
+				resolvefxVersion = Input { Value = "1.4", }
+			},
+		},
+		NR1 = ofx.com.blackmagicdesign.resolvefx.NoiseReduction {
+			Inputs = {
+				Source = Input {
+					SourceOp = "Deflicker1",
+					Source = "Output",
+				},
+				temporalNRGroup = Input { Value = 1, },
+				neighbourhoodWidth = Input { Value = FuID { "NeighbourhoodWidth5" }, },
+				moEstType = Input { Value = FuID { "MoEstModeTVL1" }, },
+				motionRange = Input { Value = FuID { "MotionRangeLarge" }, },
+				temporalThreshGroup = Input { Value = 1, },
+				temporalThreshIsSplit = Input { Value = 0, },
+				temporalLumaThresh = Input { Value = 90, },
+				temporalChromaThresh = Input { Value = 90, },
+				temporalMotionThresh = Input { Value = 70, },
+				temporalBlend = Input { Value = 0, },
+				spatialNRGroup = Input { Value = 1, },
+				spatialMode = Input { Value = FuID { "SpatialModeFaster" }, },
+				spatialRadius = Input { Value = FuID { "SpatialRadiusSmall" }, },
+				spatialThreshGroup = Input { Value = 1, },
+				spatialThreshIsSplit = Input { Value = 0, },
+				spatialLumaThresh = Input { Value = 0, },
+				spatialChromaThresh = Input { Value = 0, },
+				spatialBlend = Input { Value = 0, },
+				neuralGroup = Input { Value = 1, },
+				neuralAnalysePatch = Input { Value = 0, },
+				neuralIsShowPatch = Input {
+					Value = 0,
+					Disabled = true,
+				},
+				neuralLumaNoise = Input { Value = 0, },
+				neuralChromaNoise = Input { Value = 0, },
+				analysisRectGroup = Input { Value = 1, },
+				analysisIsFromPatch = Input { Value = 0, },
+				analysisXYPos = Input { Value = { 0.5, 0.5 }, },
+				analysisWidth = Input { Value = 0.034000001847744, },
+				analysisHeight = Input { Value = 0.0610000006854534, },
+				legacyIsSpatMatching = Input { Value = 0, },
+				legacyIsTempMatching = Input { Value = 0, },
+				temporalGangThreshs = Input { Value = 1, },
+				spatialGangThreshs = Input { Value = 1, },
+				blendGroup = Input { Value = 0, },
+				blendIn = Input { Value = 1, },
+				blend = Input { Value = 0, },
+				ignoreContentShape = Input { Value = 0, },
+				legacyIsProcessRGBOnly = Input { Value = 0, },
+				IsNoTemporalFramesReqd = Input { Value = 0, },
+				srcProcessingAlphaMode = Input { Value = -1, },
+				dstProcessingAlphaMode = Input { Value = -1, },
+				resolvefxVersion = Input { Value = "1.3", }
+			},
+		},
+		Sharp1 = UnsharpMask {
+			Inputs = {
+				XSize = Input { Value = 1.5, },
+				YSize = Input { Value = 1.5, },
+				Gain = Input { Value = 0.5, },
+				Threshold = Input { Value = 0.02, },
+				Input = Input {
+					SourceOp = "NR1",
+					Source = "Output",
+				}
+			},
+		},
+		Deflicker2 = ofx.com.blackmagicdesign.resolvefx.Deflicker {
+			Inputs = {
+				Source = Input {
+					SourceOp = "Sharp1",
+					Source = "Output",
+				},
+				deflickerSettings = Input { Value = FuID { "PARAMETER_SETTINGS_TIMELAPSE" }, },
+				advancedControlsGroup = Input { Value = 1, },
+				neighbourhoodWidth = Input { Value = FuID { "NEIGHBOURHOOD_WIDTH_3" }, },
+				moEstType = Input { Value = FuID { "OF_MODE_CLGTV" }, },
+				motionRange = Input {
+					Value = FuID { "MOTION_RANGE_SMALL" },
+					Disabled = true,
+				},
+				splitThreshs = Input { Value = 0, },
+				lumaThresh = Input { Value = 100, },
+				chromaThresh = Input { Value = 100, },
+				motionThresh = Input {
+					Value = 100,
+					Disabled = true,
+				},
+				optimizeGroup = Input { Value = 0, },
+				lowDetailMotion = Input {
+					Value = 1,
+					Disabled = true,
+				},
+				limitArea = Input { Value = 0, },
+				targetXPosition = Input { Value = 0.5, },
+				targetYPosition = Input { Value = 0.5, },
+				targetWidth = Input { Value = 0.200000002980232, },
+				targetHeight = Input { Value = 0.25, },
+				restoreDetailGroup = Input { Value = 0, },
+				detailRestored = Input { Value = 0.349999994039536, },
+				isShowRestoredDetail = Input { Value = 0, },
+				pluginOutput = Input { Value = FuID { "PLUGIN_OUTPUT_DEFLICKERED" }, },
+				isSkipColorInfo = Input { Value = 0, },
+				gangThreshs = Input { Value = 0, },
+				isLegacyBlur = Input { Value = 0, },
+				blendGroup = Input { Value = 0, },
+				blendIn = Input { Value = 1, },
+				blend = Input { Value = 0, },
+				ignoreContentShape = Input { Value = 0, },
+				legacyIsProcessRGBOnly = Input { Value = 0, },
+				IsNoTemporalFramesReqd = Input { Value = 0, },
+				srcProcessingAlphaMode = Input { Value = -1, },
+				dstProcessingAlphaMode = Input { Value = -1, },
+				resolvefxVersion = Input { Value = "1.4", }
+			},
+		},
+		MediaOut1 = Saver {
+			Inputs = {
+				Index = Input { Value = "0", },
+				Input = Input {
+					SourceOp = "Deflicker2",
+					Source = "Output",
+				}
+			},
+		},
+		MediaIn1 = Loader {
+			ExtentSet = true,
+			CustomData = {
+				MediaProps = {
+					MEDIA_AUDIO_TRACKS_DESC = {
+						{
+							MEDIA_AUDIO_BIT_DEPTH = 32,
+							MEDIA_AUDIO_FRAME_RATE = 24,
+							MEDIA_AUDIO_NUM_CHANNELS = 2,
+							MEDIA_AUDIO_SAMPLE_RATE = 48000,
+							MEDIA_AUDIO_START_TIME = 0,
+							MEDIA_AUDIO_TRACK_ID = "Timeline Audio",
+							MEDIA_AUDIO_TRACK_NAME = "Timeline Audio [NAIWA_BEYOND_finecut_v4]"
+						}
+					},
+					MEDIA_AUDIO_TRACKS_NUM = 1,
+					MEDIA_FORMAT_TYPE = "QuickTime",
+					MEDIA_HAS_AUDIO = true,
+					MEDIA_HEIGHT = 804,
+					MEDIA_ID = "5af81b75-c077-4fed-a527-5d484efd95f1",
+					MEDIA_IS_SOURCE_RES = true,
+					MEDIA_MARK_IN = 0,
+					MEDIA_MARK_OUT = 311,
+					MEDIA_NAME = "G10_v5.mov",
+					MEDIA_NUM_FRAMES = 396,
+					MEDIA_NUM_LAYERS = 1,
+					MEDIA_PAR = 1,
+					MEDIA_PATH = "~/Movies/NAIWA_BEYOND/resolve/src_v1/G10_v5.mov",
+					MEDIA_SRC_FRAME_RATE = 24,
+					MEDIA_START_FRAME = -30,
+					MEDIA_WIDTH = 1920
+				},
+			},
+			Inputs = {
+				GlobalIn = Input { Value = -30, },
+				GlobalOut = Input { Value = 365, },
+				AudioTrack = Input { Value = FuID { "Timeline Audio" }, },
+				Layer = Input { Value = "0", },
+				ClipTimeStart = Input { Value = -30, },
+				ClipTimeEnd = Input { Value = 365, },
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				DeepOutputMode = Input {
+					Value = 0,
+					Disabled = true,
+				},
+			},
+			Version = 1,
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Multiframe = true,
+					Filename = "~/Movies/NAIWA_BEYOND/resolve/src_v1/G10_v5.mov",
+					Length = 396,
+					LengthSetManually = true,
+					GlobalStart = -30,
+					GlobalEnd = 365,
+					TrimIn = -30,
+					TrimOut = 365,
+				}
+			}
+		}
+	},
+	Frames = {
+	},
+	Prefs = {
+		Comp = {
+			Interactive = {
+				Proxy = {
+					Scale = 1,
+				},
+			},
+			Paths = {
+				Map = {
+					["ResolveCaches:"] = "~/Movies/CacheClip/b78e2267-67ef-4db2-b7a2-c1ae8a7e4c13/9f779665-4eaf-479a-85f7-3451b7ae4d1e/f2986777-2129-46c4-930e-188206236f87/Fusion",
+				},
+			},
+			FrameFormat = {
+				Height = 804,
+				Rate = 24,
+				GuideRatio = 1.77777777777778,
+				DepthFull = 3,
+				DepthPreview = 3,
+				DepthInteractive = 3,
+			},
+			Unsorted = {
+				GlobalStart = 4294967266,
+				GlobalEnd = 365
+			},
+		}
+	},
+}

@@ -1,0 +1,170 @@
+{
+ "note": "Act 3 recut to about 3:30. keep: id: [in seconds into the source shot, duration s]. G1 and G10 are rendered whole (render_whole).",
+ "drop": [
+  "A3",
+  "A5",
+  "B5",
+  "B7b",
+  "C1b",
+  "D3",
+  "D7",
+  "E3",
+  "E4d",
+  "F3",
+  "G3",
+  "C1"
+ ],
+ "keep": {
+  "A1": [
+   1.0,
+   6.0
+  ],
+  "A2": [
+   0.5,
+   4.0
+  ],
+  "A4": [
+   1.0,
+   6.0
+  ],
+  "B1": [
+   0.2,
+   5.0
+  ],
+  "B2": [
+   0.5,
+   5.0
+  ],
+  "B3": [
+   0.5,
+   5.0
+  ],
+  "B4": [
+   0.75,
+   6.0
+  ],
+  "B7": [
+   1.0,
+   6.0
+  ],
+  "B8": [
+   0.5,
+   5.0
+  ],
+  "B10": [
+   1.0,
+   5.0
+  ],
+  "C3": [
+   1.0,
+   6.0
+  ],
+  "D1": [
+   0.5,
+   3.0
+  ],
+  "D4": [
+   0.5,
+   4.0
+  ],
+  "D5": [
+   0.5,
+   4.0
+  ],
+  "D8": [
+   0.5,
+   4.0
+  ],
+  "E1": [
+   6.0,
+   6.0
+  ],
+  "E2": [
+   1.0,
+   6.0
+  ],
+  "E4": [
+   1.0,
+   4.0
+  ],
+  "E4c": [
+   0.5,
+   5.0
+  ],
+  "E5": [
+   0.5,
+   4.0
+  ],
+  "E6": [
+   1.0,
+   5.0
+  ],
+  "F1": [
+   0.4,
+   4.0
+  ],
+  "F2": [
+   0.5,
+   5.0
+  ],
+  "F4": [
+   0.5,
+   6.0
+  ],
+  "G1": [
+   1.0,
+   10.0
+  ],
+  "G2": [
+   0.5,
+   7.0
+  ],
+  "G4": [
+   1.0,
+   5.0
+  ],
+  "G5": [
+   0.5,
+   5.0
+  ],
+  "G7": [
+   2.5417,
+   3.4583
+  ],
+  "G8": [
+   0.0,
+   7.0
+  ],
+  "G9": [
+   0.0,
+   6.0
+  ],
+  "G10": [
+   0.0,
+   13.0
+  ],
+  "C2": [
+   0.0,
+   6.0
+  ]
+ },
+ "vo_moves": {
+  "L13": [
+   "B1",
+   0.25
+  ],
+  "L12": [
+   "C2",
+   4.3
+  ]
+ },
+ "render_whole": [
+  "G1",
+  "G10"
+ ],
+ "handle_frames": 6,
+ "note_g4": "G4 in 1.0: the touchdown is at source 5.93 s (design T_TD2); a start at 0.5 would cut it off",
+ "active": true,
+ "note_c2": "C1 is not in the cut; C2 (underwater: the seed sinks and settles) takes its place",
+ "note_trim": "shots kept short to save render time: D1 3 s, C3 6 s, E1 6 s (its last 6 s), D8 4 s, E4 4 s, G5 5 s"
+}

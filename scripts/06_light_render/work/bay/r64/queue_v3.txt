@@ -1,0 +1,54 @@
+B7|19-174|||
+RUN|work/bay/look3/lapse_cal2.sh
+RUN|PICKFILE=ld6_pick.txt work/bay/look3/run_ld.sh ld6
+B7|19-174|||
+G1|1-288|||
+RUN|true
+B8|7-138|||
+RUN|work/bay/look3/run_ld10.sh
+B10|19-150|||
+A4|19-174|||
+B1|1-131|||
+B2|7-138|||{'hide': ['BAY_WindDust', 'BAY_Spores', 'BAY_Motes', 'BAY_Sprites', 'BAY_Sprite'], 'fstop': 1.0, 'focus_m': 300.0}
+B3|7-138|||{'hide': ['BAY_WindDust', 'BAY_Spores', 'BAY_Motes', 'BAY_Sprites', 'BAY_Sprite']}
+B4|13-168|||{'hide': ['BAY_WindDust', 'BAY_Spores', 'BAY_Motes', 'BAY_Sprites', 'BAY_Sprite']}
+D1|7-138|||
+D4|7-114|||
+D1|10-87|||{'spp': 256}
+RUN|SRC_VER=6 nice -n 10 python3 src/resolve/make_sources_v5.py D1 > resolve/make_sources_v6_D1.log 2>&1
+D5|7-114|||
+C3|19-174|||
+RUN|nice -n 10 python3 src/resolve/make_sources_v5.py C3 > resolve/make_sources_v5_C3.log 2>&1
+E1|139-288|||
+RUN|nice -n 10 python3 src/resolve/make_sources_v5.py E1 > resolve/make_sources_v5_E1.log 2>&1
+E2|19-174|||{'spp': 192}
+RUN|nice -n 10 python3 src/resolve/make_sources_v5.py E2 > resolve/make_sources_v5_E2.log 2>&1
+E4|19-126|||{'spp': 192}
+RUN|nice -n 10 python3 src/resolve/make_sources_v5.py E4 > resolve/make_sources_v5_E4.log 2>&1
+E4c|7-138|||
+RUN|nice -n 10 python3 src/resolve/make_sources_v5.py E4c > resolve/make_sources_v5_E4c.log 2>&1
+E5|7-114|||
+RUN|nice -n 10 python3 src/resolve/make_sources_v5.py E5 > resolve/make_sources_v5_E5.log 2>&1
+E6|19-150|||
+RUN|nice -n 10 python3 src/resolve/make_sources_v5.py E6 > resolve/make_sources_v5_E6.log 2>&1
+F2|7-138|||
+RUN|nice -n 10 python3 src/resolve/make_sources_v5.py F2 > resolve/make_sources_v5_F2.log 2>&1
+G4|19-144|||{'hide': ['BAY_WindDust', 'BAY_Spores', 'BAY_Motes', 'BAY_Sprites', 'BAY_Sprite']}
+RUN|nice -n 10 python3 src/resolve/make_sources_v5.py G4 > resolve/make_sources_v5_G4.log 2>&1
+G2|7-186|||{'hide': ['BAY_WindDust', 'BAY_Spores', 'BAY_Motes', 'BAY_Sprites', 'BAY_Sprite']}
+RUN|nice -n 10 python3 src/resolve/make_sources_v5.py G2 > resolve/make_sources_v5_G2.log 2>&1
+G5|7-138|||
+RUN|nice -n 10 python3 src/resolve/make_sources_v5.py G5 > resolve/make_sources_v5_G5.log 2>&1
+G7|56-144|||{'hide': ['BAY_WindDust', 'BAY_Spores', 'BAY_Motes', 'BAY_Sprites', 'BAY_Sprite']}
+RUN|nice -n 10 python3 src/resolve/make_sources_v5.py G7 > resolve/make_sources_v5_G7.log 2>&1
+G8|1-168|||{'spp': 192}
+RUN|nice -n 10 python3 src/resolve/make_sources_v5.py G8 > resolve/make_sources_v5_G8.log 2>&1
+G9|1-144|||{'hide': ['BAY_WindDust', 'BAY_Spores', 'BAY_Motes', 'BAY_Sprites', 'BAY_Sprite']}
+RUN|nice -n 10 python3 src/resolve/make_sources_v5.py G9 > resolve/make_sources_v5_G9.log 2>&1
+D8|7-114|||
+RUN|nice -n 10 python3 src/resolve/make_sources_v5.py D8 > resolve/make_sources_v5_D8.log 2>&1
+G10|1-336|||{'hide': ['BAY_WindDust', 'BAY_Spores', 'BAY_Motes', 'BAY_Sprites', 'BAY_Sprite']}
+RUN|nice -n 10 python3 src/resolve/make_sources_v5.py G10 > resolve/make_sources_v5_G10.log 2>&1
+RUN|mv work/bay/full64/G9 work/bay/full64/_G9_crease_v1 && echo moved
+G9|1-144|||{'hide': ['BAY_WindDust', 'BAY_Spores', 'BAY_Motes', 'BAY_Sprites', 'BAY_Sprite'], 'head2spine': True}
+RUN|nice -n 10 python3 src/resolve/make_sources_v5.py G9 > resolve/make_sources_v5_G9b.log 2>&1

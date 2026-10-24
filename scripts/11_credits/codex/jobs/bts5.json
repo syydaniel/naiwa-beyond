@@ -1,0 +1,53 @@
+[
+ {
+  "id": "bts13b_laugh_f2",
+  "refs": [
+   "codex/out/bts13_laugh_ng.png",
+   "codex/refs/naiwa_front.png",
+   "codex/refs/naiwa_34.png",
+   "codex/refs/meme_laugh_pose.png"
+  ],
+  "labels": [
+   "THE photograph to recreate (same set, same camera position, same lens, same lighting, same framing, same clapperboard and hand)",
+   "character reference (front view)",
+   "character reference (three-quarter view)",
+   "pose and expression reference only (laughing, holding the belly)"
+  ],
+  "prompt": "Recreate Image 1 as the next frame of a stop-motion animation: keep EVERYTHING identical (the spaceship set, the lights, the camera angle, the framing, the size and place of Naiwa on the platform, the colours, the clapperboard and the hand), and change ONLY Naiwa's pose slightly as it keeps laughing uncontrollably with both hands on its belly, eyes squeezed into happy arcs, mouth wide open: its head thrown further back, mouth even wider, body leaning back a little more, one foot lifting off the platform.",
+  "aspect": "3:2"
+ },
+ {
+  "id": "bts13c_laugh_f3",
+  "refs": [
+   "codex/out/bts13_laugh_ng.png",
+   "codex/refs/naiwa_front.png",
+   "codex/refs/naiwa_34.png",
+   "codex/refs/meme_laugh_pose.png"
+  ],
+  "labels": [
+   "THE photograph to recreate (same set, same camera position, same lens, same lighting, same framing, same clapperboard and hand)",
+   "character reference (front view)",
+   "character reference (three-quarter view)",
+   "pose and expression reference only (laughing, holding the belly)"
+  ],
+  "prompt": "Recreate Image 1 as the next frame of a stop-motion animation: keep EVERYTHING identical (the spaceship set, the lights, the camera angle, the framing, the size and place of Naiwa on the platform, the colours, the clapperboard and the hand), and change ONLY Naiwa's pose slightly as it keeps laughing uncontrollably with both hands on its belly, eyes squeezed into happy arcs, mouth wide open: bent forward with laughter, head down, shoulders up, cheeks squashed, tears of laughter flying.",
+  "aspect": "3:2"
+ },
+ {
+  "id": "bts13d_laugh_f4",
+  "refs": [
+   "codex/out/bts13_laugh_ng.png",
+   "codex/refs/naiwa_front.png",
+   "codex/refs/naiwa_34.png",
+   "codex/refs/meme_laugh_pose.png"
+  ],
+  "labels": [
+   "THE photograph to recreate (same set, same camera position, same lens, same lighting, same framing, same clapperboard and hand)",
+   "character reference (front view)",
+   "character reference (three-quarter view)",
+   "pose and expression reference only (laughing, holding the belly)"
+  ],
+  "prompt": "Recreate Image 1 as the next frame of a stop-motion animation: keep EVERYTHING identical (the spaceship set, the lights, the camera angle, the framing, the size and place of Naiwa on the platform, the colours, the clapperboard and the hand), and change ONLY Naiwa's pose slightly as it keeps laughing uncontrollably with both hands on its belly, eyes squeezed into happy arcs, mouth wide open: leaning to one side, almost toppling over, one hand slapping its belly, the other waving in the air.",
+  "aspect": "3:2"
+ }
+]

@@ -1,0 +1,17 @@
+[
+ {
+  "id": "mosaic_laugh_f1",
+  "refs": [
+   "codex/refs/naiwa_front.png",
+   "codex/refs/naiwa_34.png",
+   "codex/refs/meme_laugh_pose.png"
+  ],
+  "labels": [
+   "character reference (front view)",
+   "character reference (three-quarter view)",
+   "pose and expression reference only (laughing, holding the belly)"
+  ],
+  "prompt": "The character is Naiwa from the reference images (Images 1-3): an 18 cm tall soft, rubbery, slightly glossy yellow-orange frog-like creature with a pear-shaped body, a cream belly patch, a small head with two round green eyes and a tiny thin smiling mouth, small olive-brown four-fingered hands and three-toed feet. Keep its shape, proportions, colours and face exactly as in the references, as if this little character were a real living actor. Its expression and pose follow Image 3 (only the pose and expression, not the design). An iconic studio portrait for a photo mosaic: Naiwa alone, full body, centred, standing and laughing uncontrollably with both hands clutching its big belly, eyes squeezed shut into two happy arcs, mouth stretched wide open in a huge laugh showing small teeth, body bent back with laughter. Plain, smooth, dark warm-brown seamless studio background with a soft gradient, a warm key light from the front left and a bright golden rim light outlining its whole silhouette; the character fills about 80% of the frame height. Clean, sharp, photographic.",
+  "aspect": "3:2"
+ }
+]

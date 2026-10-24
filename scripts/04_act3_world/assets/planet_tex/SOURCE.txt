@@ -1,0 +1,4 @@
+Planet textures: Solar System Scope (https://www.solarsystemscope.com/textures/), license CC BY 4.0
+(attribution required in the film credits: "Planet textures: Solar System Scope, CC BY 4.0").
+Files: 8k_jupiter.jpg (4096x2048), 8k_saturn.jpg, 8k_saturn_ring_alpha.png (8192x500), 2k_neptune.jpg.
+Used as source detail only: recoloured and remixed into the fictional giant of 《奶蛙·彼岸》 (src/bay/planet_tex.py).

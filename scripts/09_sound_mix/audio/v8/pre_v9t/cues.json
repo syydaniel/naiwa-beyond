@@ -1,0 +1,940 @@
+{
+ "film": 338.5413,
+ "end": 487.5413,
+ "shots": {
+  "PRO": 0.0,
+  "ACT1": 12.0,
+  "BLK1": 73.0,
+  "ACT2": 74.5,
+  "A1": 147.583,
+  "A2": 153.583,
+  "A4": 157.583,
+  "B1": 163.583,
+  "B2": 168.583,
+  "B3": 173.583,
+  "B4": 178.583,
+  "B7": 184.583,
+  "B8": 190.583,
+  "B10": 195.583,
+  "C2": 200.583,
+  "C3": 206.583,
+  "D1": 212.583,
+  "D4": 215.583,
+  "D5": 219.583,
+  "D8": 223.583,
+  "BLK2": 227.583,
+  "E1": 230.583,
+  "E2": 236.583,
+  "E4": 242.583,
+  "E4c": 246.583,
+  "E5": 251.583,
+  "E6": 255.583,
+  "F1": 260.58299999999997,
+  "F2": 264.58299999999997,
+  "F4": 269.58299999999997,
+  "BLK3": 275.58299999999997,
+  "G1": 277.08299999999997,
+  "BLK4": 287.08299999999997,
+  "G2": 290.08299999999997,
+  "G4": 297.08299999999997,
+  "G5": 302.08299999999997,
+  "G7": 307.08299999999997,
+  "G8": 310.5413,
+  "G9": 317.5413,
+  "G10": 323.5413,
+  "BLK5": 336.5413,
+  "CREDITS": 338.5413
+ },
+ "vo": [
+  [
+   "L01",
+   15.4
+  ],
+  [
+   "L02",
+   45.0
+  ],
+  [
+   "L03",
+   57.71
+  ],
+  [
+   "L04",
+   65.05
+  ],
+  [
+   "L05",
+   85.55
+  ],
+  [
+   "L13",
+   163.633
+  ],
+  [
+   "L11",
+   182.433
+  ],
+  [
+   "L06",
+   193.283
+  ],
+  [
+   "L12",
+   204.883
+  ],
+  [
+   "L02",
+   207.083
+  ],
+  [
+   "L14",
+   260.983
+  ],
+  [
+   "L10",
+   266.283
+  ],
+  [
+   "L03",
+   271.683
+  ],
+  [
+   "L07",
+   312.141
+  ]
+ ],
+ "cues": [
+  {
+   "t": 7.0,
+   "bus": "AMB",
+   "src": "Wind 4",
+   "note": "the dry wind"
+  },
+  {
+   "t": 15.4,
+   "bus": "DX",
+   "src": "L01",
+   "note": "我们的池塘，一个接一个，干了。 | narration over the dried ponds",
+   "dur": 3.66,
+   "post": 0.45
+  },
+  {
+   "t": 21.9,
+   "bus": "FX",
+   "src": "Wooden Cage Creaks Moving.M",
+   "note": "boat plank creak"
+  },
+  {
+   "t": 23.2,
+   "bus": "FX",
+   "src": "Rope Creaks Leather.M",
+   "note": "a dry rope"
+  },
+  {
+   "t": 24.3,
+   "bus": "FX",
+   "src": "Wooden Cage Creaks Moving.M",
+   "note": "boat plank creak"
+  },
+  {
+   "t": 26.6,
+   "bus": "FX",
+   "src": "Wooden Cage Creaks Moving.M",
+   "note": "boat plank creak"
+  },
+  {
+   "t": 28.3,
+   "bus": "FX",
+   "src": "Flag",
+   "note": "cloth flaps"
+  },
+  {
+   "t": 28.54,
+   "bus": "FX",
+   "src": "Earring Jingling.M",
+   "note": "the charm by the door"
+  },
+  {
+   "t": 30.79,
+   "bus": "FX",
+   "src": "Earring Jingling.M",
+   "note": "the charm by the door"
+  },
+  {
+   "t": 31.1,
+   "bus": "FX",
+   "src": "Flag",
+   "note": "cloth flaps"
+  },
+  {
+   "t": 32.33,
+   "bus": "FX",
+   "src": "Earring Jingling.M",
+   "note": "the charm by the door"
+  },
+  {
+   "t": 33.63,
+   "bus": "FX",
+   "src": "Earring Jingling.M",
+   "note": "the charm by the door"
+  },
+  {
+   "t": 34.2,
+   "bus": "FX",
+   "src": "Flag",
+   "note": "cloth flaps"
+  },
+  {
+   "t": 34.79,
+   "bus": "FX",
+   "src": "Earring Jingling.M",
+   "note": "the charm by the door"
+  },
+  {
+   "t": 35.333,
+   "bus": "AMB",
+   "src": "LFE Rumble 03",
+   "note": "the storm wall, felt more than heard"
+  },
+  {
+   "t": 40.85,
+   "bus": "FX",
+   "src": "synth",
+   "note": "a gust crosses the mud"
+  },
+  {
+   "t": 45.0,
+   "bus": "DX",
+   "src": "L02",
+   "note": "莲子能睡一千年。找到水，它就会醒。",
+   "dur": 4.87,
+   "post": 0.45
+  },
+  {
+   "t": 47.55,
+   "bus": "FX",
+   "src": "Grass Hay.M",
+   "note": "the dry pod, handled"
+  },
+  {
+   "t": 51.4,
+   "bus": "FX",
+   "src": "Impact Knock",
+   "note": "the last seed knocks in the pod"
+  },
+  {
+   "t": 51.72,
+   "bus": "FX",
+   "src": "Impact Knock",
+   "note": "the last seed knocks in the pod"
+  },
+  {
+   "t": 52.05,
+   "bus": "FX",
+   "src": "Impact Knock",
+   "note": "the last seed knocks in the pod"
+  },
+  {
+   "t": 53.05,
+   "bus": "FX",
+   "src": "Glass Clink Toast.M",
+   "note": "the seed lands in the glass globe"
+  },
+  {
+   "t": 53.14,
+   "bus": "FX",
+   "src": "Water Drip",
+   "note": "plip"
+  },
+  {
+   "t": 53.45,
+   "bus": "FX",
+   "src": "synth",
+   "note": "the seed glows"
+  },
+  {
+   "t": 56.0,
+   "bus": "FX",
+   "src": "Drop Object 2",
+   "note": "the empty pod falls"
+  },
+  {
+   "t": 57.71,
+   "bus": "DX",
+   "src": "L03",
+   "note": "莲花亮了，我们就来找你。",
+   "dur": 3.66,
+   "post": 0.45
+  },
+  {
+   "t": 62.25,
+   "bus": "FX",
+   "src": "Boots On Sand Footsteps.M",
+   "note": "he walks to the rocket: 8 steps to 64.19"
+  },
+  {
+   "t": 65.05,
+   "bus": "DX",
+   "src": "L04",
+   "note": "莲号，发射。 | the word 'launch' ends just before the ignition",
+   "dur": 1.39,
+   "post": 0.03
+  },
+  {
+   "t": 65.29,
+   "bus": "FX",
+   "src": "Boots On Sand Footsteps.M",
+   "note": "the last steps: 2 steps to 65.56"
+  },
+  {
+   "t": 66.0,
+   "bus": "FX",
+   "src": "synth",
+   "note": "the air is sucked back"
+  },
+  {
+   "t": 66.333,
+   "bus": "FX",
+   "src": "Explosion 6",
+   "note": "ignition"
+  },
+  {
+   "t": 66.333,
+   "bus": "FX",
+   "src": "LFE Rumble 02 + Flame Thrower + Jet Take-off",
+   "note": "the rocket roar, cut dead by the black"
+  },
+  {
+   "t": 67.125,
+   "bus": "FX",
+   "src": "Explosion 5",
+   "note": "the pressure wave"
+  },
+  {
+   "t": 67.245,
+   "bus": "FX",
+   "src": "synth",
+   "note": "dust and grit thrown past us"
+  },
+  {
+   "t": 75.6,
+   "bus": "FX",
+   "src": "LFE Hit Impact 06",
+   "note": "the title, in the silence of space"
+  },
+  {
+   "t": 80.5,
+   "bus": "AMB",
+   "src": "Space Ship Interior",
+   "note": "cockpit hum"
+  },
+  {
+   "t": 83.55,
+   "bus": "FX",
+   "src": "Paper Handle.M",
+   "note": "fingers on the photograph"
+  },
+  {
+   "t": 85.55,
+   "bus": "DX",
+   "src": "L05",
+   "note": "前方虫洞。另一边，有水。",
+   "dur": 3.3,
+   "post": 0.45
+  },
+  {
+   "t": 86.75,
+   "bus": "FX",
+   "src": "synth",
+   "note": "nav screen: route"
+  },
+  {
+   "t": 87.48,
+   "bus": "FX",
+   "src": "Dit Hit 1",
+   "note": "nav screen: anomaly"
+  },
+  {
+   "t": 88.08,
+   "bus": "FX",
+   "src": "synth",
+   "note": "nav screen: target"
+  },
+  {
+   "t": 89.5,
+   "bus": "FX",
+   "src": "synth",
+   "note": "the globe glows"
+  },
+  {
+   "t": 94.45,
+   "bus": "FX",
+   "src": "Hand to Metal or Brass.M",
+   "note": "hand on the lever"
+  },
+  {
+   "t": 95.22,
+   "bus": "FX",
+   "src": "Latch 2",
+   "note": "the lever goes over"
+  },
+  {
+   "t": 95.75,
+   "bus": "FX",
+   "src": "synth",
+   "note": "the ship passes"
+  },
+  {
+   "t": 95.833,
+   "bus": "FX",
+   "src": "LFE Rumble 04",
+   "note": "the ring pulls"
+  },
+  {
+   "t": 102.792,
+   "bus": "FX",
+   "src": "synth",
+   "note": "sucked in"
+  },
+  {
+   "t": 104.167,
+   "bus": "FX",
+   "src": "LFE Hit Impact 07",
+   "note": "into the passage"
+  },
+  {
+   "t": 104.167,
+   "bus": "FX",
+   "src": "LFE Rumble 02 + Wind 6 + Jet + cabin rattles",
+   "note": "the passage: outside / through the hull, cut with the picture"
+  },
+  {
+   "t": 106.85,
+   "bus": "FX",
+   "src": "Impact Metal Hit Reverb 04",
+   "note": "debris on the hull"
+  },
+  {
+   "t": 107.28,
+   "bus": "FX",
+   "src": "Metal Hits And Bumps.M",
+   "note": "debris on the hull"
+  },
+  {
+   "t": 107.7,
+   "bus": "FX",
+   "src": "Metal Hits And Bumps.M",
+   "note": "debris on the hull"
+  },
+  {
+   "t": 125.417,
+   "bus": "FX",
+   "src": "LFE Hit Impact 05",
+   "note": "out of the passage"
+  },
+  {
+   "t": 126.1,
+   "bus": "AMB",
+   "src": "Space Ship Interior",
+   "note": "the cabin, very still"
+  },
+  {
+   "t": 126.97,
+   "bus": "FX",
+   "src": "Impact Bump",
+   "note": "the jolt"
+  },
+  {
+   "t": 127.02,
+   "bus": "FX",
+   "src": "Seat Belt Noisy Click.M",
+   "note": "harness"
+  },
+  {
+   "t": 127.7,
+   "bus": "FX",
+   "src": "Glass Scrape Cut.M",
+   "note": "the globe cracks"
+  },
+  {
+   "t": 128.6,
+   "bus": "FX",
+   "src": "Liquid Drops FX 01",
+   "note": "the water escapes"
+  },
+  {
+   "t": 129.2,
+   "bus": "FX",
+   "src": "Water Drip",
+   "note": "floating droplets"
+  },
+  {
+   "t": 133.95,
+   "bus": "FX",
+   "src": "synth",
+   "note": "the black hole: a weight"
+  },
+  {
+   "t": 142.45,
+   "bus": "FX",
+   "src": "synth",
+   "note": "the seed has sprouted"
+  },
+  {
+   "t": 144.45,
+   "bus": "FX",
+   "src": "Hands On Metal Rail.M",
+   "note": "hand on the lever"
+  },
+  {
+   "t": 144.8,
+   "bus": "FX",
+   "src": "synth",
+   "note": "engines up"
+  },
+  {
+   "t": 144.85,
+   "bus": "FX",
+   "src": "synth",
+   "note": "into the white (air, no pitch)"
+  },
+  {
+   "t": 146.75,
+   "bus": "FX",
+   "src": "synth",
+   "note": "white"
+  },
+  {
+   "t": 147.603,
+   "bus": "FX",
+   "src": "LFE Hit Impact 07",
+   "note": "out of the white, over the giant"
+  },
+  {
+   "t": 147.883,
+   "bus": "FX",
+   "src": "synth",
+   "note": "the ship, a point of light"
+  },
+  {
+   "t": 153.583,
+   "bus": "FX",
+   "src": "Fire 1 + LFE Rumble 03 + rattles",
+   "note": "re-entry"
+  },
+  {
+   "t": 155.433,
+   "bus": "FX",
+   "src": "Liquid Sloshing In Bottle.M",
+   "note": "the water in the globe"
+  },
+  {
+   "t": 156.083,
+   "bus": "FX",
+   "src": "Liquid Sloshing In Bottle.M",
+   "note": "the water in the globe"
+  },
+  {
+   "t": 157.583,
+   "bus": "AMB",
+   "src": "Water Lake 1",
+   "note": "the lagoon"
+  },
+  {
+   "t": 157.583,
+   "bus": "FX",
+   "src": "Jet In Flight 2 + Turbine + spray",
+   "note": "low over the lagoon"
+  },
+  {
+   "t": 163.133,
+   "bus": "FX",
+   "src": "Jet Pack Power Down",
+   "note": "engines down"
+  },
+  {
+   "t": 163.233,
+   "bus": "FX",
+   "src": "Thud",
+   "note": "touchdown, off screen"
+  },
+  {
+   "t": 163.633,
+   "bus": "DX",
+   "src": "L13",
+   "note": "着陆完成。外面的空气，可以呼吸。 | she reports once the ship is down",
+   "dur": 3.49,
+   "post": 0.45
+  },
+  {
+   "t": 163.883,
+   "bus": "FX",
+   "src": "Latch 3",
+   "note": "the step locks"
+  },
+  {
+   "t": 166.983,
+   "bus": "FX",
+   "src": "synth",
+   "note": "the hatch opens on a world"
+  },
+  {
+   "t": 168.583,
+   "bus": "FX",
+   "src": "LFE Hit Impact 06",
+   "note": "a new world"
+  },
+  {
+   "t": 173.583,
+   "bus": "FX",
+   "src": "FS Sm Gravel Grass Dirt.M",
+   "note": "down through the trees: 13 steps to 178.37"
+  },
+  {
+   "t": 178.583,
+   "bus": "AMB",
+   "src": "Water Lake 1",
+   "note": "the lagoon, close"
+  },
+  {
+   "t": 179.083,
+   "bus": "FX",
+   "src": "Drink 2",
+   "note": "he sips through the straw"
+  },
+  {
+   "t": 179.633,
+   "bus": "FX",
+   "src": "synth",
+   "note": "the straw turns red: salt"
+  },
+  {
+   "t": 180.183,
+   "bus": "FX",
+   "src": "Water Drip",
+   "note": "the float bobs"
+  },
+  {
+   "t": 182.383,
+   "bus": "AMB",
+   "src": "Water River 1",
+   "note": "water, upstream: he hears it"
+  },
+  {
+   "t": 182.433,
+   "bus": "DX",
+   "src": "L11",
+   "note": "咸的。",
+   "dur": 0.82,
+   "post": 0.45
+  },
+  {
+   "t": 184.583,
+   "bus": "AMB",
+   "src": "Water River 1 + sub + mist",
+   "note": "the waterfall"
+  },
+  {
+   "t": 190.583,
+   "bus": "AMB",
+   "src": "Water Lake 3",
+   "note": "the pool at his feet"
+  },
+  {
+   "t": 191.183,
+   "bus": "FX",
+   "src": "Drink 2",
+   "note": "he drinks"
+  },
+  {
+   "t": 191.803,
+   "bus": "FX",
+   "src": "synth",
+   "note": "the straw turns green: fresh"
+  },
+  {
+   "t": 193.283,
+   "bus": "DX",
+   "src": "L06",
+   "note": "检测到液态水。",
+   "dur": 1.29,
+   "post": 0.45
+  },
+  {
+   "t": 195.583,
+   "bus": "AMB",
+   "src": "Water Stream River 01",
+   "note": "the creek"
+  },
+  {
+   "t": 195.583,
+   "bus": "AMB",
+   "src": "Water Bubbles",
+   "note": "the springs"
+  },
+  {
+   "t": 200.583,
+   "bus": "AMB",
+   "src": "Underwater",
+   "note": "under water"
+  },
+  {
+   "t": 201.233,
+   "bus": "FX",
+   "src": "Water Light Splashing.M",
+   "note": "it breaks the surface, heard from below"
+  },
+  {
+   "t": 201.283,
+   "bus": "FX",
+   "src": "synth",
+   "note": "bubbles"
+  },
+  {
+   "t": 204.503,
+   "bus": "FX",
+   "src": "Thud",
+   "note": "it settles in the mud"
+  },
+  {
+   "t": 204.633,
+   "bus": "FX",
+   "src": "synth",
+   "note": "it wakes (the glow chord, soft)"
+  },
+  {
+   "t": 204.883,
+   "bus": "DX",
+   "src": "L12",
+   "note": "醒过来吧。 | after the seed settles",
+   "dur": 0.98,
+   "post": 0.45
+  },
+  {
+   "t": 207.083,
+   "bus": "DX",
+   "src": "L02",
+   "note": "莲子能睡一千年。找到水，它就会醒。 | memory",
+   "dur": 4.87,
+   "post": 0.45
+  },
+  {
+   "t": 208.083,
+   "bus": "AMB",
+   "src": "Night Frogs and Crickets",
+   "note": "the night begins to sing"
+  },
+  {
+   "t": 210.183,
+   "bus": "FX",
+   "src": "synth",
+   "note": "the first lights in the grass, all around"
+  },
+  {
+   "t": 212.783,
+   "bus": "FX",
+   "src": "Grasshopper FX 01",
+   "note": "an insect in the reeds"
+  },
+  {
+   "t": 213.183,
+   "bus": "FX",
+   "src": "Water Drip",
+   "note": "dew"
+  },
+  {
+   "t": 215.333,
+   "bus": "FX",
+   "src": "Thunder and Lightning 3",
+   "note": "thunder down the valley (D3 dropped)"
+  },
+  {
+   "t": 215.583,
+   "bus": "AMB",
+   "src": "Rain 4",
+   "note": "rain"
+  },
+  {
+   "t": 219.583,
+   "bus": "AMB",
+   "src": "Rain 2",
+   "note": "rain on the hull above him"
+  },
+  {
+   "t": 220.383,
+   "bus": "FX",
+   "src": "Thunder and Lightning 1",
+   "note": "thunder"
+  },
+  {
+   "t": 221.583,
+   "bus": "FX",
+   "src": "Water Drips Drops.M",
+   "note": "rain in his hand"
+  },
+  {
+   "t": 230.583,
+   "bus": "AMB",
+   "src": "Night Frogs and Crickets",
+   "note": "three nights"
+  },
+  {
+   "t": 234.383,
+   "bus": "FX",
+   "src": "synth",
+   "note": "the bud is ready"
+  },
+  {
+   "t": 236.583,
+   "bus": "FX",
+   "src": "LFE Hit Impact 06",
+   "note": "it opens"
+  },
+  {
+   "t": 236.633,
+   "bus": "FX",
+   "src": "synth",
+   "note": "it opens (the glow chord)"
+  },
+  {
+   "t": 242.583,
+   "bus": "AMB",
+   "src": "Night Frogs and Crickets",
+   "note": "the night"
+  },
+  {
+   "t": 246.883,
+   "bus": "FX",
+   "src": "synth",
+   "note": "the aurora (very far, very soft)"
+  },
+  {
+   "t": 260.983,
+   "bus": "DX",
+   "src": "L14",
+   "note": "爷爷，莲花开了。它在发光。 | to the recorder",
+   "dur": 3.55,
+   "post": 0.45
+  },
+  {
+   "t": 261.483,
+   "bus": "FX",
+   "src": "Camera 2",
+   "note": "the picture is taken"
+  },
+  {
+   "t": 261.733,
+   "bus": "FX",
+   "src": "Dit Hit 1",
+   "note": "field log lines"
+  },
+  {
+   "t": 263.683,
+   "bus": "FX",
+   "src": "synth",
+   "note": "queued for the relay"
+  },
+  {
+   "t": 266.283,
+   "bus": "DX",
+   "src": "L10",
+   "note": "坐标已确认。正在回传。",
+   "dur": 2.88,
+   "post": 0.45
+  },
+  {
+   "t": 269.283,
+   "bus": "FX",
+   "src": "synth",
+   "note": "sent"
+  },
+  {
+   "t": 269.583,
+   "bus": "AMB",
+   "src": "Wind 4",
+   "note": "home: the storm outside, then all around him"
+  },
+  {
+   "t": 270.083,
+   "bus": "FX",
+   "src": "synth",
+   "note": "the receiver lights up"
+  },
+  {
+   "t": 270.533,
+   "bus": "FX",
+   "src": "synth",
+   "note": "the lotus on his screen"
+  },
+  {
+   "t": 271.683,
+   "bus": "DX",
+   "src": "L03",
+   "note": "莲花亮了，我们就来找你。 | memory",
+   "dur": 3.66,
+   "post": 0.45
+  },
+  {
+   "t": 287.383,
+   "bus": "FX",
+   "src": "synth",
+   "note": "day 1311: something is coming"
+  },
+  {
+   "t": 290.083,
+   "bus": "FX",
+   "src": "LFE Rumble 02 + Turbine 0.5x + air",
+   "note": "the mothership comes down through the cloud"
+  },
+  {
+   "t": 290.083,
+   "bus": "FX",
+   "src": "LFE Hit Impact 06",
+   "note": "the mothership breaks the cloud"
+  },
+  {
+   "t": 295.883,
+   "bus": "FX",
+   "src": "Clank 1",
+   "note": "the lander lets go, far above (G3 dropped)"
+  },
+  {
+   "t": 297.083,
+   "bus": "FX",
+   "src": "Turbine + Jet",
+   "note": "the second lander comes down beside the old ship"
+  },
+  {
+   "t": 302.013,
+   "bus": "FX",
+   "src": "Thud",
+   "note": "touchdown"
+  },
+  {
+   "t": 302.013,
+   "bus": "FX",
+   "src": "Jet Pack Power Down",
+   "note": "engines down"
+  },
+  {
+   "t": 307.095,
+   "bus": "FX",
+   "src": "FS thick running grass.M",
+   "note": "he runs to him: 16 steps to 310.35"
+  },
+  {
+   "t": 312.141,
+   "bus": "DX",
+   "src": "L07",
+   "note": "爷爷，我找到新的池塘了。",
+   "dur": 2.74,
+   "post": 0.45
+  },
+  {
+   "t": 323.541,
+   "bus": "FX",
+   "src": "LFE Hit Impact 06",
+   "note": "the last shot opens out"
+  }
+ ]
+}

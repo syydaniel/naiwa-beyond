@@ -1,0 +1,242 @@
+[
+ {
+  "id": "bts40_blue_hour",
+  "refs": [
+   "codex/refs/naiwa_front.png",
+   "codex/refs/naiwa_34.png",
+   "codex/refs/film_B1.png"
+  ],
+  "labels": [
+   "character reference (front view)",
+   "character reference (three-quarter view)",
+   "a frame of the finished film (look of the character and the spaceship set)"
+  ],
+  "prompt": "The character is Naiwa from the reference images (Images 1-3): an 18 cm tall soft, rubbery, slightly glossy yellow-orange frog-like creature with a pear-shaped body, a cream belly patch, a small head with two round green eyes and a tiny thin smiling mouth, small olive-brown four-fingered hands and three-toed feet. Keep its shape, proportions, colours and face exactly as in the references, as if this little character were a real living actor. Candid behind-the-scenes production photograph on a real miniature film set built at the character's tiny scale, 35 mm camera, shallow depth of field, slight film grain; believable, detailed, warm and funny. Blue hour on the outdoor lagoon set: everything lit in cool deep blue twilight, Naiwa sits on the edge of the model spaceship dangling its feet over the water, sipping from a tiny thermos cup, a single warm work light in the distance.",
+  "aspect": "3:2"
+ },
+ {
+  "id": "bts41_aurora_test",
+  "refs": [
+   "codex/refs/naiwa_front.png",
+   "codex/refs/naiwa_34.png",
+   "codex/refs/film_B1.png"
+  ],
+  "labels": [
+   "character reference (front view)",
+   "character reference (three-quarter view)",
+   "a frame of the finished film (look of the character and the spaceship set)"
+  ],
+  "prompt": "The character is Naiwa from the reference images (Images 1-3): an 18 cm tall soft, rubbery, slightly glossy yellow-orange frog-like creature with a pear-shaped body, a cream belly patch, a small head with two round green eyes and a tiny thin smiling mouth, small olive-brown four-fingered hands and three-toed feet. Keep its shape, proportions, colours and face exactly as in the references, as if this little character were a real living actor. Candid behind-the-scenes production photograph on a real miniature film set built at the character's tiny scale, 35 mm camera, shallow depth of field, slight film grain; believable, detailed, warm and funny. Testing the aurora lights: in a dark studio Naiwa stands under swirling green and violet LED ribbons hung from the ceiling, staring up with its mouth open in wonder, green light on its face.",
+  "aspect": "3:2"
+ },
+ {
+  "id": "bts42_red_safelight",
+  "refs": [
+   "codex/refs/naiwa_front.png",
+   "codex/refs/naiwa_34.png",
+   "codex/refs/film_B1.png"
+  ],
+  "labels": [
+   "character reference (front view)",
+   "character reference (three-quarter view)",
+   "a frame of the finished film (look of the character and the spaceship set)"
+  ],
+  "prompt": "The character is Naiwa from the reference images (Images 1-3): an 18 cm tall soft, rubbery, slightly glossy yellow-orange frog-like creature with a pear-shaped body, a cream belly patch, a small head with two round green eyes and a tiny thin smiling mouth, small olive-brown four-fingered hands and three-toed feet. Keep its shape, proportions, colours and face exactly as in the references, as if this little character were a real living actor. Candid behind-the-scenes production photograph on a real miniature film set built at the character's tiny scale, 35 mm camera, shallow depth of field, slight film grain; believable, detailed, warm and funny. In the darkroom under a deep red safelight, Naiwa holds a dripping print with tiny tongs over a developing tray, squinting; other prints hang on a line behind it, all red and black.",
+  "aspect": "3:2"
+ },
+ {
+  "id": "bts43_purple_forest",
+  "refs": [
+   "codex/refs/naiwa_front.png",
+   "codex/refs/naiwa_34.png",
+   "codex/refs/film_B1.png"
+  ],
+  "labels": [
+   "character reference (front view)",
+   "character reference (three-quarter view)",
+   "a frame of the finished film (look of the character and the spaceship set)"
+  ],
+  "prompt": "The character is Naiwa from the reference images (Images 1-3): an 18 cm tall soft, rubbery, slightly glossy yellow-orange frog-like creature with a pear-shaped body, a cream belly patch, a small head with two round green eyes and a tiny thin smiling mouth, small olive-brown four-fingered hands and three-toed feet. Keep its shape, proportions, colours and face exactly as in the references, as if this little character were a real living actor. Candid behind-the-scenes production photograph on a real miniature film set built at the character's tiny scale, 35 mm camera, shallow depth of field, slight film grain; believable, detailed, warm and funny. The purple forest set: Naiwa walks between tall violet and magenta prop trees with fake glowing moss, a fog machine puffing low lilac fog around its feet, a crew hand holding a reflector.",
+  "aspect": "3:2"
+ },
+ {
+  "id": "bts44_green_moss_nap",
+  "refs": [
+   "codex/refs/naiwa_front.png",
+   "codex/refs/naiwa_34.png",
+   "codex/refs/film_B1.png"
+  ],
+  "labels": [
+   "character reference (front view)",
+   "character reference (three-quarter view)",
+   "a frame of the finished film (look of the character and the spaceship set)"
+  ],
+  "prompt": "The character is Naiwa from the reference images (Images 1-3): an 18 cm tall soft, rubbery, slightly glossy yellow-orange frog-like creature with a pear-shaped body, a cream belly patch, a small head with two round green eyes and a tiny thin smiling mouth, small olive-brown four-fingered hands and three-toed feet. Keep its shape, proportions, colours and face exactly as in the references, as if this little character were a real living actor. Candid behind-the-scenes production photograph on a real miniature film set built at the character's tiny scale, 35 mm camera, shallow depth of field, slight film grain; believable, detailed, warm and funny. On a bed of bright green moss on the lotus set, Naiwa lies on its back asleep in the sun, a lotus leaf as a blanket, green everywhere, a tiny sleeping mask pushed up on its forehead.",
+  "aspect": "3:2"
+ },
+ {
+  "id": "bts45_snack_table",
+  "refs": [
+   "codex/refs/naiwa_front.png",
+   "codex/refs/naiwa_34.png",
+   "codex/refs/film_B1.png"
+  ],
+  "labels": [
+   "character reference (front view)",
+   "character reference (three-quarter view)",
+   "a frame of the finished film (look of the character and the spaceship set)"
+  ],
+  "prompt": "The character is Naiwa from the reference images (Images 1-3): an 18 cm tall soft, rubbery, slightly glossy yellow-orange frog-like creature with a pear-shaped body, a cream belly patch, a small head with two round green eyes and a tiny thin smiling mouth, small olive-brown four-fingered hands and three-toed feet. Keep its shape, proportions, colours and face exactly as in the references, as if this little character were a real living actor. Candid behind-the-scenes production photograph on a real miniature film set built at the character's tiny scale, 35 mm camera, shallow depth of field, slight film grain; believable, detailed, warm and funny. The craft-services table: Naiwa stands on a table among giant colourful snacks (a red apple slice, a blue gummy, an orange, a green grape bigger than its head), hugging a strawberry, cheeks full.",
+  "aspect": "3:2"
+ },
+ {
+  "id": "bts46_rain_puddle_jump",
+  "refs": [
+   "codex/refs/naiwa_front.png",
+   "codex/refs/naiwa_34.png",
+   "codex/refs/film_B1.png"
+  ],
+  "labels": [
+   "character reference (front view)",
+   "character reference (three-quarter view)",
+   "a frame of the finished film (look of the character and the spaceship set)"
+  ],
+  "prompt": "The character is Naiwa from the reference images (Images 1-3): an 18 cm tall soft, rubbery, slightly glossy yellow-orange frog-like creature with a pear-shaped body, a cream belly patch, a small head with two round green eyes and a tiny thin smiling mouth, small olive-brown four-fingered hands and three-toed feet. Keep its shape, proportions, colours and face exactly as in the references, as if this little character were a real living actor. Candid behind-the-scenes production photograph on a real miniature film set built at the character's tiny scale, 35 mm camera, shallow depth of field, slight film grain; believable, detailed, warm and funny. Between rain takes Naiwa jumps into a puddle on the wet set with both feet, a big splash, wearing tiny yellow rain boots, crew hands clapping in the background, cool grey-blue light.",
+  "aspect": "3:2"
+ },
+ {
+  "id": "bts47_space_suit",
+  "refs": [
+   "codex/refs/naiwa_front.png",
+   "codex/refs/naiwa_34.png",
+   "codex/refs/film_B1.png"
+  ],
+  "labels": [
+   "character reference (front view)",
+   "character reference (three-quarter view)",
+   "a frame of the finished film (look of the character and the spaceship set)"
+  ],
+  "prompt": "The character is Naiwa from the reference images (Images 1-3): an 18 cm tall soft, rubbery, slightly glossy yellow-orange frog-like creature with a pear-shaped body, a cream belly patch, a small head with two round green eyes and a tiny thin smiling mouth, small olive-brown four-fingered hands and three-toed feet. Keep its shape, proportions, colours and face exactly as in the references, as if this little character were a real living actor. Candid behind-the-scenes production photograph on a real miniature film set built at the character's tiny scale, 35 mm camera, shallow depth of field, slight film grain; believable, detailed, warm and funny. Costume fitting: Naiwa tries on a tiny white space helmet that is far too big, its eyes peeking out of the visor, a seamstress's hands adjusting it with pins, a mirror behind.",
+  "aspect": "3:2"
+ },
+ {
+  "id": "bts48_storyboard",
+  "refs": [
+   "codex/refs/naiwa_front.png",
+   "codex/refs/naiwa_34.png",
+   "codex/refs/film_B1.png"
+  ],
+  "labels": [
+   "character reference (front view)",
+   "character reference (three-quarter view)",
+   "a frame of the finished film (look of the character and the spaceship set)"
+  ],
+  "prompt": "The character is Naiwa from the reference images (Images 1-3): an 18 cm tall soft, rubbery, slightly glossy yellow-orange frog-like creature with a pear-shaped body, a cream belly patch, a small head with two round green eyes and a tiny thin smiling mouth, small olive-brown four-fingered hands and three-toed feet. Keep its shape, proportions, colours and face exactly as in the references, as if this little character were a real living actor. Candid behind-the-scenes production photograph on a real miniature film set built at the character's tiny scale, 35 mm camera, shallow depth of field, slight film grain; believable, detailed, warm and funny. Naiwa stands on a desk covered with pencil storyboard sketches (rough drawings, no words) and points at one of them with a pencil as if explaining the next shot, coloured markers around.",
+  "aspect": "3:2"
+ },
+ {
+  "id": "bts49_selfie",
+  "refs": [
+   "codex/refs/naiwa_front.png",
+   "codex/refs/naiwa_34.png",
+   "codex/refs/film_B1.png"
+  ],
+  "labels": [
+   "character reference (front view)",
+   "character reference (three-quarter view)",
+   "a frame of the finished film (look of the character and the spaceship set)"
+  ],
+  "prompt": "The character is Naiwa from the reference images (Images 1-3): an 18 cm tall soft, rubbery, slightly glossy yellow-orange frog-like creature with a pear-shaped body, a cream belly patch, a small head with two round green eyes and a tiny thin smiling mouth, small olive-brown four-fingered hands and three-toed feet. Keep its shape, proportions, colours and face exactly as in the references, as if this little character were a real living actor. Candid behind-the-scenes production photograph on a real miniature film set built at the character's tiny scale, 35 mm camera, shallow depth of field, slight film grain; believable, detailed, warm and funny. Naiwa takes a selfie with a tiny phone held at arm's length, grinning, the whole miniature spaceship set and lights behind it, a bit of lens flare.",
+  "aspect": "3:2"
+ },
+ {
+  "id": "bts50_dance_break",
+  "refs": [
+   "codex/refs/naiwa_front.png",
+   "codex/refs/naiwa_34.png",
+   "codex/refs/film_B1.png"
+  ],
+  "labels": [
+   "character reference (front view)",
+   "character reference (three-quarter view)",
+   "a frame of the finished film (look of the character and the spaceship set)"
+  ],
+  "prompt": "The character is Naiwa from the reference images (Images 1-3): an 18 cm tall soft, rubbery, slightly glossy yellow-orange frog-like creature with a pear-shaped body, a cream belly patch, a small head with two round green eyes and a tiny thin smiling mouth, small olive-brown four-fingered hands and three-toed feet. Keep its shape, proportions, colours and face exactly as in the references, as if this little character were a real living actor. Candid behind-the-scenes production photograph on a real miniature film set built at the character's tiny scale, 35 mm camera, shallow depth of field, slight film grain; believable, detailed, warm and funny. A dance break on set: Naiwa dances with its arms up under a spinning colourful disco light on the cockpit set, crew hands clapping along, pink, blue and gold light.",
+  "aspect": "3:2"
+ },
+ {
+  "id": "bts51_ice_cream",
+  "refs": [
+   "codex/refs/naiwa_front.png",
+   "codex/refs/naiwa_34.png",
+   "codex/refs/film_B1.png"
+  ],
+  "labels": [
+   "character reference (front view)",
+   "character reference (three-quarter view)",
+   "a frame of the finished film (look of the character and the spaceship set)"
+  ],
+  "prompt": "The character is Naiwa from the reference images (Images 1-3): an 18 cm tall soft, rubbery, slightly glossy yellow-orange frog-like creature with a pear-shaped body, a cream belly patch, a small head with two round green eyes and a tiny thin smiling mouth, small olive-brown four-fingered hands and three-toed feet. Keep its shape, proportions, colours and face exactly as in the references, as if this little character were a real living actor. Candid behind-the-scenes production photograph on a real miniature film set built at the character's tiny scale, 35 mm camera, shallow depth of field, slight film grain; believable, detailed, warm and funny. Hot day on the drought set: Naiwa licks a tiny ice-cream cone that is melting all over its hands, sitting on an apple box under a big orange sunshade.",
+  "aspect": "3:2"
+ },
+ {
+  "id": "bts52_teal_underwater",
+  "refs": [
+   "codex/refs/naiwa_front.png",
+   "codex/refs/naiwa_34.png",
+   "codex/refs/film_B1.png"
+  ],
+  "labels": [
+   "character reference (front view)",
+   "character reference (three-quarter view)",
+   "a frame of the finished film (look of the character and the spaceship set)"
+  ],
+  "prompt": "The character is Naiwa from the reference images (Images 1-3): an 18 cm tall soft, rubbery, slightly glossy yellow-orange frog-like creature with a pear-shaped body, a cream belly patch, a small head with two round green eyes and a tiny thin smiling mouth, small olive-brown four-fingered hands and three-toed feet. Keep its shape, proportions, colours and face exactly as in the references, as if this little character were a real living actor. Candid behind-the-scenes production photograph on a real miniature film set built at the character's tiny scale, 35 mm camera, shallow depth of field, slight film grain; believable, detailed, warm and funny. The underwater shot: Naiwa floats inside a small glass aquarium tank on set, cheeks puffed holding its breath, teal water and bubbles, a crew hand tapping the glass.",
+  "aspect": "3:2"
+ },
+ {
+  "id": "bts53_night_campfire",
+  "refs": [
+   "codex/refs/naiwa_front.png",
+   "codex/refs/naiwa_34.png",
+   "codex/refs/film_B1.png"
+  ],
+  "labels": [
+   "character reference (front view)",
+   "character reference (three-quarter view)",
+   "a frame of the finished film (look of the character and the spaceship set)"
+  ],
+  "prompt": "The character is Naiwa from the reference images (Images 1-3): an 18 cm tall soft, rubbery, slightly glossy yellow-orange frog-like creature with a pear-shaped body, a cream belly patch, a small head with two round green eyes and a tiny thin smiling mouth, small olive-brown four-fingered hands and three-toed feet. Keep its shape, proportions, colours and face exactly as in the references, as if this little character were a real living actor. Candid behind-the-scenes production photograph on a real miniature film set built at the character's tiny scale, 35 mm camera, shallow depth of field, slight film grain; believable, detailed, warm and funny. Night shoot break: Naiwa and a few crew hands roast tiny marshmallows over a small prop campfire on the pond set, orange firelight on its face, dark blue night behind.",
+  "aspect": "3:2"
+ },
+ {
+  "id": "bts54_lotus_hat",
+  "refs": [
+   "codex/refs/naiwa_front.png",
+   "codex/refs/naiwa_34.png",
+   "codex/refs/film_B1.png"
+  ],
+  "labels": [
+   "character reference (front view)",
+   "character reference (three-quarter view)",
+   "a frame of the finished film (look of the character and the spaceship set)"
+  ],
+  "prompt": "The character is Naiwa from the reference images (Images 1-3): an 18 cm tall soft, rubbery, slightly glossy yellow-orange frog-like creature with a pear-shaped body, a cream belly patch, a small head with two round green eyes and a tiny thin smiling mouth, small olive-brown four-fingered hands and three-toed feet. Keep its shape, proportions, colours and face exactly as in the references, as if this little character were a real living actor. Candid behind-the-scenes production photograph on a real miniature film set built at the character's tiny scale, 35 mm camera, shallow depth of field, slight film grain; believable, detailed, warm and funny. Naiwa wears a pink lotus flower as a hat and strikes a model pose for the stills photographer, a flash going off, a pink backdrop.",
+  "aspect": "3:2"
+ },
+ {
+  "id": "bts55_tired_wrap",
+  "refs": [
+   "codex/refs/naiwa_front.png",
+   "codex/refs/naiwa_34.png",
+   "codex/refs/film_B1.png"
+  ],
+  "labels": [
+   "character reference (front view)",
+   "character reference (three-quarter view)",
+   "a frame of the finished film (look of the character and the spaceship set)"
+  ],
+  "prompt": "The character is Naiwa from the reference images (Images 1-3): an 18 cm tall soft, rubbery, slightly glossy yellow-orange frog-like creature with a pear-shaped body, a cream belly patch, a small head with two round green eyes and a tiny thin smiling mouth, small olive-brown four-fingered hands and three-toed feet. Keep its shape, proportions, colours and face exactly as in the references, as if this little character were a real living actor. Candid behind-the-scenes production photograph on a real miniature film set built at the character's tiny scale, 35 mm camera, shallow depth of field, slight film grain; believable, detailed, warm and funny. The last night: Naiwa asleep sitting up in the director's chair under a blanket, holding a cold cup, the set dark except one warm lamp, a tiny clapperboard on its lap.",
+  "aspect": "3:2"
+ }
+]

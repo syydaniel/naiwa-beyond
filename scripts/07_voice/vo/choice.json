@@ -1,0 +1,115 @@
+{
+ "L01": {
+  "speaker": "naiwa",
+  "text": "我们的池塘，一个接一个，干了。",
+  "file": "~/Movies/NAIWA_BEYOND/vo/takes/L01_0.wav",
+  "dur": 3.662,
+  "acc": 1.0,
+  "asr": "我们的池塘,一个接一个,干了。"
+ },
+ "L02": {
+  "speaker": "grandpa",
+  "text": "莲子能睡一千年。找到水，它就会醒。",
+  "file": "~/Movies/NAIWA_BEYOND/vo/takes/L02_0.wav",
+  "dur": 4.868,
+  "acc": 1.0,
+  "asr": "莲子能睡一千年,找到水它就会醒。"
+ },
+ "L03": {
+  "speaker": "grandpa",
+  "text": "莲花亮了，我们就来找你。",
+  "file": "~/Movies/NAIWA_BEYOND/vo/takes/L03_0.wav",
+  "dur": 3.66,
+  "acc": 1.0,
+  "asr": "莲花亮了,我们就来找你。"
+ },
+ "L04": {
+  "speaker": "lian",
+  "text": "莲号，发射。",
+  "file": "~/Movies/NAIWA_BEYOND/vo/takes/L04_0.wav",
+  "dur": 1.762,
+  "acc": 0.75,
+  "asr": "连号发射。"
+ },
+ "L05": {
+  "speaker": "lian",
+  "text": "前方虫洞。另一边，有水。",
+  "file": "~/Movies/NAIWA_BEYOND/vo/takes/L05_1.wav",
+  "dur": 3.3,
+  "acc": 0.778,
+  "asr": "前方重动,另一边有水。",
+  "note": "ASR says 重动 = same pronunciation as 虫洞"
+ },
+ "L06": {
+  "speaker": "lian",
+  "text": "检测到液态水。",
+  "file": "~/Movies/NAIWA_BEYOND/vo/takes/L06_0.wav",
+  "dur": 1.289,
+  "acc": 1.0,
+  "asr": "检测到液态水。"
+ },
+ "L07": {
+  "speaker": "naiwa",
+  "text": "爷爷，我找到新的池塘了。",
+  "file": "~/Movies/NAIWA_BEYOND/vo/takes/L07_0.wav",
+  "dur": 2.744,
+  "acc": 1.0,
+  "asr": "爷爷,我找到新的池塘了。"
+ },
+ "L08": {
+  "speaker": "naiwa",
+  "text": "爷爷，水找到了。莲子也醒了。我再等它开花。",
+  "file": "~/Movies/NAIWA_BEYOND/vo/takes/L08_1.wav",
+  "dur": 5.052,
+  "acc": 1.0,
+  "asr": "爷爷,水找到了,莲子也醒了,我再等它开花。"
+ },
+ "L09": {
+  "speaker": "naiwa",
+  "text": "爷爷，我们的池塘回来了。",
+  "file": "~/Movies/NAIWA_BEYOND/vo/takes/L09_0.wav",
+  "dur": 2.931,
+  "acc": 1.0,
+  "asr": "爷爷,我们的池塘回来了。"
+ },
+ "L10": {
+  "speaker": "lian",
+  "text": "坐标已确认。正在回传。",
+  "file": "~/Movies/NAIWA_BEYOND/vo/takes/L10_0.wav",
+  "dur": 2.876,
+  "acc": 1.0,
+  "asr": "坐标已确认,正在回传。"
+ },
+ "L11": {
+  "speaker": "naiwa",
+  "text": "咸的。",
+  "file": "~/Movies/NAIWA_BEYOND/vo/takes/L11_0.wav",
+  "dur": 0.823,
+  "acc": 1.0,
+  "asr": "咸的。"
+ },
+ "L12": {
+  "speaker": "naiwa",
+  "text": "醒过来吧。",
+  "file": "~/Movies/NAIWA_BEYOND/vo/takes/L12_0.wav",
+  "dur": 0.979,
+  "acc": 1.0,
+  "asr": "醒过来吧。"
+ },
+ "L13": {
+  "speaker": "lian",
+  "text": "着陆完成。外面的空气，可以呼吸。",
+  "file": "~/Movies/NAIWA_BEYOND/vo/takes/L13_0.wav",
+  "dur": 3.491,
+  "acc": 1.0,
+  "asr": "着陆完成,外面的空气可以呼吸。"
+ },
+ "L14": {
+  "speaker": "naiwa",
+  "text": "爷爷，莲花开了。它在发光。",
+  "file": "~/Movies/NAIWA_BEYOND/vo/takes/L14_0.wav",
+  "dur": 3.554,
+  "acc": 1.0,
+  "asr": "爷爷,莲花开了,它在发光。"
+ }
+}

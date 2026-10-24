@@ -1,0 +1,18 @@
+{
+ "url": "https://pgc-opendata-dems.s3.us-west-2.amazonaws.com/arcticdem/mosaics/v4.1/32m/16_59/16_59_32m_v4.1_dem.tif",
+ "lat": 62.244,
+ "lon": -7.18,
+ "half_m": 16000.0,
+ "res": 32.0,
+ "epsg": 3413,
+ "x_min": 1863136.0,
+ "y_max": -2404800.0,
+ "centre_xy": [
+  1879142.730934406,
+  -2420830.861193233
+ ],
+ "shape": [
+  1000,
+  1000
+ ]
+}

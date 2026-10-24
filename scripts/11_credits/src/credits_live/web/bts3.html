@@ -1,0 +1,266 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>credits bts v3</title>
+<style>html,body{margin:0;background:#000;overflow:hidden}canvas{display:block}</style>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+</head><body>
+<script type="module">
+// 《奶蛙·彼岸》 the end-credits "behind the scenes": playful staged snaps of a pretend studio shoot, the laughing take is the core joke.
+// Three ways to show the snaps, in the order of the film:
+//  1. LINE   instant prints pegged on a string, as if left to dry; the camera walks along it; each has a handwritten note on its margin;
+//  2. STRIP  two strips of film run past in opposite directions (the rest of the snaps as its frames);
+//  3. LAUGH  the strips stop; the laughing snap comes forward and fills the frame; it shakes with the laugh (cfg.env = the laugh's loudness per
+//            frame), the strips behind start shaking a moment later (laughter is catching); then black.
+// window.renderFrame(i) -> PNG data URL. cfg: {line: [{img, note}], stripA: [img], stripB: [img], laugh: {img, note}, seg: {...}, env: [..]}
+import * as THREE from 'three';
+import { RGBELoader } from 'three/addons/loaders/RGBELoader.js';
+const Q = new URLSearchParams(location.search);
+const W = +(Q.get('w') || 1920), H = +(Q.get('h') || 804), FPS = +(Q.get('fps') || 24), T0 = +(Q.get('t0') || 0);
+const CFG = JSON.parse(decodeURIComponent(Q.get('cfg') || '%7B%7D'));
+const SEG = Object.assign({ line: [0, 11], strip: [11, 23], laugh: [999, 1000], lineB: [9998, 9999] }, CFG.seg || {});   // lineB: the credit cards
+const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+renderer.setPixelRatio(+(Q.get('pr') || 1)); renderer.setSize(W, H); renderer.outputColorSpace = THREE.SRGBColorSpace;
+renderer.toneMapping = THREE.NeutralToneMapping; renderer.toneMappingExposure = 1.0;
+renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.VSMShadowMap;
+document.body.appendChild(renderer.domElement);
+const scene = new THREE.Scene(); scene.background = new THREE.Color(0x0a0807);
+const camera = new THREE.PerspectiveCamera(30, W / H, 0.3, 60);
+const TL = new THREE.TextureLoader(); const load = (u, srgb) => new Promise(r => TL.load(u, t => { if (srgb) t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; r(t); }));
+const loadImg = u => new Promise(r => { const im = new Image(); im.onload = () => r(im); im.src = u; });
+const ease = x => { x = Math.min(1, Math.max(0, x)); return x * x * (3 - 2 * x); };
+const lerp = (a, b, k) => a + (b - a) * k;
+const STEP = (p, dwell = 0.55) => { const k = Math.floor(p), f = p - k; return k + (f < dwell ? 0 : ease((f - dwell) / (1 - dwell))); };   // stop-and-go: hold still on each item, then glide
+
+async function boot() {
+  await document.fonts.load('48px "HanziPen SC"').catch(() => {});
+  const pm = new THREE.PMREMGenerator(renderer);
+  const hdr = await new Promise(r => new RGBELoader().load('assets/brown_photostudio_02_2k.hdr', r));
+  scene.environment = pm.fromEquirectangular(hdr).texture; scene.environmentIntensity = 0.5; hdr.dispose();
+  const P = 'assets/Paper006/Paper006_2K-JPG_';
+  const [pc, pn, pr] = await Promise.all([load(P + 'Color.jpg', true), load(P + 'NormalGL.jpg'), load(P + 'Roughness.jpg')]);
+  for (const t of [pc, pn, pr]) { t.wrapS = t.wrapT = THREE.RepeatWrapping; }
+  const wall = new THREE.Mesh(new THREE.PlaneGeometry(80, 24), new THREE.MeshStandardMaterial({ color: 0x241d18, map: pc, normalMap: pn, roughness: 1.0 }));
+  wall.position.set(20, 0, -2.2); wall.receiveShadow = true; scene.add(wall);
+  const key = new THREE.SpotLight(0xffe2bd, 60, 0, 0.55, 0.6, 2); key.castShadow = true; key.shadow.mapSize.set(2048, 2048); key.shadow.radius = 10; key.shadow.blurSamples = 16; key.shadow.bias = -0.0006; key.shadow.normalBias = 0.02;   /* no shadow acne (the stripes on the prints) */
+  scene.add(key); scene.add(key.target); scene.add(new THREE.AmbientLight(0x3a302a, 0.45));
+  const fill = new THREE.PointLight(0xffd6a8, 6, 0, 2); scene.add(fill);
+
+  // ---------------------------------------------------------------- instant prints (with a handwritten note on the margin)
+  const tapeMat = new THREE.MeshPhysicalMaterial({ color: 0xe9dcbc, map: pc, roughness: 0.85, transparent: true, opacity: 0.85 });
+  const woodMat = new THREE.MeshStandardMaterial({ color: 0xc89a64, roughness: 0.7 }), springMat = new THREE.MeshStandardMaterial({ color: 0x9a9a9a, metalness: 1, roughness: 0.35 });
+  function noteTex(text) {
+    const c = document.createElement('canvas'); c.width = 1024; c.height = 180; const x = c.getContext('2d');
+    x.fillStyle = 'rgba(0,0,0,0)'; x.fillRect(0, 0, c.width, c.height);
+    x.fillStyle = 'rgba(38,34,40,0.9)'; x.font = '64px "HanziPen SC", "Kaiti SC", serif'; x.textAlign = 'center'; x.textBaseline = 'middle';
+    x.save(); x.translate(512, 92); x.rotate(-0.015); x.fillText(text || '', 0, 0); x.restore();
+    const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; return t;
+  }
+  function polaroid(tex, note, rat = 1.5, pin = 'tape') {
+    const g = new THREE.Group(), ph = 1.0, pw = ph * rat, sb = 0.07, bb = 0.30, th = 0.012;
+    const card = new THREE.Mesh(new THREE.BoxGeometry(pw + 2 * sb, ph + sb + bb, th), new THREE.MeshPhysicalMaterial({ color: 0xf3f0e8, roughness: 0.9, sheen: 0.3, sheenColor: 0xffffff })   /* no Paper006 normals: its diagonal lay lines read as zebra stripes */);
+    card.position.y = -(bb - sb) / 2; card.castShadow = true; card.receiveShadow = true; g.add(card);
+    const picMat = new THREE.MeshPhysicalMaterial({ map: tex, roughness: 0.45, clearcoat: 0.35, clearcoatRoughness: 0.25, envMapIntensity: 0.25 });
+    const pic = new THREE.Mesh(new THREE.PlaneGeometry(pw, ph), picMat); pic.position.z = th / 2 + 0.0008; g.add(pic);
+    if (note) {
+      const n = new THREE.Mesh(new THREE.PlaneGeometry(pw, pw * 180 / 1024), new THREE.MeshBasicMaterial({ map: noteTex(note), transparent: true, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -4, polygonOffsetUnits: -4 }));
+      n.position.set(0, -ph / 2 - bb / 2 + 0.01, th / 2 + 0.004); n.renderOrder = 2; g.add(n);   // off the paper: no z-fighting stripes
+    }
+    if (pin === 'tape') { const tp = new THREE.Mesh(new THREE.PlaneGeometry(0.46, 0.15), tapeMat); tp.position.set(0.05, ph / 2 + 0.03, th / 2 + 0.002); tp.rotation.z = 0.06; g.add(tp); }
+    if (pin === 'peg') {                                                   // a wooden clothes peg at the top centre
+      for (const s of [-1, 1]) { const j = new THREE.Mesh(new THREE.BoxGeometry(0.075, 0.30, 0.03), woodMat); j.position.set(0, ph / 2 + 0.07 + sb - 0.04, s * 0.022); j.castShadow = true; g.add(j); }
+      const sp = new THREE.Mesh(new THREE.TorusGeometry(0.03, 0.007, 8, 16), springMat); sp.position.set(0, ph / 2 + 0.12, 0); sp.rotation.y = Math.PI / 2; g.add(sp);
+    }
+    g.userData.picMat = picMat; return g;
+  }
+  // a manila tag with a handwritten word, and a typed index card (the credits)
+  function tagMesh(text) {                                               // a portrait manila tag: the eyelet at the top, the words across
+    const c = document.createElement('canvas'); c.width = 440; c.height = 640; const x = c.getContext('2d');
+    x.fillStyle = '#d8b57a'; x.beginPath(); x.moveTo(110, 20); x.lineTo(330, 20); x.lineTo(420, 110); x.lineTo(420, 620); x.lineTo(20, 620); x.lineTo(20, 110); x.closePath(); x.fill();
+    x.globalCompositeOperation = 'destination-out'; x.beginPath(); x.arc(220, 90, 24, 0, 6.29); x.fill(); x.globalCompositeOperation = 'source-over';
+    x.strokeStyle = '#b8b8b8'; x.lineWidth = 9; x.beginPath(); x.arc(220, 90, 29, 0, 6.29); x.stroke();
+    x.fillStyle = 'rgba(52,36,24,0.92)'; x.textAlign = 'center'; x.textBaseline = 'middle'; const L = text.split('\n');
+    const z = L[0].length <= 2 ? 150 : 112; x.font = z + 'px "HanziPen SC", "Kaiti SC", serif'; x.fillText(L[0], 220, 330);
+    if (L[1]) { const w = L[1].length > 8 ? 30 : 46; x.font = w + 'px "HanziPen SC", serif'; x.fillText(L[1], 220, 480); }
+    const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8;
+    const m = new THREE.Mesh(new THREE.PlaneGeometry(0.52, 0.756), new THREE.MeshStandardMaterial({ map: t, transparent: true, alphaTest: 0.3, roughness: 0.9, side: THREE.DoubleSide }));
+    m.castShadow = true; const g = new THREE.Group(); m.position.y = -0.18 - 0.378 + 0.06; g.add(m);
+    const str = new THREE.Mesh(new THREE.CylinderGeometry(0.003, 0.003, 0.2, 5), new THREE.MeshStandardMaterial({ color: 0xd8ccb4 })); str.position.y = -0.1; g.add(str); return g;
+  }
+  function indexCard(text) {
+    const c = document.createElement('canvas'); c.width = 1600; c.height = 1040; const x = c.getContext('2d');
+    x.fillStyle = '#f5f0e3'; x.fillRect(0, 0, 1600, 1040);
+    x.strokeStyle = 'rgba(200,70,70,0.55)'; x.lineWidth = 3; x.beginPath(); x.moveTo(0, 200); x.lineTo(1600, 200); x.stroke();
+    x.strokeStyle = 'rgba(90,130,190,0.28)'; x.lineWidth = 2; for (let y = 262; y < 1040; y += 62) { x.beginPath(); x.moveTo(0, y); x.lineTo(1600, y); x.stroke(); }
+    const L = text.split('\n'), bodyL = L.slice(3); x.textAlign = 'center'; x.textBaseline = 'alphabetic';
+    const isLat = s_ => [...s_].filter(ch => ch.charCodeAt(0) < 0x2E80).length > 0.6 * s_.length;
+    const lh = bodyL.length > 6 ? 74 : 86, bh = bodyL.reduce((a, s_) => a + (s_ ? lh : 30), 0); let y = 200 + Math.max(70, (1040 - 200 - bh) / 2) + 40;
+    x.fillStyle = 'rgba(36,30,26,0.95)'; x.font = '600 84px "Songti SC", serif'; x.fillText(L[0], 800, 118);
+    x.font = '38px "American Typewriter", "Courier New", monospace'; x.fillStyle = 'rgba(150,100,40,0.95)'; x.fillText(L[1].split('').join(' '), 800, 178);
+    x.fillStyle = 'rgba(40,34,30,0.96)';
+    for (const s_ of bodyL) { if (!s_) { y += 30; continue; } let size = isLat(s_) ? 52 : 58; x.font = (isLat(s_) ? size + 'px "American Typewriter", "Courier New", monospace' : size + 'px "Songti SC", serif');
+      while (x.measureText(s_).width > 1480 && size > 30) { size -= 2; x.font = (isLat(s_) ? size + 'px "American Typewriter", monospace' : size + 'px "Songti SC", serif'); }
+      x.fillText(s_, 800, y); y += lh; }
+    const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8;
+    const g = new THREE.Group(), w = 1.9, h = 1.235;
+    const body = new THREE.Mesh(new THREE.BoxGeometry(w, h, 0.008), new THREE.MeshStandardMaterial({ color: 0xf2ecdf, roughness: 0.9 })); body.castShadow = true; body.receiveShadow = true; g.add(body);
+    const face = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshStandardMaterial({ map: t, roughness: 0.85, polygonOffset: true, polygonOffsetFactor: -2, polygonOffsetUnits: -2 })); face.position.z = 0.0045; g.add(face);
+    for (const sx of [-0.62, 0.62]) for (const s2 of [-1, 1]) { const j = new THREE.Mesh(new THREE.BoxGeometry(0.075, 0.30, 0.03), woodMat); j.position.set(sx, h / 2 + 0.02, s2 * 0.02); j.castShadow = true; g.add(j); }
+    return g;
+  }
+  // ---------------------------------------------------------------- 1. LINE
+  const LINE = CFG.line || [], SP = 1.32, LY = 0.95, S_LINE = 0.62;
+  const lineG = new THREE.Group(); scene.add(lineG); const hang = [];
+  const pts = []; for (let k = -1; k <= LINE.length; k++) { pts.push(new THREE.Vector3(k * SP, LY, 0)); pts.push(new THREE.Vector3((k + 0.5) * SP, LY - 0.07, 0)); }
+  const cord = new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 400, 0.006, 6), new THREE.MeshStandardMaterial({ color: 0xd8ccb4, roughness: 0.9 }));
+  cord.castShadow = true; lineG.add(cord);
+  for (let k = 0; k < LINE.length; k++) {
+    const piv = new THREE.Group(); piv.position.set(k * SP, LY, 0.01);
+    if (LINE[k].tag) { piv.add(tagMesh(LINE[k].tag)); }
+    else { const t = await load(LINE[k].img, true); const p = polaroid(t, LINE[k].note, 1.5, 'peg'); p.scale.setScalar(S_LINE); p.position.y = -(0.5 + 0.07) * S_LINE; piv.add(p); }
+    lineG.add(piv); hang.push(piv);
+  }
+  // a string of warm bulbs behind the line, and far soft lights: glows are additive sprites (a radial gradient)
+  const gc = document.createElement('canvas'); gc.width = gc.height = 128; const gx = gc.getContext('2d'); const gr = gx.createRadialGradient(64, 64, 0, 64, 64, 64);
+  gr.addColorStop(0, 'rgba(255,236,200,1)'); gr.addColorStop(0.18, 'rgba(255,205,140,0.55)'); gr.addColorStop(0.5, 'rgba(255,170,90,0.12)'); gr.addColorStop(1, 'rgba(255,150,80,0)');
+  gx.fillStyle = gr; gx.fillRect(0, 0, 128, 128); const glowT = new THREE.CanvasTexture(gc); glowT.colorSpace = THREE.SRGBColorSpace;
+  const bulbs = [];
+  function bulb(x, y, z, size, op) {
+    const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: glowT, blending: THREE.AdditiveBlending, depthWrite: false, transparent: true, opacity: op }));
+    sp.position.set(x, y, z); sp.scale.setScalar(size); scene.add(sp); bulbs.push({ sp, op, ph: Math.random() * 6.28 }); return sp;
+  }
+  const LEN = (LINE.length + 1) * SP, bpts = [];
+  for (let x = -SP; x <= LEN; x += 0.42) { const u = ((x + SP) % 1.68) / 1.68; const y = LY + 0.42 - 0.09 * Math.sin(Math.PI * u); bpts.push(new THREE.Vector3(x, y, -0.55));
+    const b = new THREE.Mesh(new THREE.SphereGeometry(0.016, 10, 8), new THREE.MeshBasicMaterial({ color: 0xffe0a8 })); b.position.set(x, y - 0.02, -0.55); lineG.add(b); bulb(x, y - 0.02, -0.53, 0.32, 0.75); }
+  const cord2 = new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(bpts), 300, 0.004, 5), new THREE.MeshStandardMaterial({ color: 0x3a2f26, roughness: 0.9 })); lineG.add(cord2);
+  for (let k = 0; k < 26; k++) bulb(-2 + Math.random() * (LEN + 6), -1.2 + Math.random() * 3.2, -1.9, 0.6 + Math.random() * 0.7, 0.10 + Math.random() * 0.12);
+  // under the first line: the gang as frame-by-frame animation (AI-generated sprite sheets, src/credits_live/web/spr), dancing and laughing
+  const GANG = [];
+  if (CFG.gang) {
+    const sc = document.createElement('canvas'); sc.width = sc.height = 128; const sx = sc.getContext('2d'); const sg = sx.createRadialGradient(64, 64, 0, 64, 64, 64);
+    sg.addColorStop(0, 'rgba(0,0,0,0.55)'); sg.addColorStop(1, 'rgba(0,0,0,0)'); sx.fillStyle = sg; sx.fillRect(0, 0, 128, 128); const shT = new THREE.CanvasTexture(sc);
+    for (const g of CFG.gang) {
+      const fr = {}; for (const a of Object.keys(g.frames)) { fr[a] = []; for (const u of g.frames[a]) fr[a].push(await load(u, true)); }
+      const mat = new THREE.MeshBasicMaterial({ map: fr.dance[0], transparent: true, alphaTest: 0.05, color: 0xe2cfb6, depthWrite: false });
+      const m = new THREE.Mesh(new THREE.PlaneGeometry(g.h, g.h), mat); m.renderOrder = 3; scene.add(m);
+      const sh = new THREE.Mesh(new THREE.PlaneGeometry(g.h * 0.7, g.h * 0.16), new THREE.MeshBasicMaterial({ map: shT, transparent: true, depthWrite: false })); sh.renderOrder = 2; scene.add(sh);
+      GANG.push({ g, fr, mat, m, sh });
+    }
+  }
+  if (CFG.gang) {                                                         // a wooden ledge under the first line: the gang stands on something
+    const W_ = (LINE.length + 2) * SP, y0 = CFG.gangY ?? -0.28;
+    const wood = new THREE.MeshStandardMaterial({ color: 0x6b4a30, roughness: 0.75, map: pc });
+    const top = new THREE.Mesh(new THREE.BoxGeometry(W_, 0.035, 0.42), wood); top.position.set(W_ / 2 - SP, y0 - 0.0175, 0.42); top.receiveShadow = true; top.castShadow = true; scene.add(top);
+    const lip = new THREE.Mesh(new THREE.BoxGeometry(W_, 0.06, 0.02), new THREE.MeshStandardMaterial({ color: 0x4a3220, roughness: 0.8 })); lip.position.set(W_ / 2 - SP, y0 - 0.06, 0.635); scene.add(lip);
+    for (let x = 0; x < W_; x += 2.6) { const br = new THREE.Mesh(new THREE.BoxGeometry(0.03, 0.16, 0.3), new THREE.MeshStandardMaterial({ color: 0x8a8378, metalness: 0.6, roughness: 0.4 })); br.position.set(x - SP, y0 - 0.11, 0.35); scene.add(br); }
+  }
+  const SCN = [];                                                         // group scenes: while one plays, the singles step out
+  for (const q of (CFG.scenes || [])) {
+    const fr = []; for (const u of q.frames) fr.push(await load(u, true));
+    const mat = new THREE.MeshBasicMaterial({ map: fr[0], transparent: true, alphaTest: 0.05, color: 0xe2cfb6, depthWrite: false });
+    const m = new THREE.Mesh(new THREE.PlaneGeometry(q.h, q.h), mat); m.renderOrder = 3; m.visible = false; scene.add(m); SCN.push({ q, fr, mat, m });
+  }
+  // ---------------------------------------------------------------- 2. STRIP (a canvas strip of frames, scrolled through a gently curved plane)
+  async function stripTex(list) {
+    const FW = 720, FH = 480, CW = 800, BH = 76, CH = FH + 2 * BH, n = Math.max(1, list.length);
+    const c = document.createElement('canvas'); c.width = CW * n; c.height = CH; const x = c.getContext('2d');
+    x.fillStyle = '#17110d'; x.fillRect(0, 0, c.width, CH);
+    for (let i = 0; i < n; i++) { if (!list[i]) continue; const im = await loadImg(list[i]); x.drawImage(im, i * CW + (CW - FW) / 2, BH, FW, FH); }   // (no picture: an empty strip)
+    x.globalCompositeOperation = 'destination-out';                       // the sprocket holes: real holes
+    for (let px = 14; px < c.width; px += 50) for (const py of [BH / 2 - 15, CH - BH / 2 - 15]) { x.beginPath(); x.roundRect(px, py, 26, 30, 5); x.fill(); }
+    x.globalCompositeOperation = 'source-over';
+    const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.wrapS = THREE.RepeatWrapping; t.anisotropy = 8; return { t, n, aspect: (CW * n) / CH };
+  }
+  function strip(st, h, y, z, curve) {
+    const vw = 9.5, frames = vw / (h * st.aspect / st.n), geo = new THREE.PlaneGeometry(vw, h, 120, 1), pos = geo.attributes.position;
+    for (let i = 0; i < pos.count; i++) { const u = pos.getX(i) / (vw / 2); pos.setZ(i, -curve * u * u); }
+    geo.computeVertexNormals(); st.t.repeat.set(frames / st.n, 1);
+    const m = new THREE.Mesh(geo, new THREE.MeshPhysicalMaterial({ map: st.t, emissiveMap: st.t, emissive: 0xffffff, emissiveIntensity: 0.55, alphaTest: 0.5, side: THREE.DoubleSide, roughness: 0.35, clearcoat: 0.6, clearcoatRoughness: 0.1, envMapIntensity: 0.5 }));
+    const lt_ = new THREE.Mesh(new THREE.PlaneGeometry(vw * 1.02, h * 0.98), new THREE.MeshBasicMaterial({ map: glowT, color: 0xffd8a0, transparent: true, opacity: 0.55, blending: THREE.AdditiveBlending, depthWrite: false })); lt_.position.z = -0.12; m.add(lt_);
+    m.position.set(0, y, z); m.castShadow = true; return m;
+  }
+  const SA = await stripTex(CFG.stripA || []), SB = await stripTex(CFG.stripB || []);
+  const SX = (LINE.length - 1) * SP + 0.6, SY = -2.35; const stripG = new THREE.Group(); scene.add(stripG); stripG.position.set(SX, SY, 0);   // under the line's end
+  const sA = strip(SA, 1.2, 0.77, 0.0, 0.45), sB = strip(SB, 0.92, -0.57, -0.55, 0.36);   // placed high: the lyrics keep the foot of the frame
+  stripG.add(sA); stripG.add(sB);
+  const LB = CFG.lineB || [], SPB = 2.35, LBX = SX - 0.4, LBY = SY - 2.25; const lineBG = new THREE.Group(); scene.add(lineBG); const hangB = [];
+  if (LB.length) {
+    const pb = []; for (let k = -1; k <= LB.length; k++) { pb.push(new THREE.Vector3(LBX + k * SPB, LBY, 0)); pb.push(new THREE.Vector3(LBX + (k + 0.5) * SPB, LBY - 0.06, 0)); }
+    const cb = new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pb), 400, 0.006, 6), new THREE.MeshStandardMaterial({ color: 0xd8ccb4, roughness: 0.9 })); cb.castShadow = true; lineBG.add(cb);
+    for (let k = 0; k < LB.length; k++) {
+      const piv = new THREE.Group(); piv.position.set(LBX + k * SPB, LBY, 0.01);
+      if (LB[k].card) { const c = indexCard(LB[k].card); c.position.y = -0.64; piv.add(c); }
+      else { const t = await load(LB[k].img, true); const p = polaroid(t, LB[k].note, 1.5, 'peg'); p.scale.setScalar(0.85); p.position.y = -(0.5 + 0.07) * 0.85; piv.add(p); }
+      lineBG.add(piv); hangB.push(piv);
+    }
+    for (let x = LBX - SPB; x <= LBX + (LB.length + 1) * SPB; x += 0.5) bulb(x, LBY + 0.42 - 0.07 * Math.sin(Math.PI * (((x - LBX) % 1.5) / 1.5)), -0.53, 0.32, 0.7);
+  }
+  // ---------------------------------------------------------------- 3. LAUGH
+  const L = CFG.laugh || {}; const lt = L.img ? await load(L.img, true) : null; const lp = lt ? polaroid(lt, L.note, 1.5, 'tape') : new THREE.Group();
+  stripG.add(lp); lp.visible = false;
+  const LF = []; for (const u of (L.frames || [])) LF.push(await load(u, true)); const FL = CFG.flips || [];
+  const ENV = CFG.env || []; const env = t => { const i = Math.floor(t * FPS); return i >= 0 && i < ENV.length ? ENV[i] : 0; };
+
+  window.renderFrame = async (i) => {
+    const t = T0 + i / FPS; let expo = 1.0;
+    const u = Math.min(1, (t - SEG.line[0]) / (SEG.line[1] - SEG.line[0])), x0 = (CFG.x0 ?? 0.25), x1 = (LINE.length - 1) * SP - 0.25, cx = CFG.steps ? lerp(x0, x1, STEP(u * (LINE.length - 1)) / (LINE.length - 1)) : lerp(x0, x1, ease(u) * 0.15 + u * 0.85);
+    const ts = t - SEG.strip[0], cr = ease((t - (SEG.strip[0] - 0.8)) / 1.4);          // the crane from the line down to the strips
+    const lineCam = [cx - 0.35, 0.42, 3.55], lineLook = [cx + 0.25, 0.32, 0];
+    const stCam = [SX + 0.15 * Math.sin(0.25 * Math.max(0, ts)), SY - 0.1, 5.6 - 0.35 * ease(Math.max(0, ts) / (SEG.laugh[0] - SEG.strip[0]))], stLook = [SX, SY - 0.05, -0.2];
+    camera.position.set(lerp(lineCam[0], stCam[0], cr), lerp(lineCam[1], stCam[1], cr), lerp(lineCam[2], stCam[2], cr));
+    camera.lookAt(lerp(lineLook[0], stLook[0], cr), lerp(lineLook[1], stLook[1], cr), lerp(lineLook[2], stLook[2], cr));
+    key.position.set(lerp(cx - 1.2, SX - 2.5, cr), lerp(2.6, SY + 3.6, cr), lerp(6.0, 4.5, cr)); key.target.position.set(lerp(cx + 0.4, SX + 0.3, cr), lerp(0.3, SY, cr), 0);
+    fill.position.set(lerp(cx + 2.0, SX + 2.5, cr), lerp(0.5, SY + 0.3, cr), lerp(3.0, 3.2, cr));
+    hang.forEach((h, k) => { h.rotation.z = 0.028 * Math.sin(1.25 * t + 0.8 * k) + 0.012 * Math.sin(2.7 * t + k); h.rotation.y = 0.05 * Math.sin(0.9 * t + 1.7 * k); });
+    bulbs.forEach(b => { b.sp.material.opacity = b.op * (0.85 + 0.15 * Math.sin(1.7 * t + b.ph)); });
+    SCN.forEach((z, k) => {
+      const on = t >= z.q.t0 && t < z.q.t1; z.m.visible = on; if (!on) return;
+      const j = Math.floor((t - z.q.t0) * 8) % z.fr.length; z.mat.map = z.fr[j]; const y0 = CFG.gangY ?? -0.28;
+      const x = cx + 0.25 + (z.q.dx || 0) + (z.q.move || 0) * ((t - z.q.t0) / (z.q.t1 - z.q.t0) - 0.5);
+      z.m.position.set(x, y0 + z.q.h * (0.5 - 24 / 512), 0.45); z.m.scale.x = z.q.flip ? -1 : 1;
+    });
+    GANG.forEach((q, k) => {                                              // the gang: 8 frames a second, dance and laugh in turns, wandering under the prints
+      const busy = SCN.some(z => t >= z.q.t0 && t < z.q.t1), on = t < SEG.strip[0] + 1.5 && !busy; q.m.visible = q.sh.visible = on; if (!on) return;
+      const act = (Math.floor((t + 2.3 * k) / 5.5) % 3 === 2) ? 'laugh' : 'dance', F = q.fr[act] || q.fr.dance, j = Math.floor(t * 8 + 2 * k) % F.length; q.mat.map = F[j];
+      const base = cx + 0.25 + q.g.dx, w = 0.16 * Math.sin(0.55 * t + 1.9 * k) + 0.06 * Math.sin(1.3 * t + k), vel = 0.55 * 0.16 * Math.cos(0.55 * t + 1.9 * k);
+      const hop = act === 'dance' && (j === 3) ? 0.035 : 0, y0 = CFG.gangY ?? -0.28;
+      q.m.position.set(base + w, y0 + q.g.h * (0.5 - 24 / 512) + hop, 0.42 + 0.02 * k); q.m.scale.x = vel < 0 ? -1 : 1;
+      q.sh.position.set(base + w, y0 + 0.004, 0.40 + 0.02 * k); q.sh.scale.setScalar(1 - 2.5 * hop);
+    });
+    expo = ease((t - SEG.line[0]) / 0.6);
+    if (LB.length && t >= SEG.lineB[0] - 1.0) {                           // the crane down to the credit cards, then along them
+      const ub = Math.min(1, Math.max(0, (t - SEG.lineB[0]) / (SEG.lineB[1] - SEG.lineB[0]))), bx = lerp(LBX, LBX + (LB.length - 1) * SPB, CFG.steps ? STEP(ub * (LB.length - 1), 0.62) / (LB.length - 1) : ub);
+      const k2 = ease((t - (SEG.lineB[0] - 1.0)) / 2.0);
+      const bc = [bx - 0.18, LBY - 0.66, 3.05], bl = [bx + 0.08, LBY - 0.70, 0];
+      camera.position.set(lerp(stCam[0], bc[0], k2), lerp(stCam[1], bc[1], k2), lerp(stCam[2], bc[2], k2)); camera.lookAt(lerp(stLook[0], bl[0], k2), lerp(stLook[1], bl[1], k2), lerp(stLook[2], bl[2], k2));
+      key.position.set(lerp(SX - 2.5, bx - 1.0, k2), lerp(SY + 3.6, LBY + 2.4, k2), lerp(4.5, 6.0, k2)); key.target.position.set(lerp(SX + 0.3, bx + 0.3, k2), lerp(SY, LBY - 0.7, k2), 0);
+      fill.position.set(bx + 2.2, LBY - 0.2, 3.2);
+      hangB.forEach((h, k) => { h.rotation.z = 0.012 * Math.sin(1.1 * t + 0.9 * k); h.rotation.y = 0.03 * Math.sin(0.8 * t + 1.3 * k); });
+      { const ra = (t - SEG.strip[0]) * (CFG.spdA || 0.055), rb = (t - SEG.strip[0]) * (CFG.spdB || 0.042); SA.t.offset.x = CFG.stepStrips ? STEP(ra * SA.n, 0.5) / SA.n : ra; SB.t.offset.x = CFG.stepStrips ? -STEP(rb * SB.n, 0.5) / SB.n : -rb; }
+      if (CFG.fadeOut) expo = Math.min(expo, 1 - ease((t - CFG.fadeOut[0]) / (CFG.fadeOut[1] - CFG.fadeOut[0])));
+      renderer.toneMappingExposure = Math.max(0.0001, expo); renderer.render(scene, camera); return renderer.domElement.toDataURL('image/png');
+    }
+    if (t >= SEG.strip[0] - 0.9) {                                        // ---- the strips, then the laugh
+      const tl = t - SEG.laugh[0];
+      const stop = ease((t - (SEG.laugh[0] - 0.8)) / 0.8);                  // the strips slow to a stop as the laugh comes
+      const VA = CFG.spdA || 0.055, VB = CFG.spdB || 0.042; const runA = ts * VA - (t > SEG.laugh[0] - 0.8 ? (t - (SEG.laugh[0] - 0.8)) * VA * stop * 0.5 : 0), runB = ts * VB;
+      SA.t.offset.x = CFG.stepStrips ? STEP(runA * SA.n, 0.5) / SA.n : runA; SB.t.offset.x = CFG.stepStrips ? -STEP(runB * SB.n, 0.5) / SB.n : -runB * (1 - 0.6 * stop);   // the strips run smoothly (stop-and-go only with CFG.stepStrips)
+      if (LF.length) { let j = 0; for (const f of FL) if (t >= f) j++; lp.userData.picMat.map = LF[j % LF.length]; }
+      // the laugh: forward, big, shaking with the sound; the strips catch it a moment later
+      const a = ease(tl / 0.7); lp.visible = tl > -0.05;
+      if (CFG.mode === 'tag') { sA.visible = sB.visible = false; lineG.visible = false; bulbs.forEach(b => b.sp.visible = false); wall.visible = false; }
+      const e = env(t), e2 = env(t - 0.45) * 0.55;
+      lp.scale.setScalar(lerp(0.35, 1.18, a)); lp.rotation.z = lerp(-0.25, -0.04, a) + e * 0.05 * Math.sin(2 * Math.PI * 6.2 * t);
+      const dropY = CFG.mode === 'tag' ? lerp(2.4, 0.12, a) - 0.06 * Math.sin(Math.PI * Math.min(1, Math.max(0, (tl - 0.7) / 0.25))) : lerp(-1.6, 0.12, a);   // the tag: it drops in and bounces
+      lp.position.set((CFG.mode === 'tag' ? 0 : lerp(2.2, 0, a)) + e * 0.035 * Math.sin(2 * Math.PI * 7.3 * t), dropY + e * 0.03 * Math.abs(Math.sin(2 * Math.PI * 4.1 * t)), lerp(0.2, 1.55, a));
+      sA.position.y = 0.77 + e2 * 0.03 * Math.sin(2 * Math.PI * 6.8 * t); sA.rotation.z = e2 * 0.02 * Math.sin(2 * Math.PI * 5.3 * t + 1);
+      sB.position.y = -0.57 + e2 * 0.035 * Math.sin(2 * Math.PI * 7.7 * t + 2); sB.rotation.z = e2 * 0.025 * Math.sin(2 * Math.PI * 4.9 * t);
+      if (!CFG.noEndFade) expo = Math.min(expo, 1 - ease((t - (SEG.laugh[1] - 0.7)) / 0.7));
+      if (CFG.fadeOut) expo = Math.min(expo, 1 - ease((t - CFG.fadeOut[0]) / (CFG.fadeOut[1] - CFG.fadeOut[0])));
+      if (CFG.mode === 'tag') expo = 1.0;
+    }
+    renderer.toneMappingExposure = Math.max(0.0001, expo);
+    renderer.render(scene, camera); return renderer.domElement.toDataURL('image/png');
+  };
+  window.READY = true;
+}
+boot().catch(e => { window.BOOT_ERROR = String(e); console.error(e); });
+</script></body></html>

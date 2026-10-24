@@ -1,0 +1,721 @@
+{
+ "B7": {
+  "key": "cee4e8bee1",
+  "ev": 3.2924007276141665,
+  "frame": 19,
+  "probes": [
+   [
+    1.649,
+    0.1933,
+    0.5328
+   ],
+   [
+    3.982,
+    0.4584,
+    0.8052
+   ],
+   [
+    3.292,
+    0.3735,
+    0.7401
+   ]
+  ],
+  "mode": "gold",
+  "sun": [
+   334.1486115767373,
+   45.0
+  ]
+ },
+ "B8": {
+  "key": "251973e850",
+  "ev": 3.618336464022518,
+  "frame": 73,
+  "probes": [
+   [
+    1.664,
+    0.1806,
+    0.6285
+   ],
+   [
+    4.156,
+    0.4349,
+    0.8686
+   ],
+   [
+    3.618,
+    0.3736,
+    0.8296
+   ]
+  ],
+  "mode": "gold",
+  "sun": [
+   136.4087717521209,
+   45.0
+  ],
+  "note": "locked to the verified lookdev exposure (look3/expo.json, frame 73): first-frame metering differs (A4 -1.5 EV, G10 +1.4 EV est.)"
+ },
+ "B10": {
+  "key": "aa78b27fb2",
+  "ev": 4.061703856688482,
+  "frame": 85,
+  "probes": [
+   [
+    1.426,
+    0.119,
+    0.3631
+   ],
+   [
+    4.938,
+    0.5148,
+    0.806
+   ],
+   [
+    3.92,
+    0.3814,
+    0.7058
+   ],
+   [
+    4.062,
+    0.3997,
+    0.7216
+   ]
+  ],
+  "mode": "gold",
+  "sun": [
+   340.4346317059823,
+   21.0
+  ],
+  "note": "locked to the verified lookdev exposure (look3/expo.json, frame 85): first-frame metering differs (A4 -1.5 EV, G10 +1.4 EV est.)"
+ },
+ "D1": {
+  "key": "2ef56711f0",
+  "ev": 3.3768526160367482,
+  "frame": 73,
+  "probes": [
+   [
+    0.0,
+    0.0551,
+    0.2194
+   ],
+   [
+    4.0,
+    0.4884,
+    0.7472
+   ],
+   [
+    3.184,
+    0.3726,
+    0.6551
+   ],
+   [
+    3.377,
+    0.3992,
+    0.6792
+   ]
+  ],
+  "mode": "gold",
+  "sun": [
+   239.6308840760813,
+   14.0
+  ],
+  "note": "locked to the verified lookdev exposure (look3/expo.json, frame 73): first-frame metering differs (A4 -1.5 EV, G10 +1.4 EV est.)"
+ },
+ "D4": {
+  "key": "d4e7044dcb",
+  "ev": 3.133691624031998,
+  "frame": 61,
+  "probes": [
+   [
+    0.765,
+    0.1009,
+    0.3151
+   ],
+   [
+    3.754,
+    0.4192,
+    0.7234
+   ],
+   [
+    3.01,
+    0.3243,
+    0.6349
+   ],
+   [
+    3.134,
+    0.3396,
+    0.6512
+   ]
+  ],
+  "mode": "overcast",
+  "sun": [
+   null,
+   null
+  ],
+  "note": "locked to the verified lookdev exposure (look3/expo.json, frame 61): first-frame metering differs (A4 -1.5 EV, G10 +1.4 EV est.)"
+ },
+ "D5": {
+  "key": "d4e7044dcb",
+  "ev": 4.520651655599409,
+  "frame": 61,
+  "probes": [
+   [
+    1.565,
+    0.0764,
+    0.2954
+   ],
+   [
+    4.86,
+    0.3703,
+    0.7399
+   ],
+   [
+    4.521,
+    0.33,
+    0.7034
+   ]
+  ],
+  "mode": "overcast",
+  "sun": [
+   null,
+   null
+  ],
+  "note": "locked to the verified lookdev exposure (look3/expo.json, frame 61): first-frame metering differs (A4 -1.5 EV, G10 +1.4 EV est.)"
+ },
+ "D8": {
+  "key": "94f2b97f6b",
+  "ev": 2.261921927332878,
+  "frame": 85,
+  "probes": [
+   [
+    2.884,
+    0.1648,
+    0.635
+   ],
+   [
+    2.262,
+    0.1202,
+    0.5494
+   ]
+  ],
+  "mode": "night",
+  "sun": [
+   null,
+   null
+  ],
+  "note": "locked to the verified lookdev exposure (look3/expo.json, frame 85): first-frame metering differs (A4 -1.5 EV, G10 +1.4 EV est.)"
+ },
+ "E5": {
+  "key": "b234be6175",
+  "ev": 3.24038776137232,
+  "frame": 61,
+  "probes": [
+   [
+    1.896,
+    0.0461,
+    0.165
+   ],
+   [
+    2.757,
+    0.084,
+    0.2593
+   ],
+   [
+    3.46,
+    0.1291,
+    0.3495
+   ],
+   [
+    3.24,
+    0.1135,
+    0.3203
+   ]
+  ],
+  "mode": "night",
+  "sun": [
+   null,
+   null
+  ],
+  "note": "locked to the verified lookdev exposure (look3/expo.json, frame 61): first-frame metering differs (A4 -1.5 EV, G10 +1.4 EV est.)"
+ },
+ "E6": {
+  "key": "b234be6175",
+  "ev": 1.1171231865882874,
+  "frame": 85,
+  "probes": [
+   [
+    1.396,
+    0.1373,
+    0.3588
+   ],
+   [
+    1.117,
+    0.1166,
+    0.3231
+   ]
+  ],
+  "mode": "night",
+  "sun": [
+   null,
+   null
+  ],
+  "note": "locked to the verified lookdev exposure (look3/expo.json, frame 85): first-frame metering differs (A4 -1.5 EV, G10 +1.4 EV est.)"
+ },
+ "F2": {
+  "key": "f727d58104",
+  "ev": 1.802319660782814,
+  "frame": 73,
+  "probes": [
+   [
+    1.896,
+    0.1225,
+    0.2591
+   ],
+   [
+    1.802,
+    0.1148,
+    0.2479
+   ]
+  ],
+  "mode": "night",
+  "sun": [
+   null,
+   null
+  ],
+  "note": "locked to the verified lookdev exposure (look3/expo.json, frame 73): first-frame metering differs (A4 -1.5 EV, G10 +1.4 EV est.)"
+ },
+ "G2": {
+  "key": "1cb78f5ece",
+  "ev": 2.638671353296865,
+  "frame": 97,
+  "probes": [
+   [
+    0.501,
+    0.1268,
+    0.3822
+   ],
+   [
+    3.041,
+    0.3682,
+    0.729
+   ],
+   [
+    2.639,
+    0.3227,
+    0.6845
+   ]
+  ],
+  "mode": "dawn",
+  "sun": [
+   255.03844447854937,
+   1.5
+  ],
+  "note": "locked to the verified lookdev exposure (look3/expo.json, frame 97): first-frame metering differs (A4 -1.5 EV, G10 +1.4 EV est.)"
+ },
+ "G4": {
+  "key": "ebd20ca735",
+  "ev": 3.3095704904329435,
+  "frame": 73,
+  "probes": [
+   [
+    1.826,
+    0.2102,
+    0.4297
+   ],
+   [
+    4.199,
+    0.5137,
+    0.7431
+   ],
+   [
+    3.31,
+    0.3913,
+    0.6409
+   ]
+  ],
+  "mode": "gold",
+  "sun": [
+   234.33336380651843,
+   6.0
+  ],
+  "note": "locked to the verified lookdev exposure (look3/expo.json, frame 73): first-frame metering differs (A4 -1.5 EV, G10 +1.4 EV est.)"
+ },
+ "G9": {
+  "key": "6cd8280345",
+  "ev": 2.8657872764078856,
+  "frame": 73,
+  "probes": [
+   [
+    1.904,
+    0.279,
+    0.5428
+   ],
+   [
+    3.417,
+    0.4693,
+    0.7307
+   ],
+   [
+    2.866,
+    0.3975,
+    0.6684
+   ]
+  ],
+  "mode": "gold",
+  "sun": [
+   83.74996033387256,
+   10.0
+  ],
+  "note": "locked to the verified lookdev exposure (look3/expo.json, frame 73): first-frame metering differs (A4 -1.5 EV, G10 +1.4 EV est.)"
+ },
+ "A4": {
+  "key": "7a1e3f90e2",
+  "ev": 2.7883542307080407,
+  "frame": 97,
+  "probes": [
+   [
+    0.0,
+    0.0961,
+    0.194
+   ],
+   [
+    3.799,
+    0.5417,
+    0.6995
+   ],
+   [
+    2.591,
+    0.3724,
+    0.5418
+   ],
+   [
+    2.788,
+    0.3995,
+    0.5704
+   ]
+  ],
+  "mode": "gold",
+  "sun": [
+   226.6391559195195,
+   8.0
+  ],
+  "note": "picked in lookdev"
+ },
+ "B1": {
+  "key": "7d9c63feec",
+  "ev": 1.1632961973961211,
+  "frame": 73,
+  "probes": [
+   [
+    0.0,
+    0.2575,
+    0.5266
+   ],
+   [
+    1.781,
+    0.4757,
+    0.7491
+   ],
+   [
+    1.163,
+    0.397,
+    0.681
+   ]
+  ],
+  "mode": "gold",
+  "sun": [
+   85.47545072982882,
+   8.0
+  ],
+  "note": "picked in lookdev"
+ },
+ "B2": {
+  "key": "16dd9d877b",
+  "ev": 2.554756713818692,
+  "frame": 73,
+  "probes": [
+   [
+    0.0,
+    0.1377,
+    0.4534
+   ],
+   [
+    3.279,
+    0.4744,
+    0.8398
+   ],
+   [
+    2.555,
+    0.3897,
+    0.7783
+   ]
+  ],
+  "mode": "gold",
+  "sun": [
+   234.99999642707598,
+   8.0
+  ],
+  "note": "picked in lookdev"
+ },
+ "B3": {
+  "key": "0e4596ce13",
+  "ev": 3.5171228778236743,
+  "frame": 73,
+  "probes": [
+   [
+    0.4,
+    0.0911,
+    0.3956
+   ],
+   [
+    4.261,
+    0.495,
+    0.8534
+   ],
+   [
+    3.352,
+    0.379,
+    0.7792
+   ],
+   [
+    3.517,
+    0.3999,
+    0.7942
+   ]
+  ],
+  "mode": "gold",
+  "sun": [
+   319.64899725335124,
+   10.0
+  ],
+  "note": "picked in lookdev"
+ },
+ "G10": {
+  "key": "ce656ae890",
+  "ev": 2.5253813168888883,
+  "frame": 169,
+  "probes": [
+   [
+    1.6,
+    0.2907,
+    0.6649
+   ],
+   [
+    2.966,
+    0.4521,
+    0.806
+   ],
+   [
+    2.525,
+    0.3986,
+    0.7657
+   ]
+  ],
+  "mode": "gold",
+  "sun": [
+   221.53460113224418,
+   9.0
+  ],
+  "note": "picked in lookdev"
+ },
+ "B4": {
+  "key": "f76c9f4248",
+  "ev": 3.6964020968358753,
+  "frame": 85,
+  "probes": [
+   [
+    0.7,
+    0.0747,
+    0.412
+   ],
+   [
+    3.891,
+    0.3466,
+    0.8106
+   ],
+   [
+    3.696,
+    0.324,
+    0.7927
+   ]
+  ],
+  "mode": "gold",
+  "sun": [
+   208.74999814600824,
+   8.0
+  ],
+  "note": "picked in lookdev"
+ },
+ "G7": {
+  "key": "9f6c29b231",
+  "ev": 3.1323027247309287,
+  "frame": 103,
+  "probes": [
+   [
+    1.621,
+    0.2125,
+    0.4559
+   ],
+   [
+    3.965,
+    0.5033,
+    0.7554
+   ],
+   [
+    3.132,
+    0.3928,
+    0.664
+   ]
+  ],
+  "mode": "gold",
+  "sun": [
+   267.69882274098484,
+   7.0
+  ],
+  "note": "picked in lookdev"
+ },
+ "G8": {
+  "key": "78a0008bc1",
+  "ev": 4.055301960352222,
+  "frame": 85,
+  "probes": [
+   [
+    1.609,
+    0.1373,
+    0.5027
+   ],
+   [
+    4.893,
+    0.5091,
+    0.8616
+   ],
+   [
+    3.929,
+    0.3836,
+    0.7834
+   ],
+   [
+    4.055,
+    0.3997,
+    0.7952
+   ]
+  ],
+  "mode": "gold",
+  "sun": [
+   192.4204876683841,
+   10.0
+  ],
+  "note": "picked in lookdev"
+ },
+ "E2": {
+  "key": "bc066747d2",
+  "ev": 3.9070415148833986,
+  "frame": 97,
+  "probes": [
+   [
+    1.6,
+    0.1545,
+    0.6108
+   ],
+   [
+    4.669,
+    0.4968,
+    0.8982
+   ],
+   [
+    3.801,
+    0.3866,
+    0.8389
+   ],
+   [
+    3.907,
+    0.3998,
+    0.8475
+   ]
+  ],
+  "mode": "gold",
+  "sun": [
+   101.16945372103447,
+   10.0
+  ],
+  "note": "single-shot lookdev (flower present)"
+ },
+ "E4": {
+  "key": "f727d58104",
+  "ev": 1.3923541821908392,
+  "frame": 97,
+  "probes": [
+   [
+    2.896,
+    0.2168,
+    0.8511
+   ],
+   [
+    1.623,
+    0.1306,
+    0.739
+   ],
+   [
+    1.392,
+    0.1182,
+    0.7146
+   ]
+  ],
+  "mode": "night",
+  "sun": [
+   null,
+   null
+  ],
+  "note": "single-shot lookdev (flower present)"
+ },
+ "E4c": {
+  "key": "f727d58104",
+  "ev": 2.8582047633826733,
+  "frame": 73,
+  "probes": [
+   [
+    2.896,
+    0.118,
+    0.3546
+   ],
+   [
+    2.858,
+    0.1155,
+    0.3491
+   ]
+  ],
+  "mode": "night",
+  "sun": [
+   null,
+   null
+  ],
+  "note": "single-shot lookdev (flower present)"
+ },
+ "G5": {
+  "key": "e1dd47feaf",
+  "ev": 2.185601231706643,
+  "frame": 85,
+  "probes": [
+   [
+    1.649,
+    0.3307,
+    0.595
+   ],
+   [
+    2.515,
+    0.4426,
+    0.7032
+   ],
+   [
+    2.186,
+    0.3992,
+    0.6645
+   ]
+  ],
+  "mode": "gold",
+  "sun": [
+   43.47416678682396,
+   15.0
+  ],
+  "note": "picked in lookdev"
+ }
+}

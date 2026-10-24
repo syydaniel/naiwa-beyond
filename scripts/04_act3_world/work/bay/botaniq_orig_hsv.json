@@ -1,0 +1,168 @@
+{
+ "bq_Flower_Bromus-carinatus": {
+  "Hue": 0.5,
+  "Saturation": 0.6444,
+  "Value": 1.0
+ },
+ "bq_Flower_Festuca-glauca": {
+  "Hue": 0.5,
+  "Saturation": 1.0,
+  "Value": 1.0
+ },
+ "bq_Flower_Juncus-leopoldii_bqm": {
+  "Hue": 0.5,
+  "Saturation": 1.0,
+  "Value": 1.0
+ },
+ "bq_Grass": {
+  "Fresh Hue": 0.5,
+  "Fresh Saturation": 1.0,
+  "Fresh Value": 0.5,
+  "Dry Hue": 0.5,
+  "Dry Saturation": 1.0,
+  "Dry Value": 0.75
+ },
+ "bq_Grass_Bromus-carinatus": {
+  "Hue": 0.5,
+  "Saturation": 0.6732,
+  "Value": 1.0
+ },
+ "bq_Grass_Carex-testacea": {
+  "Hue": 0.5,
+  "Saturation": 0.8132,
+  "Value": 1.0
+ },
+ "bq_Grass_Festuca glauca": {
+  "Hue": 0.5,
+  "Saturation": 1.0,
+  "Value": 1.0
+ },
+ "bq_Grass_Festuca-glauca-top": {
+  "Hue": 0.5,
+  "Saturation": 1.0,
+  "Value": 1.0
+ },
+ "bq_Leaf_Beaucarnea-recurvata": {
+  "Hue": 0.5,
+  "Saturation": 1.0,
+  "Value": 1.0
+ },
+ "bq_Leaf_Ceiba-pentandra": {
+  "Hue": 0.4574,
+  "Saturation": 0.6502,
+  "Value": 1.0
+ },
+ "bq_Leaf_Corymbia-aparrerinja": {
+  "Hue": 0.5,
+  "Saturation": 1.0,
+  "Value": 1.0
+ },
+ "bq_Leaf_Equisetum-arvense": {
+  "Hue": 0.5,
+  "Saturation": 1.0,
+  "Value": 1.0
+ },
+ "bq_Leaf_Euphorbia-tirucalli": {
+  "Hue": 0.4,
+  "Saturation": 0.7,
+  "Value": 0.8
+ },
+ "bq_Leaf_Fern": {
+  "Hue": 0.5,
+  "Saturation": 1.0,
+  "Value": 1.0
+ },
+ "bq_Leaf_Rhizophora-mangle": {
+  "Hue": 0.5,
+  "Saturation": 1.0,
+  "Value": 1.0
+ },
+ "bq_Leaf_Salix-babylonica": {
+  "Hue": 0.5,
+  "Saturation": 1.0,
+  "Value": 1.0
+ },
+ "bq_Leaf_Strelitzia-nicolai": {
+  "Hue": 0.51,
+  "Saturation": 0.91,
+  "Value": 0.85
+ },
+ "bq_Leaf_Vachellia-tortilis": {
+  "Hue": 0.5,
+  "Saturation": 1.0,
+  "Value": 1.0
+ },
+ "bq_Stem_Equisetum-arvense": {
+  "Hue": 0.5,
+  "Saturation": 1.0,
+  "Value": 1.0
+ },
+ "bq_Stem_Euphorbia-tirucalli": {
+  "Hue": 0.4567,
+  "Saturation": 0.5,
+  "Value": 0.9
+ },
+ "bq_Stem_Fern": {
+  "Hue": 0.5,
+  "Saturation": 1.0,
+  "Value": 1.25
+ },
+ "bq_Stem_Juncus-leopoldii_bqm": {
+  "Hue": 0.5,
+  "Saturation": 1.0,
+  "Value": 1.0
+ },
+ "bq_Stem_Strelitzia-nicolai": {
+  "Hue": 0.5625,
+  "Saturation": 0.7111,
+  "Value": 0.3294
+ },
+ "bq_Stem_Vachellia-tortilis": {
+  "Hue": 0.5,
+  "Saturation": 1.0,
+  "Value": 1.0
+ },
+ "bq_Grass_Carex-pensylvanica": {
+  "Hue": 0.5,
+  "Saturation": 0.9066147804260254,
+  "Value": 1.0
+ },
+ "bq_Weed": {
+  "Hue": 0.5,
+  "Saturation": 1.0,
+  "Value": 1.0
+ },
+ "bq_Weed.001": {
+  "Hue": 0.5,
+  "Saturation": 1.0,
+  "Value": 1.0
+ },
+ "bq_Weed.002": {
+  "Hue": 0.5199999809265137,
+  "Saturation": 1.2999999523162842,
+  "Value": 1.0
+ },
+ "bq_Flower_Atlas": {
+  "Hue": 0.5,
+  "Saturation": 1.0,
+  "Value": 1.0
+ },
+ "bq_Weed_Shepards-purse": {
+  "Fresh Hue": 0.5,
+  "Fresh Saturation": 0.7699999809265137,
+  "Fresh Value": 0.5,
+  "Dry Hue": 0.6000000238418579,
+  "Dry Saturation": 0.8999999761581421,
+  "Dry Value": 1.0
+ },
+ "bq_Leaf_Rhytidiadelphus-squarrosus": {
+  "Hue": 0.5,
+  "Saturation": 1.0,
+  "Value": 1.0373830795288086
+ },
+ "bq_Leaf_Tortula-ruralis": {
+  "Hue": 0.5,
+  "Saturation": 1.0,
+  "Value": 1.0
+ }
+}

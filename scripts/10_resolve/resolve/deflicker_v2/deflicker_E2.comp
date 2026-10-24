@@ -1,0 +1,174 @@
+Composition {
+	CurrentTime = 0,
+	RenderRange = { 0, 143 },
+	GlobalRange = { -54, 197 },
+	CurrentID = 4,
+	HiQ = true,
+	PlaybackUpdateMode = 0,
+	StereoMode = false,
+	Version = "DaVinci Resolve Studio 21.1.0.0014",
+	SavedOutputs = 0,
+	HeldTools = 0,
+	DisabledTools = 0,
+	LockedTools = 0,
+	AudioOffset = 0,
+	Resumable = true,
+	OutputClips = {
+	},
+	Tools = {
+		MediaIn1 = Loader {
+			ExtentSet = true,
+			CustomData = {
+				MediaProps = {
+					MEDIA_AUDIO_TRACKS_DESC = {
+						{
+							MEDIA_AUDIO_BIT_DEPTH = 32,
+							MEDIA_AUDIO_FRAME_RATE = 24,
+							MEDIA_AUDIO_NUM_CHANNELS = 2,
+							MEDIA_AUDIO_SAMPLE_RATE = 48000,
+							MEDIA_AUDIO_START_TIME = 0,
+							MEDIA_AUDIO_TRACK_ID = "Timeline Audio",
+							MEDIA_AUDIO_TRACK_NAME = "Timeline Audio [NAIWA_BEYOND_finecut_v4]"
+						}
+					},
+					MEDIA_AUDIO_TRACKS_NUM = 1,
+					MEDIA_FORMAT_TYPE = "QuickTime",
+					MEDIA_HAS_AUDIO = true,
+					MEDIA_HEIGHT = 804,
+					MEDIA_ID = "eb85bed7-1043-451a-af3b-701fb2f44434",
+					MEDIA_IS_SOURCE_RES = true,
+					MEDIA_MARK_IN = 0,
+					MEDIA_MARK_OUT = 143,
+					MEDIA_NAME = "E2_v5.mov",
+					MEDIA_NUM_FRAMES = 252,
+					MEDIA_NUM_LAYERS = 1,
+					MEDIA_PAR = 1,
+					MEDIA_PATH = "~/Movies/NAIWA_BEYOND/resolve/src_v1/E2_v5.mov",
+					MEDIA_SRC_FRAME_RATE = 24,
+					MEDIA_START_FRAME = -54,
+					MEDIA_WIDTH = 1920,
+					__Queried = true
+				},
+			},
+			Inputs = {
+				GlobalIn = Input { Value = -54, },
+				GlobalOut = Input { Value = 197, },
+				AudioTrack = Input { Value = FuID { "Timeline Audio" }, },
+				Layer = Input { Value = "0", },
+				ClipTimeStart = Input { Value = -54, },
+				ClipTimeEnd = Input { Value = 197, },
+				["Gamut.SLogVersion"] = Input { Value = FuID { "SLog2" }, },
+				DeepOutputMode = Input {
+					Value = 0,
+					Disabled = true,
+				},
+			},
+			Version = 1,
+			Clips = {
+				Clip {
+					ID = "Clip1",
+					Multiframe = true,
+					Filename = "~/Movies/NAIWA_BEYOND/resolve/src_v1/E2_v5.mov",
+					Length = 252,
+					LengthSetManually = true,
+					GlobalStart = -54,
+					GlobalEnd = 197,
+					TrimIn = -54,
+					TrimOut = 197,
+				}
+			}
+		},
+		Deflicker1 = ofx.com.blackmagicdesign.resolvefx.Deflicker {
+			Inputs = {
+				Source = Input {
+					SourceOp = "MediaIn1",
+					Source = "Output",
+				},
+				deflickerSettings = Input { Value = FuID { "PARAMETER_SETTINGS_TIMELAPSE" }, },
+				advancedControlsGroup = Input { Value = 1, },
+				neighbourhoodWidth = Input { Value = FuID { "NEIGHBOURHOOD_WIDTH_3" }, },
+				moEstType = Input { Value = FuID { "OF_MODE_CLGTV" }, },
+				motionRange = Input {
+					Value = FuID { "MOTION_RANGE_SMALL" },
+					Disabled = true,
+				},
+				splitThreshs = Input { Value = 0, },
+				lumaThresh = Input { Value = 100, },
+				chromaThresh = Input { Value = 100, },
+				motionThresh = Input {
+					Value = 100,
+					Disabled = true,
+				},
+				optimizeGroup = Input { Value = 0, },
+				lowDetailMotion = Input {
+					Value = 1,
+					Disabled = true,
+				},
+				limitArea = Input { Value = 0, },
+				targetXPosition = Input { Value = 0.5, },
+				targetYPosition = Input { Value = 0.5, },
+				targetWidth = Input { Value = 0.200000002980232, },
+				targetHeight = Input { Value = 0.25, },
+				restoreDetailGroup = Input { Value = 0, },
+				detailRestored = Input { Value = 0.349999994039536, },
+				isShowRestoredDetail = Input { Value = 0, },
+				pluginOutput = Input { Value = FuID { "PLUGIN_OUTPUT_DEFLICKERED" }, },
+				isSkipColorInfo = Input { Value = 0, },
+				gangThreshs = Input { Value = 0, },
+				isLegacyBlur = Input { Value = 0, },
+				blendGroup = Input { Value = 0, },
+				blendIn = Input { Value = 1, },
+				blend = Input { Value = 0, },
+				ignoreContentShape = Input { Value = 0, },
+				legacyIsProcessRGBOnly = Input { Value = 0, },
+				IsNoTemporalFramesReqd = Input { Value = 0, },
+				srcProcessingAlphaMode = Input { Value = -1, },
+				dstProcessingAlphaMode = Input { Value = -1, },
+				resolvefxVersion = Input { Value = "1.4", }
+			},
+		},
+		MediaOut1 = Saver {
+			Inputs = {
+				Index = Input { Value = "0", },
+				Input = Input {
+					SourceOp = "Deflicker1",
+					Source = "Output",
+				}
+			},
+		}
+	},
+	Frames = {
+	},
+	Prefs = {
+		Comp = {
+			Paths = {
+				Map = {
+					["ResolveCaches:"] = "~/Movies/CacheClip/b78e2267-67ef-4db2-b7a2-c1ae8a7e4c13/9f779665-4eaf-479a-85f7-3451b7ae4d1e/463ad838-f0ea-4344-b540-95164718d193/Fusion",
+				},
+			},
+			Interactive = {
+				Proxy = {
+					Scale = 1,
+				},
+			},
+			FrameFormat = {
+				GuideRatio = 1.77777777777778,
+				DepthInteractive = 3,
+				DepthPreview = 3,
+				Rate = 24,
+				Height = 804,
+				DepthFull = 3,
+			},
+			SpellCheck = {
+			},
+			Unsorted = {
+				GlobalEnd = 197,
+				GlobalStart = 4294967242
+			},
+			Views = {
+				View1 = {
+				},
+			},
+		}
+	},
+}
