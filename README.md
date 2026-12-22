@@ -1,55 +1,37 @@
-# 《奶蛙·彼岸》制作全流程
+# 奶蛙·彼岸
 
-**NAIWA · BEYOND: how the film was made**
+<!-- series:head 由 syydaniel/skills 生成，请到那边改 -->
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/syydaniel/syydaniel/main/assets/banner/naiwa-beyond-dark.svg"><img src="https://raw.githubusercontent.com/syydaniel/syydaniel/main/assets/banner/naiwa-beyond-light.svg" width="100%" alt="奶蛙·彼岸：8 分 27 秒的 3D 动画短片"></picture>
+<!-- /series:head -->
 
-![《奶蛙·彼岸》片名镜头](images/stills/332_act3_title.jpg)
+一部 8 分 27 秒的 3D 动画短片。奶蛙是一只黄色的小青蛙，它住的地方池塘都快干了，爷爷把最后一颗莲子交给它，送它坐飞船去找新的池塘。
 
-《奶蛙·彼岸》是一部 8 分 27 秒的 3D 动画短片。故事和分镜是我写的，每一处修改也是我定的。建模、动画、渲染、剪辑、配音和配乐，是我让 AI 编程助手在自己的 Mac 上用本地的软件和模型做出来的。
+[![《奶蛙·彼岸》片名镜头](images/stills/332_act3_title.jpg)](https://www.bilibili.com/video/BV15cn664EJQ/)
 
-整部片子从剧本到母版是怎么做的，都写在这个仓库里了，包括每一步用了什么工具和脚本、参数是多少、做完怎么检查。
+[在 B 站可以看](https://www.bilibili.com/video/BV15cn664EJQ/)。故事和分镜是我写的，每一版也都是我自己看，哪里不对再改。建模、动画、渲染、剪辑、配音和配乐，都是我让 Claude Code 在我自己的 Mac 上做的，它写脚本，再去操作 Blender 和达芬奇。
 
-**观看成片**：[哔哩哔哩 BV15cn664EJQ](https://www.bilibili.com/video/BV15cn664EJQ/)
+制作过程记在下面的文档里，软件、参数和检查的办法都有，写得很细。只想看个热闹的话，打开[制作图解](https://syydaniel.github.io/naiwa-beyond/)，里面有整部片子的时间线，点哪个镜头就能看到哪个镜头的画面、台词和参数。
 
-**可视化网页**：[《奶蛙·彼岸》制作图解](https://syydaniel.github.io/naiwa-beyond/)。里面有全片的时间线，点任意一个镜头，可以看到画面、台词和渲染参数。下载仓库以后直接用浏览器打开 `index.html` 也可以看。
-
----
-
-## 故事
-
-> “莲花亮了，我们就来找你。”
-
-池塘一个接一个干了，沙暴在地平线上越压越近。爷爷把一颗莲子放进奶蛙的掌心，送它上了飞船。它要飞过星海、穿过黑洞，去找一个有水的地方，让这颗种子开花。
-
-可是，飞得这么远，它还回得去吗？爷爷说的“我们”，真的会来吗？
-
-所谓彼岸，也许不是很远的地方，而是有人替你守着一盏灯。
+图片我只让 AI 画过贴图、天空和参考图，还有片尾那几张开玩笑的「幕后照片」，片尾注明了是生成的。正片里会动的画面都是 Blender 渲染的，片尾动画用的是 three.js。
 
 ## 成片规格
 
 | 项目 | 规格 |
 |---|---|
-| 时长 | 8 分 27 秒，12183 帧：正片 5 分 36.5 秒（8077 帧），片尾 2 分 51 秒（4106 帧） |
-| 画幅 | 1920×804，2.39:1 宽银幕 |
-| 帧率 | 24 fps |
-| 母版 | Apple ProRes 422 HQ，10 bit 4:2:2，Rec.709；声音 PCM 24 bit，48 kHz，立体声 |
-| 响度 | 整片 -16 LUFS，真峰值 -1.0 dBTP |
-| 渲染 | 第一、二幕：Blender EEVEE。第三幕：Blender Cycles，每像素 64 次采样（几个大特写 192 到 256 次），28 个山谷镜头共 4066 帧 |
-| 硬件 | 一台 MacBook Pro：Apple M3 Max（16 核 CPU、40 核 GPU），128 GB 内存 |
-| 软件 | Blender 5.2.2、DaVinci Resolve Studio 21.1、FFmpeg、Python；本地模型 Qwen3-TTS、ACE-Step 1.5、Whisper 等，见 [ASSETS.md](ASSETS.md) |
-
-## 这部片子是怎么做的
-
-- **我**：写故事、定分镜、看每一版画面和声音，决定每一处修改。
-- **AI 编程助手 Claude Code**：在我的 Mac 上写 Python 脚本并运行。它通过 MCP 直接操作 Blender（建模、绑定、搭场景、摆镜头、渲染）和 DaVinci Resolve（搭时间线、合成、降噪、字幕、导出），用 Python 和 ffmpeg 处理声音和视频，用本地模型做配音、配乐、人声分离和检查。
-- **图像模型 GPT Image**（经 ChatGPT 和 Codex CLI 使用）：生成贴图、背景天空板和参考图，只放进三维场景里使用；片尾的“幕后照片”也是它生成的，片尾注明了是 AI 生成的玩笑。
-
-每一步都写成了脚本，所以改了哪里都可以重新跑一遍。
+| 时长 | 8 分 27 秒，正片 5 分 36 秒，片尾 2 分 51 秒 |
+| 画面 | 1920×804，2.39:1，每秒 24 帧 |
+| 母版 | ProRes 422 HQ，声音 48 kHz / 24 bit，-16 LUFS |
+| 渲染 | 第一、二幕用 Blender EEVEE，第三幕用 Cycles |
+| 机器 | 一台 MacBook Pro，M3 Max，128 GB 内存 |
+| 软件 | Blender 5.2.2、DaVinci Resolve Studio 21.1、FFmpeg、Python，本地模型见 [ASSETS.md](ASSETS.md) |
 
 ## 整体流程
 
+先写剧本，定好每个镜头几秒。然后画面和声音分开做：画面在 Blender 里搭场景、做动作、渲染，声音这边做配音、配乐和音效。最后都放进达芬奇，按同一张时间表对齐。
+
 ```mermaid
 flowchart TD
-    A["故事、剧本与分镜<br/>shots_v2.py"] --> T["剪辑时间表 cut.json<br/>全片唯一的时间来源"]
+    A["故事、剧本与分镜<br/>shots_v2.py"] --> T["剪辑时间表 cut.json<br/>每个镜头从几秒到几秒"]
     A --> B["角色建模与绑定<br/>SDF 造型、网格、骨骼"]
     B --> C1["第一、二幕<br/>Blender EEVEE"]
     B --> W["第三幕世界<br/>ArcticDEM 真实地形"]
@@ -141,9 +123,9 @@ naiwa-beyond/
 
 ## 能复现什么
 
-仓库只有脚本和文档。Blender 工程（约 140 GB）、渲染帧、音视频文件、模型权重和付费素材都不在这里，所以大多数脚本没有办法直接跑起来。不过你可以看看每一步具体是怎么做的、用了什么参数，然后把需要的部分改到自己的工程里。
+直接跑起来的不多。Blender 工程有 140 GB，渲染帧、音视频、模型和付费素材也都没有放上来，这里只有脚本和文档。拿来看每一步怎么做的，再把用得上的那段搬到自己的工程里，会比较合适。
 
-比较容易单独拿去用的部分：
+这几块比较容易单独拿走：
 
 - 剪辑时间表 `cut.py`：一份时间表同时驱动配乐、音效、字幕和剪辑（[第 1 章](docs/01_故事与分镜.md)）。
 - 用 SDF 造型、再转成四边面网格的角色建模流程（[第 2 章](docs/02_角色建模与绑定.md)）。
